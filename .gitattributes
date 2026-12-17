@@ -1,0 +1,7 @@
+# Keep captured bytes and verification manifests consistent on all platforms.
+* -text
+*.png binary
+*.webp binary
+*.jpg binary
+*.ico binary
+*.woff2 binary
