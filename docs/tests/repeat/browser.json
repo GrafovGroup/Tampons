@@ -1,0 +1,26 @@
+{
+  "browser": "159.0.8154.107",
+  "paths": 2,
+  "completed": 4,
+  "requested_paths": [
+    "/_next/static/chunks/49dc78357289ed7b.css",
+    "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+    "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+    "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+    "/fr",
+    "/icon.svg",
+    "/images/products/dispenser-units.webp",
+    "/local/dispenser.js",
+    "/local/forms.js",
+    "/local/three.r149.js",
+    "/local/ui.css",
+    "/local/ui.js",
+    "/products/dispenser-units"
+  ],
+  "outbound_or_writes": [],
+  "failures": [],
+  "exact_pixels": 4,
+  "changed_dimensions": 0,
+  "decoded_images": 2,
+  "pixel_comparison": true
+}

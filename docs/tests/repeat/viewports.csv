@@ -1,0 +1,5 @@
+path,view,width,height,original_height,images,fonts,loaded_on_demand,pixels_changed,pixels_delta_gt16,local_sha256,errors
+/fr,desktop,1440,7409,7409,0,8,,0,0,555de209aa008a8185b7c06141ee27259183e92d6cf744e6aa8e61bc1a67797a,
+/fr,mobile,390,11805,11805,0,7,Instrument Sans 500 normal,0,0,303b6cae39e32c6f1cfea1fdc9e689142ace8ffac0d0733c979e299b0d9208b0,
+/products/dispenser-units,desktop,1440,5749,5749,1,9,,0,0,3042d8e4de26945eeb7810847ad664672a7c4ed2fb672e112781960d457d76d6,
+/products/dispenser-units,mobile,390,7244,7244,1,8,Instrument Sans 500 normal,0,0,0574a9132cdf29b62f82708c865bc184716fb392d25c7754a4bd7c05f4949dbc,

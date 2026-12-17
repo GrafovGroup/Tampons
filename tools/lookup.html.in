@@ -25,7 +25,7 @@ small{font-size:.9rem;color:#50696f}.context{color:#495f63;margin-top:.65rem;fon
 <body>
 <header><div>
 <h1>Tampons.ca archive</h1>
-<p>Search the English and French pages saved on 17 December 2026. Open JSON or Markdown directly from this folder. Preview links use the local site on port 8787.</p>
+<p>Search the English and French pages saved on 17 December 2026. Open JSON or Markdown directly from this folder. Preview links use the local site on port 18192.</p>
 </div></header>
 <main>
 <div id="filters">
@@ -96,7 +96,7 @@ function render(){
     link(nav,"Markdown",businessFile(p)+".md");
     const translation=byPath.get(p.translation);
     if(translation) link(nav,"Read in "+(p.language==="en"?"French":"English"),businessFile(translation)+".md");
-    link(nav,"Local preview","http://127.0.0.1:8787"+p.path);
+    link(nav,"Local preview","http://127.0.0.1:18192"+p.path);
   }
   if(!found.length) add(list,"p","No matches. Try fewer words or clear the filters.");
   $("results").replaceChildren(list);

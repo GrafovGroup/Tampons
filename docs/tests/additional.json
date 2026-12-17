@@ -1,0 +1,100 @@
+{
+  "faq_routes": {
+    "/blog/cost-of-sanitary-disposal-service-canada": 2,
+    "/blog/feminine-hygiene-for-gyms-and-fitness-centres": 2,
+    "/blog/free-vend-vs-coin-dispensers": 2,
+    "/blog/healthcare-facility-washroom-hygiene-standards": 2,
+    "/blog/how-often-should-sanitary-bins-be-serviced": 2,
+    "/blog/how-sanitary-disposal-protects-your-plumbing": 2,
+    "/blog/how-to-set-up-a-workplace-period-product-program": 2,
+    "/blog/menstrual-equity-in-the-workplace": 2,
+    "/blog/multi-site-washroom-programs-one-contract": 2,
+    "/blog/organic-cotton-vs-conventional-tampons-for-facilities": 2,
+    "/blog/period-products-for-schools-what-administrators-need": 2,
+    "/blog/property-managers-guide-to-multi-tenant-washroom-supply": 2,
+    "/blog/reducing-washroom-hygiene-costs-without-cutting-service": 2,
+    "/blog/restocking-schedules-that-prevent-run-outs": 2,
+    "/blog/sanitary-bin-sizes-and-placement-guide": 2,
+    "/blog/sanitary-waste-disposal-regulations-canada": 2,
+    "/blog/sustainable-period-product-options-for-businesses": 2,
+    "/blog/switching-feminine-hygiene-suppliers-a-checklist": 2,
+    "/blog/washroom-audits-what-inspectors-look-for": 2,
+    "/blog/what-goes-in-a-workplace-feminine-hygiene-kit": 2,
+    "/blog/workplace-menstrual-product-mandate-canada-2024": 2,
+    "/fr/blogue/cost-of-sanitary-disposal-service-canada": 2,
+    "/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres": 2,
+    "/fr/blogue/free-vend-vs-coin-dispensers": 2,
+    "/fr/blogue/healthcare-facility-washroom-hygiene-standards": 2,
+    "/fr/blogue/how-often-should-sanitary-bins-be-serviced": 2,
+    "/fr/blogue/how-sanitary-disposal-protects-your-plumbing": 2,
+    "/fr/blogue/how-to-set-up-a-workplace-period-product-program": 2,
+    "/fr/blogue/menstrual-equity-in-the-workplace": 2,
+    "/fr/blogue/multi-site-washroom-programs-one-contract": 2,
+    "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities": 2,
+    "/fr/blogue/period-products-for-schools-what-administrators-need": 2,
+    "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply": 2,
+    "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service": 2,
+    "/fr/blogue/restocking-schedules-that-prevent-run-outs": 2,
+    "/fr/blogue/sanitary-bin-sizes-and-placement-guide": 2,
+    "/fr/blogue/sanitary-waste-disposal-regulations-canada": 2,
+    "/fr/blogue/sustainable-period-product-options-for-businesses": 2,
+    "/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist": 2,
+    "/fr/blogue/washroom-audits-what-inspectors-look-for": 2,
+    "/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit": 2,
+    "/fr/blogue/workplace-menstrual-product-mandate-canada-2024": 2,
+    "/fr": 5,
+    "/fr/services/bulk-feminine-hygiene-supply": 3,
+    "/fr/services/feminine-hygiene-dispensers": 3,
+    "/fr/services/sanitary-disposal-service": 3,
+    "/fr/services/washroom-restocking": 3,
+    "/fr/services/workplace-menstrual-program": 3,
+    "/": 5,
+    "/services/bulk-feminine-hygiene-supply": 3,
+    "/services/feminine-hygiene-dispensers": 3,
+    "/services/sanitary-disposal-service": 3,
+    "/services/washroom-restocking": 3,
+    "/services/workplace-menstrual-program": 3
+  },
+  "fonts": [
+    "/_next/static/media/04c5164763c40239-s.690580e8.woff2",
+    "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+    "/_next/static/media/26f284dcc38c84c0-s.303a03d6.woff2",
+    "/_next/static/media/651aaf1801011892-s.7b2da7da.woff2",
+    "/_next/static/media/6a5386fd6038edbe-s.719084df.woff2",
+    "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+    "/_next/static/media/7e7f32a39836f228-s.0b4edfe7.woff2",
+    "/_next/static/media/a2947afc6a06879b-s.5f161693.woff2",
+    "/_next/static/media/c7f47671e39f7787-s.088ba3ed.woff2",
+    "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+    "/_next/static/media/fa39153a3fc630ba-s.bff0868b.woff2"
+  ],
+  "discovery_views": [
+    [
+      390,
+      "docs/resources.html"
+    ],
+    [
+      390,
+      "docs/seo/lookup.html"
+    ],
+    [
+      390,
+      "reference/index.html"
+    ],
+    [
+      1440,
+      "docs/resources.html"
+    ],
+    [
+      1440,
+      "docs/seo/lookup.html"
+    ],
+    [
+      1440,
+      "reference/index.html"
+    ]
+  ],
+  "browser": "159.0.8154.107",
+  "errors": [],
+  "blocked": []
+}

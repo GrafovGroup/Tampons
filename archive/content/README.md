@@ -1,6 +1,6 @@
 # Tampons.ca copy and business records
 
-[Search all 192 pages](../../docs/seo/lookup.html) or use the [path index](page-index.json). The search file opens directly from disk after extraction. It searches titles, descriptions, paths, main copy, headings and image descriptions, ignoring accents and case. The checkbox also searches shared navigation, banners and footers. The local preview links use port 8787.
+[Search all 192 pages](../../docs/seo/lookup.html) or use the [path index](page-index.json). The search file opens directly from disk after extraction. It searches titles, descriptions, paths, main copy, headings and image descriptions, ignoring accents and case. The checkbox also searches shared navigation, banners and footers. The local preview links use port 18192.
 
 For each of the 96 English and 96 French addresses there is a JSON record and a Markdown document. The [English](en/business.json) and [French](fr/business.json) business collections gather the most reusable material in one file per language. They include the originals' prices and claims as historical copy. Confirm these with the business before publication.
 

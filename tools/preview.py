@@ -50,7 +50,7 @@ def server(root,port=0):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]/'dist')
-    p.add_argument('--port',type=int,default=8787)
+    p.add_argument('--port',type=int,default=18192)
     args=p.parse_args()
     with server(args.root,args.port) as s:
         print('Preview http://127.0.0.1:%s/  •  Ctrl+C to stop'%s.server_port,flush=True)

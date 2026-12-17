@@ -11,7 +11,7 @@ python3 project/build.py --out dist
 python3 tools/preview.py --root dist
 ```
 
-Open the [English homepage](http://127.0.0.1:8787/), [French homepage](http://127.0.0.1:8787/fr), [dispenser model](http://127.0.0.1:8787/products/dispenser-units) or [French quote form](http://127.0.0.1:8787/fr/demander-une-soumission). Stop the server with Ctrl+C. Use HTTP because all local links and assets are rooted at `/`. The preview also handles clean paths, slash redirects, missing pages and a response header that discourages indexing. Serve only the exported files.
+Open the [English homepage](http://127.0.0.1:18192/), [French homepage](http://127.0.0.1:18192/fr), [dispenser model](http://127.0.0.1:18192/products/dispenser-units) or [French quote form](http://127.0.0.1:18192/fr/demander-une-soumission). Stop the server with Ctrl+C. Use HTTP because all local links and assets are rooted at `/`. The preview also handles clean paths, slash redirects, missing pages and a response header that discourages indexing. Serve only the exported files.
 
 The build refuses to overwrite a populated directory. If `dist` already exists or you want to compare an edit, replace `dist` with a new folder name in both commands. The [builder](build.py) also works from a copy of the `project` folder alone. The exact-route preview is provided separately in [tools/preview.py](../tools/preview.py). Python's built-in file server can serve the export for quick browsing with additional trailing slashes.
 
@@ -49,7 +49,7 @@ All deliberate layout repairs are isolated in [repairs.css](runtime/repairs.css)
 
 ```sh
 python3 project/build.py --as-captured --out original-layout
-python3 tools/preview.py --root original-layout --port 8788
+python3 tools/preview.py --root original-layout --port 18193
 ```
 
 | Upstream layout problem | Default recovery behaviour |
