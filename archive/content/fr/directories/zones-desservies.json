@@ -1,0 +1,1749 @@
+{
+  "path": "/fr/zones-desservies",
+  "url": "https://tampons.ca/fr/zones-desservies",
+  "language": "fr-CA",
+  "category": "directories",
+  "source": "archive/original/fr/zones-desservies/index.html",
+  "source_sha256": "573f227e12b822cb48258e1e666e84c6addd6a59af6c1cba8c675a8cd1ce7dd8",
+  "title": "Zones desservies — 25 régions métropolitaines | Tampons.ca",
+  "description": "Tournées d'approvisionnement et de service dans 25 régions métropolitaines canadiennes, avec expéditions planifiées partout ailleurs, y compris le Nord.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr/zones-desservies",
+  "alternates": {
+    "en-CA": "https://tampons.ca/service-areas",
+    "fr-CA": "https://tampons.ca/fr/zones-desservies",
+    "x-default": "https://tampons.ca/service-areas"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Tournées d'approvisionnement et de service dans 25 régions métropolitaines canadiennes, avec expéditions planifiées partout ailleurs, y compris le Nord."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "Zones desservies — 25 régions métropolitaines | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Tournées d'approvisionnement et de service dans 25 régions métropolitaines canadiennes, avec expéditions planifiées partout ailleurs, y compris le Nord."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr/zones-desservies"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Zones desservies — 25 régions métropolitaines | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Tournées d'approvisionnement et de service dans 25 régions métropolitaines canadiennes, avec expéditions planifiées partout ailleurs, y compris le Nord."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr/zones-desservies"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/service-areas"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/zones-desservies"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/service-areas"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tampons.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Zones desservies"
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BreadcrumbList"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Couverture nationale, tournées locales.",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Comment fonctionne la couverture",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Obtenir une soumission pour un site sur cette carte",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "À quoi ressemble une première visite",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Home",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Hamilton",
+      "href": "/fr/zones-desservies/hamilton",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/hamilton",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Kitchener-Waterloo",
+      "href": "/fr/zones-desservies/kitchener-waterloo",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/kitchener-waterloo",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "London",
+      "href": "/fr/zones-desservies/london",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/london",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "St. Catharines-Niagara",
+      "href": "/fr/zones-desservies/st-catharines-niagara",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/st-catharines-niagara",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Windsor",
+      "href": "/fr/zones-desservies/windsor",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/windsor",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Oshawa",
+      "href": "/fr/zones-desservies/oshawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/oshawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Barrie",
+      "href": "/fr/zones-desservies/barrie",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/barrie",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Guelph",
+      "href": "/fr/zones-desservies/guelph",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/guelph",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Kingston",
+      "href": "/fr/zones-desservies/kingston",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/kingston",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Ville de Québec",
+      "href": "/fr/zones-desservies/quebec-city",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/quebec-city",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Sherbrooke",
+      "href": "/fr/zones-desservies/sherbrooke",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/sherbrooke",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Trois-Rivières",
+      "href": "/fr/zones-desservies/trois-rivieres",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/trois-rivieres",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Victoria",
+      "href": "/fr/zones-desservies/victoria",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/victoria",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Kelowna",
+      "href": "/fr/zones-desservies/kelowna",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/kelowna",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Calgary",
+      "href": "/fr/zones-desservies/calgary",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/calgary",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Edmonton",
+      "href": "/fr/zones-desservies/edmonton",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/edmonton",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Winnipeg",
+      "href": "/fr/zones-desservies/winnipeg",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/winnipeg",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Saskatoon",
+      "href": "/fr/zones-desservies/saskatoon",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/saskatoon",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Regina",
+      "href": "/fr/zones-desservies/regina",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/regina",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Halifax",
+      "href": "/fr/zones-desservies/halifax",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/halifax",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "St. John's",
+      "href": "/fr/zones-desservies/st-johns",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/st-johns",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Home",
+          "href": "/fr"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Zones desservies"
+        },
+        {
+          "kind": "h1",
+          "text": "Couverture nationale, tournées locales."
+        },
+        {
+          "kind": "p",
+          "text": "Service de tournée dans 25 régions métropolitaines. Approvisionnement planifié avec échange de contenants partout ailleurs au pays."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Hamilton",
+          "href": "/fr/zones-desservies/hamilton"
+        },
+        {
+          "kind": "a",
+          "text": "Kitchener-Waterloo",
+          "href": "/fr/zones-desservies/kitchener-waterloo"
+        },
+        {
+          "kind": "a",
+          "text": "London",
+          "href": "/fr/zones-desservies/london"
+        },
+        {
+          "kind": "a",
+          "text": "St. Catharines-Niagara",
+          "href": "/fr/zones-desservies/st-catharines-niagara"
+        },
+        {
+          "kind": "a",
+          "text": "Windsor",
+          "href": "/fr/zones-desservies/windsor"
+        },
+        {
+          "kind": "a",
+          "text": "Oshawa",
+          "href": "/fr/zones-desservies/oshawa"
+        },
+        {
+          "kind": "a",
+          "text": "Barrie",
+          "href": "/fr/zones-desservies/barrie"
+        },
+        {
+          "kind": "a",
+          "text": "Guelph",
+          "href": "/fr/zones-desservies/guelph"
+        },
+        {
+          "kind": "a",
+          "text": "Kingston",
+          "href": "/fr/zones-desservies/kingston"
+        },
+        {
+          "kind": "text",
+          "text": "Québec"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Ville de Québec",
+          "href": "/fr/zones-desservies/quebec-city"
+        },
+        {
+          "kind": "a",
+          "text": "Sherbrooke",
+          "href": "/fr/zones-desservies/sherbrooke"
+        },
+        {
+          "kind": "a",
+          "text": "Trois-Rivières",
+          "href": "/fr/zones-desservies/trois-rivieres"
+        },
+        {
+          "kind": "text",
+          "text": "Colombie-Britannique"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "a",
+          "text": "Victoria",
+          "href": "/fr/zones-desservies/victoria"
+        },
+        {
+          "kind": "a",
+          "text": "Kelowna",
+          "href": "/fr/zones-desservies/kelowna"
+        },
+        {
+          "kind": "text",
+          "text": "Prairies"
+        },
+        {
+          "kind": "a",
+          "text": "Calgary",
+          "href": "/fr/zones-desservies/calgary"
+        },
+        {
+          "kind": "a",
+          "text": "Edmonton",
+          "href": "/fr/zones-desservies/edmonton"
+        },
+        {
+          "kind": "a",
+          "text": "Winnipeg",
+          "href": "/fr/zones-desservies/winnipeg"
+        },
+        {
+          "kind": "a",
+          "text": "Saskatoon",
+          "href": "/fr/zones-desservies/saskatoon"
+        },
+        {
+          "kind": "a",
+          "text": "Regina",
+          "href": "/fr/zones-desservies/regina"
+        },
+        {
+          "kind": "text",
+          "text": "Atlantique"
+        },
+        {
+          "kind": "a",
+          "text": "Halifax",
+          "href": "/fr/zones-desservies/halifax"
+        },
+        {
+          "kind": "a",
+          "text": "St. John's",
+          "href": "/fr/zones-desservies/st-johns"
+        },
+        {
+          "kind": "text",
+          "text": "Nord et régions éloignées"
+        },
+        {
+          "kind": "text",
+          "text": "Yukon, Territoires du Nord-Ouest et Nunavut : approvisionnement planifié avec échange de contenants, coordonné avec vos livraisons existantes."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Comment fonctionne la couverture"
+        },
+        {
+          "kind": "p",
+          "text": "Le service en tournée couvre 25 régions métropolitaines canadiennes, et cette densité fixe le tarif : un immeuble situé entre des arrêts existants porte une fraction du coût d'un trajet dédié. Chaque page de ville indique les quartiers desservis et les secteurs qui portent la demande, parce qu'une tour au centre-ville avec accès par quai et un campus de banlieue à accès direct sont deux problèmes de service différents. Hors de ces régions, nous fonctionnons en approvisionnement planifié coordonné avec votre transport. Les portefeuilles multivilles restent sur un contrat avec registres par site et facturation consolidée."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Obtenir une soumission pour un site sur cette carte"
+        },
+        {
+          "kind": "p",
+          "text": "Le prix d'une adresse ici dépend de quatre intrants : le nombre de cabines nécessitant un contenant couvert, la fréquence de service que ces salles exigent réellement, la proximité d'une journée de tournée existante, et les règles d'accès qui déterminent quand un technicien peut travailler. Les deux premiers s'estiment en trois minutes avec le formulaire ; les deux autres se confirment lors d'une visite gratuite. Les sites déjà situés entre des arrêts existants obtiennent de meilleurs tarifs, d'où les quartiers listés sur chaque page de ville."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "À quoi ressemble une première visite"
+        },
+        {
+          "kind": "p",
+          "text": "La visite des lieux est gratuite et prend environ une heure par étage. Un coordonnateur compte les cabines plutôt que les salles, note les surfaces de montage et le matériel existant à conserver, et relève les contraintes d'accès qui déterminent l'horaire : fenêtres de quai au centre-ville, accès escorté dans les édifices gouvernementaux et de santé, service entre les quarts dans les usines. Vous recevez un plan de placement par salle de bains et un prix ferme en deux jours ouvrables, sans obligation. Pour un portefeuille multivilles, la visite se répète par immeuble et les calendriers diffèrent par site."
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [],
+  "amounts": [],
+  "quotations": [],
+  "images": [],
+  "coverage": [
+    {
+      "label": "Ontario",
+      "children": [
+        "/fr/zones-desservies/toronto",
+        "/fr/zones-desservies/ottawa",
+        "/fr/zones-desservies/hamilton",
+        "/fr/zones-desservies/kitchener-waterloo",
+        "/fr/zones-desservies/london",
+        "/fr/zones-desservies/st-catharines-niagara",
+        "/fr/zones-desservies/windsor",
+        "/fr/zones-desservies/oshawa",
+        "/fr/zones-desservies/barrie",
+        "/fr/zones-desservies/guelph",
+        "/fr/zones-desservies/kingston"
+      ],
+      "text": "Ontario Toronto Ottawa Hamilton Kitchener-Waterloo London St. Catharines-Niagara Windsor Oshawa Barrie Guelph Kingston"
+    },
+    {
+      "label": "Québec",
+      "children": [
+        "/fr/zones-desservies/montreal",
+        "/fr/zones-desservies/quebec-city",
+        "/fr/zones-desservies/sherbrooke",
+        "/fr/zones-desservies/trois-rivieres"
+      ],
+      "text": "Québec Montréal Ville de Québec Sherbrooke Trois-Rivières"
+    },
+    {
+      "label": "Colombie-Britannique",
+      "children": [
+        "/fr/zones-desservies/vancouver",
+        "/fr/zones-desservies/victoria",
+        "/fr/zones-desservies/kelowna"
+      ],
+      "text": "Colombie-Britannique Vancouver Victoria Kelowna"
+    },
+    {
+      "label": "Prairies",
+      "children": [
+        "/fr/zones-desservies/calgary",
+        "/fr/zones-desservies/edmonton",
+        "/fr/zones-desservies/winnipeg",
+        "/fr/zones-desservies/saskatoon",
+        "/fr/zones-desservies/regina"
+      ],
+      "text": "Prairies Calgary Edmonton Winnipeg Saskatoon Regina"
+    },
+    {
+      "label": "Atlantique",
+      "children": [
+        "/fr/zones-desservies/halifax",
+        "/fr/zones-desservies/st-johns"
+      ],
+      "text": "Atlantique Halifax St. John's"
+    },
+    {
+      "label": "Nord et régions éloignées",
+      "children": [],
+      "text": "Nord et régions éloignées Yukon, Territoires du Nord-Ouest et Nunavut : approvisionnement planifié avec échange de contenants, coordonné avec vos livraisons existantes."
+    }
+  ],
+  "switches": {
+    "EN": "/service-areas",
+    "FR": "/fr/zones-desservies"
+  },
+  "section_text": "Home\n\n/\n\nZones desservies\n\nCouverture nationale, tournées locales.\n\nService de tournée dans 25 régions métropolitaines. Approvisionnement planifié avec échange de contenants partout ailleurs au pays.\n\nOntario\n\nToronto\n\nOttawa\n\nHamilton\n\nKitchener-Waterloo\n\nLondon\n\nSt. Catharines-Niagara\n\nWindsor\n\nOshawa\n\nBarrie\n\nGuelph\n\nKingston\n\nQuébec\n\nMontréal\n\nVille de Québec\n\nSherbrooke\n\nTrois-Rivières\n\nColombie-Britannique\n\nVancouver\n\nVictoria\n\nKelowna\n\nPrairies\n\nCalgary\n\nEdmonton\n\nWinnipeg\n\nSaskatoon\n\nRegina\n\nAtlantique\n\nHalifax\n\nSt. John's\n\nNord et régions éloignées\n\nYukon, Territoires du Nord-Ouest et Nunavut : approvisionnement planifié avec échange de contenants, coordonné avec vos livraisons existantes.\n\nComment fonctionne la couverture\n\nLe service en tournée couvre 25 régions métropolitaines canadiennes, et cette densité fixe le tarif : un immeuble situé entre des arrêts existants porte une fraction du coût d'un trajet dédié. Chaque page de ville indique les quartiers desservis et les secteurs qui portent la demande, parce qu'une tour au centre-ville avec accès par quai et un campus de banlieue à accès direct sont deux problèmes de service différents. Hors de ces régions, nous fonctionnons en approvisionnement planifié coordonné avec votre transport. Les portefeuilles multivilles restent sur un contrat avec registres par site et facturation consolidée.\n\nObtenir une soumission pour un site sur cette carte\n\nLe prix d'une adresse ici dépend de quatre intrants : le nombre de cabines nécessitant un contenant couvert, la fréquence de service que ces salles exigent réellement, la proximité d'une journée de tournée existante, et les règles d'accès qui déterminent quand un technicien peut travailler. Les deux premiers s'estiment en trois minutes avec le formulaire ; les deux autres se confirment lors d'une visite gratuite. Les sites déjà situés entre des arrêts existants obtiennent de meilleurs tarifs, d'où les quartiers listés sur chaque page de ville.\n\nÀ quoi ressemble une première visite\n\nLa visite des lieux est gratuite et prend environ une heure par étage. Un coordonnateur compte les cabines plutôt que les salles, note les surfaces de montage et le matériel existant à conserver, et relève les contraintes d'accès qui déterminent l'horaire : fenêtres de quai au centre-ville, accès escorté dans les édifices gouvernementaux et de santé, service entre les quarts dans les usines. Vous recevez un plan de placement par salle de bains et un prix ferme en deux jours ouvrables, sans obligation. Pour un portefeuille multivilles, la visite se répète par immeuble et les calendriers diffèrent par site.",
+  "copy_sha256_without_whitespace": "05b806a4e23ba182afd7ef818eca6f74cc5a21316ee0a490fdd3bf0f5bfe74d9",
+  "copy_codepoints_without_whitespace": 3497
+}

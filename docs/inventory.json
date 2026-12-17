@@ -1,0 +1,30 @@
+{
+  "records": 679,
+  "urls": 487,
+  "bodies": 637,
+  "response_bytes": 22748253,
+  "kinds": {
+    "redirect": 209,
+    "integration": 3,
+    "page": 192,
+    "error": 27,
+    "script": 18,
+    "style": 1,
+    "font": 11,
+    "image": 23,
+    "discovery": 3,
+    "rsc": 192
+  },
+  "statuses": {
+    "301": 18,
+    "200": 443,
+    "404": 27,
+    "308": 191
+  },
+  "first_party_assets": 53,
+  "raster_dimensions": {
+    "1280x724": 4,
+    "1280x853": 11,
+    "1600x894": 4
+  }
+}

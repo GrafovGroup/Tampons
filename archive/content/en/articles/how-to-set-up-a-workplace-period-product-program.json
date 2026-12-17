@@ -1,0 +1,1547 @@
+{
+  "path": "/blog/how-to-set-up-a-workplace-period-product-program",
+  "url": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program",
+  "language": "en-CA",
+  "category": "articles",
+  "source": "archive/original/blog/how-to-set-up-a-workplace-period-product-program/index.html",
+  "source_sha256": "6a44ac8d2c51fafaf49683019d76486630c05a71edfd44545c216aed0398a01c",
+  "title": "How to set up a workplace period product program | Tampons.ca",
+  "description": "From first audit to steady-state service, in five steps.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program",
+    "fr-CA": "https://tampons.ca/fr/blogue/how-to-set-up-a-workplace-period-product-program",
+    "x-default": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "From first audit to steady-state service, in five steps."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "brn6pa-_z5qNhbHWkvcS38L9gf2NCRzMOZhxC6Kp7BU"
+    },
+    {
+      "property": "og:title",
+      "content": "How to set up a workplace period product program | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "From first audit to steady-state service, in five steps."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "How to set up a workplace period product program | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "From first audit to steady-state service, in five steps."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/how-to-set-up-a-workplace-period-product-program"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Independent Canadian B2B supplier of feminine-care products and washroom services for facilities, bulk supply, dispensers, sanitary disposal and scheduled restocking.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Facility feminine-care supply & washroom service",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "How to set up a workplace period product program",
+      "description": "From first audit to steady-state service, in five steps.",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-04-10",
+      "inLanguage": "en-CA",
+      "articleSection": "Compliance",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tampons.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://tampons.ca/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to set up a workplace period product program",
+          "item": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does a full program rollout take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a single building: audit in week one, install in one pass during week two, restocking live the same week. The schedule right-sizes itself over the first two months of logged data. Multi-site portfolios stagger by building but follow the same per-site rhythm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a program cost to run?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Product runs $1–3 per employee per year. Dispensers are one-time hardware in the low hundreds per unit installed. Scheduled restocking and disposal service price per washroom per visit and scale with building count, not headcount. For most offices the entire program costs less monthly than the coffee service."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "How to set up a workplace period product program",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Key takeaways",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Step zero: the washroom audit",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Choosing the operating model",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "The first ninety days",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Common failure modes, and the cheap insurance against each",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Frequently asked",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Tell us how many washrooms. We'll do the rest.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/how-to-set-up-a-workplace-period-product-program",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All services",
+      "href": "/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary disposal service",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispensers & installation",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Washroom restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All equipment",
+      "href": "/products",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Disposal bins",
+      "href": "/products/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk products",
+      "href": "/products/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All industries",
+      "href": "/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Offices",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Schools",
+      "href": "/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Healthcare",
+      "href": "/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Property management",
+      "href": "/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto & the GTA",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/service-areas/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/service-areas/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All provinces & territories",
+      "href": "/menstrual-equity-laws",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Quebec",
+      "href": "/menstrual-equity-laws/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "British Columbia",
+      "href": "/menstrual-equity-laws/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All guides",
+      "href": "/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary waste disposal guide",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How the service works",
+      "href": "/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choosing dispensers",
+      "href": "/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/how-to-set-up-a-workplace-period-product-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/how-to-set-up-a-workplace-period-product-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/how-to-set-up-a-workplace-period-product-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/how-to-set-up-a-workplace-period-product-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Get a quote →",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Sanitary disposal",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispensers",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Workplace program",
+      "href": "/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Laws by province",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Industries",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/service-areas/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How we supply",
+      "href": "/how-we-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-we-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "About",
+      "href": "/about",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/about",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Privacy",
+      "href": "/privacy",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/privacy",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Terms",
+      "href": "/terms",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/terms",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All services",
+          "href": "/services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal service",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers & installation",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Washroom restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Equipment",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All equipment",
+          "href": "/products"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Disposal bins",
+          "href": "/products/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk products",
+          "href": "/products/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Industries",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All industries",
+          "href": "/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Offices",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Schools",
+          "href": "/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Healthcare",
+          "href": "/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Property management",
+          "href": "/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Service areas",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto & the GTA",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/service-areas/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/service-areas/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Compliance",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All provinces & territories",
+          "href": "/menstrual-equity-laws"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec",
+          "href": "/menstrual-equity-laws/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "British Columbia",
+          "href": "/menstrual-equity-laws/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All guides",
+          "href": "/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary waste disposal guide",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "How the service works",
+          "href": "/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choosing dispensers",
+          "href": "/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/how-to-set-up-a-workplace-period-product-program"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/how-to-set-up-a-workplace-period-product-program"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Compliance"
+        },
+        {
+          "kind": "h1",
+          "text": "How to set up a workplace period product program"
+        },
+        {
+          "kind": "span",
+          "text": "2026-04-10"
+        },
+        {
+          "kind": "span",
+          "text": "8 min read"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Facility service cart with clipboard, supplies and paper stock in a washroom",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "A workplace program is five decisions executed once, then a route that runs itself. Here is the sequence that avoids the two classic mistakes: undersized units and forgotten washrooms."
+        },
+        {
+          "kind": "h2",
+          "text": "Key takeaways"
+        },
+        {
+          "kind": "li",
+          "text": "Start with a walked washroom audit, floor plans miss rooms, and the count is the bill of materials."
+        },
+        {
+          "kind": "li",
+          "text": "Below ~50 employees self-run can work; beyond that, supplier-stocked with logged restocking is the model that scales."
+        },
+        {
+          "kind": "li",
+          "text": "Install everything in one pass, start restocking the same week, and use weeks 3–8 as the measurement window."
+        },
+        {
+          "kind": "li",
+          "text": "Hand the program a permanent owner, programs die at the first personnel change without one."
+        },
+        {
+          "kind": "p",
+          "text": "1. Audit every washroom. Not just the women's rooms. The federal standard includes men's and universal washrooms, and portfolios routinely miss them. Count stalls, note wall space, flag existing units."
+        },
+        {
+          "kind": "p",
+          "text": "2. Decide the provision points. Free-vend dispensers at the vanity for visibility; a covered bin in every stall for disposal. The pairing matters, provision without disposal just moves the problem to the plumbing."
+        },
+        {
+          "kind": "p",
+          "text": "3. Size to traffic, not headcount. A 40-unit dispenser in a high-traffic room runs dry in days. Use washroom traffic, not building population, to size units, then let fill data correct you."
+        },
+        {
+          "kind": "p",
+          "text": "4. Convert, don't replace, where you can. Sound coin units take a conversion kit. Save the replacement budget for rooms that have nothing."
+        },
+        {
+          "kind": "p",
+          "text": "5. Put it on a documented route. The program lives or dies on restocking. A dated per-washroom service log is both your compliance evidence and your early-warning system."
+        },
+        {
+          "kind": "h2",
+          "text": "Step zero: the washroom audit"
+        },
+        {
+          "kind": "p",
+          "text": "Every program that later needs rework skipped the same step: counting the actual washrooms. Floor plans lie, single-occupancy rooms get missed, accessible rooms get missed, the washroom behind the loading dock gets missed. Walk the building once with a checklist: toilet rooms, stalls per room, existing dispensers and their condition, existing disposal units, wall space and mounting surfaces. The audit takes an hour per floor and converts the program from an estimate into a bill of materials."
+        },
+        {
+          "kind": "h2",
+          "text": "Choosing the operating model"
+        },
+        {
+          "kind": "p",
+          "text": "Three models exist, and the right one is mostly a function of headcount and sites:"
+        },
+        {
+          "kind": "li",
+          "text": "Self-run — facilities buys cases, staff top up baskets or dispensers. Workable below roughly fifty employees on one site; the failure mode is the restock quietly stopping when its informal owner changes roles."
+        },
+        {
+          "kind": "li",
+          "text": "Supplier-stocked — a service partner installs dispensers and runs scheduled restocking with logs. The model that scales; the service log doubles as the compliance record."
+        },
+        {
+          "kind": "li",
+          "text": "Hybrid — supplier handles dispensers and disposal on a route; facilities keeps a small buffer stock for events. Common in venues and schools where traffic spikes are booking-driven."
+        },
+        {
+          "kind": "p",
+          "text": "Product selection is part of credibility. Stock both tampons and pads, in more than one absorbency, from quality manufacturers. The program's reputation rides on the product working. Organic-cotton lines are worth offering where workforce preference leans that way; they cost more per unit and remove a common objection."
+        },
+        {
+          "kind": "h2",
+          "text": "The first ninety days"
+        },
+        {
+          "kind": "p",
+          "text": "Weeks one and two: install dispensers and disposal units in every washroom in one pass per building, then start the restock schedule immediately. The gap between install and first restock is where programs stumble. Weeks three through eight: the measurement window; every restock visit logs consumption per washroom, and by week eight the real usage pattern replaces the launch estimate. Weeks nine through twelve: right-size the schedule against the data, usually two or three washrooms need a tighter cadence and several can loosen. And hand the program a permanent owner with the service contract as its operating system."
+        },
+        {
+          "kind": "blockquote",
+          "text": "A program is real when it survives its first personnel change. The service contract is what makes it survive."
+        },
+        {
+          "kind": "h2",
+          "text": "Common failure modes, and the cheap insurance against each"
+        },
+        {
+          "kind": "p",
+          "text": "Programs rarely fail loudly; they decay. The four decay patterns worth designing against: the champion leaves (insurance: the program lives in a service contract with a facilities owner, not in a person); the restock quietly stops (insurance: logged visits with a supplier, so a missed cycle is a contract breach someone notices, not a drawer that empties); the budget line gets challenged in year two (insurance: keep the one-page cost summary current, actual spend per employee, almost always below the estimate, ends the conversation); and the hardware ages ungracefully (insurance: specify commercial-grade units at launch, because replacing failed retail hardware in year two costs more than the difference did in year one)."
+        },
+        {
+          "kind": "p",
+          "text": "One more piece of cheap insurance: write down what the program is. A half-page standard. What is stocked, where, at what cadence, who services it, who owns exceptions, survives reorganisations that would kill an informal arrangement. New facilities managers inherit a document instead of a mystery, and the program's tenth year looks like its first."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Frequently asked"
+        },
+        {
+          "kind": "button",
+          "text": "How long does a full program rollout take? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "For a single building: audit in week one, install in one pass during week two, restocking live the same week. The schedule right-sizes itself over the first two months of logged data. Multi-site portfolios stagger by building but follow the same per-site rhythm."
+        },
+        {
+          "kind": "button",
+          "text": "What does a program cost to run? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Product runs $1–3 per employee per year. Dispensers are one-time hardware in the low hundreds per unit installed. Scheduled restocking and disposal service price per washroom per visit and scale with building count, not headcount. For most offices the entire program costs less monthly than the coffee service."
+        },
+        {
+          "kind": "text",
+          "text": "Get a cycle matched to your traffic"
+        },
+        {
+          "kind": "text",
+          "text": "Bin count, frequency and price, within one business day."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Tell us how many washrooms. We'll do the rest."
+        },
+        {
+          "kind": "p",
+          "text": "A structured quote inside two business days. No cart, no commitment. A placement plan and a price."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote →",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Independent Canadian supplier of feminine-care products and washroom service."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Workplace program",
+          "href": "/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Resources"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Laws by province",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Industries",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "text",
+          "text": "Coverage"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/service-areas/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        },
+        {
+          "kind": "text",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "a",
+          "text": "How we supply",
+          "href": "/how-we-supply"
+        },
+        {
+          "kind": "a",
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Privacy",
+          "href": "/privacy"
+        },
+        {
+          "kind": "a",
+          "text": "Terms",
+          "href": "/terms"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "General information only. Not legal advice."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "How long does a full program rollout take?",
+      "answer": "For a single building: audit in week one, install in one pass during week two, restocking live the same week. The schedule right-sizes itself over the first two months of logged data. Multi-site portfolios stagger by building but follow the same per-site rhythm.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "What does a program cost to run?",
+      "answer": "Product runs $1–3 per employee per year. Dispensers are one-time hardware in the low hundreds per unit installed. Scheduled restocking and disposal service price per washroom per visit and scale with building count, not headcount. For most offices the entire program costs less monthly than the coffee service.",
+      "expanded": false
+    }
+  ],
+  "amounts": [
+    {
+      "heading": "Frequently asked",
+      "text": "Product runs $1–3 per employee per year. Dispensers are one-time hardware in the low hundreds per unit installed. Scheduled restocking and disposal service price per washroom per visit and scale with building count, not headcount. For most offices the entire program costs less monthly than the coffee service."
+    }
+  ],
+  "quotations": [
+    "A program is real when it survives its first personnel change. The service contract is what makes it survive."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Facility service cart with clipboard, supplies and paper stock in a washroom",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "How to set up a workplace period product program",
+    "description": "From first audit to steady-state service, in five steps.",
+    "datePublished": "2026-04-10",
+    "dateModified": "2026-04-10",
+    "inLanguage": "en-CA",
+    "articleSection": "Compliance",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/how-to-set-up-a-workplace-period-product-program",
+    "FR": "/fr/blogue/how-to-set-up-a-workplace-period-product-program"
+  },
+  "section_text": "Blog\n\n/\n\nCompliance\n\nHow to set up a workplace period product program\n\n2026-04-10\n\n8 min read\n\nA workplace program is five decisions executed once, then a route that runs itself. Here is the sequence that avoids the two classic mistakes: undersized units and forgotten washrooms.\n\nKey takeaways\n\nStart with a walked washroom audit, floor plans miss rooms, and the count is the bill of materials.\n\nBelow ~50 employees self-run can work; beyond that, supplier-stocked with logged restocking is the model that scales.\n\nInstall everything in one pass, start restocking the same week, and use weeks 3–8 as the measurement window.\n\nHand the program a permanent owner, programs die at the first personnel change without one.\n\n1. Audit every washroom. Not just the women's rooms. The federal standard includes men's and universal washrooms, and portfolios routinely miss them. Count stalls, note wall space, flag existing units.\n\n2. Decide the provision points. Free-vend dispensers at the vanity for visibility; a covered bin in every stall for disposal. The pairing matters, provision without disposal just moves the problem to the plumbing.\n\n3. Size to traffic, not headcount. A 40-unit dispenser in a high-traffic room runs dry in days. Use washroom traffic, not building population, to size units, then let fill data correct you.\n\n4. Convert, don't replace, where you can. Sound coin units take a conversion kit. Save the replacement budget for rooms that have nothing.\n\n5. Put it on a documented route. The program lives or dies on restocking. A dated per-washroom service log is both your compliance evidence and your early-warning system.\n\nStep zero: the washroom audit\n\nEvery program that later needs rework skipped the same step: counting the actual washrooms. Floor plans lie, single-occupancy rooms get missed, accessible rooms get missed, the washroom behind the loading dock gets missed. Walk the building once with a checklist: toilet rooms, stalls per room, existing dispensers and their condition, existing disposal units, wall space and mounting surfaces. The audit takes an hour per floor and converts the program from an estimate into a bill of materials.\n\nChoosing the operating model\n\nThree models exist, and the right one is mostly a function of headcount and sites:\n\nSelf-run — facilities buys cases, staff top up baskets or dispensers. Workable below roughly fifty employees on one site; the failure mode is the restock quietly stopping when its informal owner changes roles.\n\nSupplier-stocked — a service partner installs dispensers and runs scheduled restocking with logs. The model that scales; the service log doubles as the compliance record.\n\nHybrid — supplier handles dispensers and disposal on a route; facilities keeps a small buffer stock for events. Common in venues and schools where traffic spikes are booking-driven.\n\nProduct selection is part of credibility. Stock both tampons and pads, in more than one absorbency, from quality manufacturers. The program's reputation rides on the product working. Organic-cotton lines are worth offering where workforce preference leans that way; they cost more per unit and remove a common objection.\n\nThe first ninety days\n\nWeeks one and two: install dispensers and disposal units in every washroom in one pass per building, then start the restock schedule immediately. The gap between install and first restock is where programs stumble. Weeks three through eight: the measurement window; every restock visit logs consumption per washroom, and by week eight the real usage pattern replaces the launch estimate. Weeks nine through twelve: right-size the schedule against the data, usually two or three washrooms need a tighter cadence and several can loosen. And hand the program a permanent owner with the service contract as its operating system.\n\nA program is real when it survives its first personnel change. The service contract is what makes it survive.\n\nCommon failure modes, and the cheap insurance against each\n\nPrograms rarely fail loudly; they decay. The four decay patterns worth designing against: the champion leaves (insurance: the program lives in a service contract with a facilities owner, not in a person); the restock quietly stops (insurance: logged visits with a supplier, so a missed cycle is a contract breach someone notices, not a drawer that empties); the budget line gets challenged in year two (insurance: keep the one-page cost summary current, actual spend per employee, almost always below the estimate, ends the conversation); and the hardware ages ungracefully (insurance: specify commercial-grade units at launch, because replacing failed retail hardware in year two costs more than the difference did in year one).\n\nOne more piece of cheap insurance: write down what the program is. A half-page standard. What is stocked, where, at what cadence, who services it, who owns exceptions, survives reorganisations that would kill an informal arrangement. New facilities managers inherit a document instead of a mystery, and the program's tenth year looks like its first.\n\nFrequently asked\n\nHow long does a full program rollout take? +\n\nFor a single building: audit in week one, install in one pass during week two, restocking live the same week. The schedule right-sizes itself over the first two months of logged data. Multi-site portfolios stagger by building but follow the same per-site rhythm.\n\nWhat does a program cost to run? +\n\nProduct runs $1–3 per employee per year. Dispensers are one-time hardware in the low hundreds per unit installed. Scheduled restocking and disposal service price per washroom per visit and scale with building count, not headcount. For most offices the entire program costs less monthly than the coffee service.\n\nGet a cycle matched to your traffic\n\nBin count, frequency and price, within one business day.\n\nGet a quote",
+  "copy_sha256_without_whitespace": "ec5f5c59efdcc8e57b11918c1227710e3e66853bf97d67bd3e5d40e3560f7372",
+  "copy_codepoints_without_whitespace": 5930
+}

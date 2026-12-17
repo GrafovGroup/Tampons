@@ -1,0 +1,1530 @@
+{
+  "path": "/fr/blogue/period-products-for-schools-what-administrators-need",
+  "url": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need",
+  "language": "fr-CA",
+  "category": "articles",
+  "source": "archive/original/fr/blogue/period-products-for-schools-what-administrators-need/index.html",
+  "source_sha256": "aa9b7d56767cc6cad0c420cbf3d8a7e88af5f762f33dd66984a61b88bcc1b58d",
+  "title": "Produits menstruels à l'école : l'essentiel pour les administrations | Tampons.ca",
+  "description": "Gérer un programme scolaire provincial dans des dizaines d'établissements sans que cela devienne un second emploi.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/period-products-for-schools-what-administrators-need",
+    "fr-CA": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need",
+    "x-default": "https://tampons.ca/blog/period-products-for-schools-what-administrators-need"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Gérer un programme scolaire provincial dans des dizaines d'établissements sans que cela devienne un second emploi."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "Produits menstruels à l'école : l'essentiel pour les administrations | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Gérer un programme scolaire provincial dans des dizaines d'établissements sans que cela devienne un second emploi."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Produits menstruels à l'école : l'essentiel pour les administrations | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Gérer un programme scolaire provincial dans des dizaines d'établissements sans que cela devienne un second emploi."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/period-products-for-schools-what-administrators-need"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/period-products-for-schools-what-administrators-need"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "Produits menstruels à l'école : l'essentiel pour les administrations",
+      "description": "Gérer un programme scolaire provincial dans des dizaines d'établissements sans que cela devienne un second emploi.",
+      "datePublished": "2026-03-27",
+      "dateModified": "2026-03-27",
+      "inLanguage": "fr-CA",
+      "articleSection": "Écoles",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://tampons.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blogue",
+          "item": "https://tampons.ca/fr/blogue"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Produits menstruels à l'école : l'essentiel pour les administrations",
+          "item": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quelles provinces exigent la fourniture scolaire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'Ontario fournit les conseils scolaires par entente provinciale ; la Colombie-Britannique l'exige depuis 2019 ; plusieurs autres provinces financent des projets pilotes. Les détails évoluent vite, vérifiez la directive de votre conseil, mais la direction est uniforme : vers la fourniture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment gérer les préoccupations de vandalisme ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choisissez le matériel en conséquence : corps métallique, distribution unitaire, pièces mobiles minimales, fixations inviolables. Les conseils rapportent que le vandalisme se concentre dans les premières semaines puis chute. Le délai de réparation compte plus que la prévention : une unité brisée laissée brisée enseigne que le programme n'est pas réel."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Produits menstruels à l'école : l'essentiel pour les administrations",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Points clés",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Pourquoi les programmes scolaires diffèrent des programmes de bureau",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Le problème de conception qu'est la stigmatisation",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Fonctionner au rythme du calendrier scolaire",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Le volet financement et reddition de comptes",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Questions fréquentes",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/period-products-for-schools-what-administrators-need",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/period-products-for-schools-what-administrators-need",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/period-products-for-schools-what-administrators-need",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/period-products-for-schools-what-administrators-need",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/period-products-for-schools-what-administrators-need",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/period-products-for-schools-what-administrators-need"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/period-products-for-schools-what-administrators-need"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Écoles"
+        },
+        {
+          "kind": "h1",
+          "text": "Produits menstruels à l'école : l'essentiel pour les administrations"
+        },
+        {
+          "kind": "span",
+          "text": "2026-03-27"
+        },
+        {
+          "kind": "span",
+          "text": "Lecture de 6 min"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "La plupart des provinces financent maintenant des produits menstruels gratuits dans les écoles publiques. Le financement est la partie facile : la question opérationnelle est de gérer la fourniture dans trente établissements selon un calendrier scolaire."
+        },
+        {
+          "kind": "h2",
+          "text": "Points clés"
+        },
+        {
+          "kind": "li",
+          "text": "Les programmes scolaires servent des usagères qui ne peuvent sortir, payer, ni demander : la disponibilité doit être ambiante."
+        },
+        {
+          "kind": "li",
+          "text": "Les distributrices vont dans les salles de bains, pas au secrétariat ; le détour par le bureau mesure la stigmatisation."
+        },
+        {
+          "kind": "li",
+          "text": "Les unités antivandalisme à distribution simple survivent ; l'électronique non."
+        },
+        {
+          "kind": "li",
+          "text": "Suivez le calendrier scolaire : pointe de septembre, pause estivale, recharge avant la fête du Travail."
+        },
+        {
+          "kind": "p",
+          "text": "Distribuez au niveau des salles de bains, pas du secrétariat. Les programmes qui passent par le bureau sous-estiment le besoin réel et ajoutent une barrière de visibilité."
+        },
+        {
+          "kind": "p",
+          "text": "Attendez-vous à des pointes plus fortes qu'au bureau. Les changements de classe concentrent le trafic d'une journée en quelques minutes. Unités grande capacité et cycle de deux semaines en session : la spécification de départ."
+        },
+        {
+          "kind": "p",
+          "text": "Suspendez sans annuler. Étés, congés et examens changent tout. Une entente de conseil devrait suspendre le service automatiquement selon le calendrier scolaire."
+        },
+        {
+          "kind": "p",
+          "text": "Rapportez par école, facturez par conseil. La reddition de comptes se fait école par école ; l'approvisionnement, à l'échelle du conseil. Les registres doivent faire les deux."
+        },
+        {
+          "kind": "h2",
+          "text": "Pourquoi les programmes scolaires diffèrent des programmes de bureau"
+        },
+        {
+          "kind": "p",
+          "text": "Un programme scolaire sert une population qui ne peut pas sortir acheter le produit, qui souvent n'en a pas les moyens, et qui ne le demandera pas à un adulte. Ces trois faits guident chaque décision. La disponibilité doit être ambiante, dans la salle de bains, sans gardien : parce que l'hypothèse de bureau selon laquelle on peut attendre midi ne tient pas pour une élève de deuxième secondaire en plein cours. L'Ontario, la Colombie-Britannique et plusieurs provinces financent ou exigent maintenant la fourniture scolaire, et les conseils convergent vers le même schéma."
+        },
+        {
+          "kind": "li",
+          "text": "Distributrices dans les salles de bains, pas au secrétariat — le produit acheminé par le bureau mesure la stigmatisation, pas le besoin, et sous-estime la demande réelle plusieurs fois."
+        },
+        {
+          "kind": "li",
+          "text": "Unités antivandalisme à distribution simple — les salles de bains scolaires sont dures pour le matériel ; les mécanismes simples survivent, l'électronique astucieuse non."
+        },
+        {
+          "kind": "li",
+          "text": "Gamme d'absorptions — les plus jeunes ont besoin de produits plus légers et d'emballages plus clairs ; un programme à produit unique échoue discrètement auprès de ses plus jeunes usagères."
+        },
+        {
+          "kind": "h2",
+          "text": "Le problème de conception qu'est la stigmatisation"
+        },
+        {
+          "kind": "p",
+          "text": "Chaque barrière visible, demander au bureau, une fente à pièces, une distributrice bruyante, un emplacement visible du corridor, filtre exactement les élèves que le programme vise. La réponse : placement et normalité. Des unités dans chaque salle de bains, y compris non genrées, approvisionnées assez fiablement pour que l'usage soit banal. Les écoles rapportent le même schéma après le lancement : l'usage se stabilise en un mois, et les demandes au secrétariat cessent."
+        },
+        {
+          "kind": "blockquote",
+          "text": "Un programme scolaire fonctionne quand une élève peut répondre au besoin sans parler à personne. Chaque point de contrôle humain est une fuite."
+        },
+        {
+          "kind": "h2",
+          "text": "Fonctionner au rythme du calendrier scolaire"
+        },
+        {
+          "kind": "p",
+          "text": "Le trafic scolaire est le plus calendaire de tous les types d'installations. Septembre monte en flèche ; décembre et la relâche tombent à zéro ; juin s'étiole. Un calendrier fixe gaspille des visites l'été et sous-approvisionne septembre. Le schéma qui fonctionne : service complet en session avec marge de septembre, suspension estivale avec recharge avant la fête du Travail pour ouvrir l'année plein. Les conseils multi-écoles consolident cela en un contrat de tournée avec registres par école : ce qui produit aussi la documentation que demandent les conseillers et comités de parents au renouvellement budgétaire."
+        },
+        {
+          "kind": "h2",
+          "text": "Le volet financement et reddition de comptes"
+        },
+        {
+          "kind": "p",
+          "text": "Là où le financement provincial existe, il arrive avec des attentes de reddition : les conseils doivent montrer que l'argent est devenu de la disponibilité, pas de l'inventaire en réserve. Le modèle du contrat de service y répond automatiquement : les registres de recharge par école sont le rapport, montrant le produit livré aux salles de bains à des dates et volumes. Les conseils qui distribuent informellement par le secrétariat n'ont aucun équivalent et reconstruisent des estimations au moment du rapport. Deuxième réalité : les subventions couvrent le produit plus volontiers que l'infrastructure ; distributrices et unités d'élimination sont généralement un poste d'immobilisation du conseil. Les budgéter une fois, à l'échelle du conseil, à une spécification standard coûte moins que l'achat école par école et produit un programme uniforme que l'entretien peut soutenir."
+        },
+        {
+          "kind": "p",
+          "text": "Pour le dossier interne, le lien avec l'assiduité est la carte la plus forte : les élèves sondées rapportent manquer des heures de classe quand les produits manquent, et un programme en salle de bains répond au moment exact du besoin. Un programme qui garde même quelques élèves par école en classe pendant ces heures paie son coût d'exploitation en temps d'enseignement financé : un argument que les conseils comprennent nativement."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "kind": "button",
+          "text": "Quelles provinces exigent la fourniture scolaire ? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "L'Ontario fournit les conseils scolaires par entente provinciale ; la Colombie-Britannique l'exige depuis 2019 ; plusieurs autres provinces financent des projets pilotes. Les détails évoluent vite, vérifiez la directive de votre conseil, mais la direction est uniforme : vers la fourniture."
+        },
+        {
+          "kind": "button",
+          "text": "Comment gérer les préoccupations de vandalisme ? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Choisissez le matériel en conséquence : corps métallique, distribution unitaire, pièces mobiles minimales, fixations inviolables. Les conseils rapportent que le vandalisme se concentre dans les premières semaines puis chute. Le délai de réparation compte plus que la prévention : une unité brisée laissée brisée enseigne que le programme n'est pas réel."
+        },
+        {
+          "kind": "text",
+          "text": "Un cycle adapté à votre trafic"
+        },
+        {
+          "kind": "text",
+          "text": "Nombre de contenants, fréquence et prix, en un jour ouvrable."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "Quelles provinces exigent la fourniture scolaire ?",
+      "answer": "L'Ontario fournit les conseils scolaires par entente provinciale ; la Colombie-Britannique l'exige depuis 2019 ; plusieurs autres provinces financent des projets pilotes. Les détails évoluent vite, vérifiez la directive de votre conseil, mais la direction est uniforme : vers la fourniture.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "Comment gérer les préoccupations de vandalisme ?",
+      "answer": "Choisissez le matériel en conséquence : corps métallique, distribution unitaire, pièces mobiles minimales, fixations inviolables. Les conseils rapportent que le vandalisme se concentre dans les premières semaines puis chute. Le délai de réparation compte plus que la prévention : une unité brisée laissée brisée enseigne que le programme n'est pas réel.",
+      "expanded": false
+    }
+  ],
+  "amounts": [],
+  "quotations": [
+    "Un programme scolaire fonctionne quand une élève peut répondre au besoin sans parler à personne. Chaque point de contrôle humain est une fuite."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Produits menstruels à l'école : l'essentiel pour les administrations",
+    "description": "Gérer un programme scolaire provincial dans des dizaines d'établissements sans que cela devienne un second emploi.",
+    "datePublished": "2026-03-27",
+    "dateModified": "2026-03-27",
+    "inLanguage": "fr-CA",
+    "articleSection": "Écoles",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/period-products-for-schools-what-administrators-need",
+    "FR": "/fr/blogue/period-products-for-schools-what-administrators-need"
+  },
+  "section_text": "Blogue\n\n/\n\nÉcoles\n\nProduits menstruels à l'école : l'essentiel pour les administrations\n\n2026-03-27\n\nLecture de 6 min\n\nLa plupart des provinces financent maintenant des produits menstruels gratuits dans les écoles publiques. Le financement est la partie facile : la question opérationnelle est de gérer la fourniture dans trente établissements selon un calendrier scolaire.\n\nPoints clés\n\nLes programmes scolaires servent des usagères qui ne peuvent sortir, payer, ni demander : la disponibilité doit être ambiante.\n\nLes distributrices vont dans les salles de bains, pas au secrétariat ; le détour par le bureau mesure la stigmatisation.\n\nLes unités antivandalisme à distribution simple survivent ; l'électronique non.\n\nSuivez le calendrier scolaire : pointe de septembre, pause estivale, recharge avant la fête du Travail.\n\nDistribuez au niveau des salles de bains, pas du secrétariat. Les programmes qui passent par le bureau sous-estiment le besoin réel et ajoutent une barrière de visibilité.\n\nAttendez-vous à des pointes plus fortes qu'au bureau. Les changements de classe concentrent le trafic d'une journée en quelques minutes. Unités grande capacité et cycle de deux semaines en session : la spécification de départ.\n\nSuspendez sans annuler. Étés, congés et examens changent tout. Une entente de conseil devrait suspendre le service automatiquement selon le calendrier scolaire.\n\nRapportez par école, facturez par conseil. La reddition de comptes se fait école par école ; l'approvisionnement, à l'échelle du conseil. Les registres doivent faire les deux.\n\nPourquoi les programmes scolaires diffèrent des programmes de bureau\n\nUn programme scolaire sert une population qui ne peut pas sortir acheter le produit, qui souvent n'en a pas les moyens, et qui ne le demandera pas à un adulte. Ces trois faits guident chaque décision. La disponibilité doit être ambiante, dans la salle de bains, sans gardien : parce que l'hypothèse de bureau selon laquelle on peut attendre midi ne tient pas pour une élève de deuxième secondaire en plein cours. L'Ontario, la Colombie-Britannique et plusieurs provinces financent ou exigent maintenant la fourniture scolaire, et les conseils convergent vers le même schéma.\n\nDistributrices dans les salles de bains, pas au secrétariat — le produit acheminé par le bureau mesure la stigmatisation, pas le besoin, et sous-estime la demande réelle plusieurs fois.\n\nUnités antivandalisme à distribution simple — les salles de bains scolaires sont dures pour le matériel ; les mécanismes simples survivent, l'électronique astucieuse non.\n\nGamme d'absorptions — les plus jeunes ont besoin de produits plus légers et d'emballages plus clairs ; un programme à produit unique échoue discrètement auprès de ses plus jeunes usagères.\n\nLe problème de conception qu'est la stigmatisation\n\nChaque barrière visible, demander au bureau, une fente à pièces, une distributrice bruyante, un emplacement visible du corridor, filtre exactement les élèves que le programme vise. La réponse : placement et normalité. Des unités dans chaque salle de bains, y compris non genrées, approvisionnées assez fiablement pour que l'usage soit banal. Les écoles rapportent le même schéma après le lancement : l'usage se stabilise en un mois, et les demandes au secrétariat cessent.\n\nUn programme scolaire fonctionne quand une élève peut répondre au besoin sans parler à personne. Chaque point de contrôle humain est une fuite.\n\nFonctionner au rythme du calendrier scolaire\n\nLe trafic scolaire est le plus calendaire de tous les types d'installations. Septembre monte en flèche ; décembre et la relâche tombent à zéro ; juin s'étiole. Un calendrier fixe gaspille des visites l'été et sous-approvisionne septembre. Le schéma qui fonctionne : service complet en session avec marge de septembre, suspension estivale avec recharge avant la fête du Travail pour ouvrir l'année plein. Les conseils multi-écoles consolident cela en un contrat de tournée avec registres par école : ce qui produit aussi la documentation que demandent les conseillers et comités de parents au renouvellement budgétaire.\n\nLe volet financement et reddition de comptes\n\nLà où le financement provincial existe, il arrive avec des attentes de reddition : les conseils doivent montrer que l'argent est devenu de la disponibilité, pas de l'inventaire en réserve. Le modèle du contrat de service y répond automatiquement : les registres de recharge par école sont le rapport, montrant le produit livré aux salles de bains à des dates et volumes. Les conseils qui distribuent informellement par le secrétariat n'ont aucun équivalent et reconstruisent des estimations au moment du rapport. Deuxième réalité : les subventions couvrent le produit plus volontiers que l'infrastructure ; distributrices et unités d'élimination sont généralement un poste d'immobilisation du conseil. Les budgéter une fois, à l'échelle du conseil, à une spécification standard coûte moins que l'achat école par école et produit un programme uniforme que l'entretien peut soutenir.\n\nPour le dossier interne, le lien avec l'assiduité est la carte la plus forte : les élèves sondées rapportent manquer des heures de classe quand les produits manquent, et un programme en salle de bains répond au moment exact du besoin. Un programme qui garde même quelques élèves par école en classe pendant ces heures paie son coût d'exploitation en temps d'enseignement financé : un argument que les conseils comprennent nativement.\n\nQuestions fréquentes\n\nQuelles provinces exigent la fourniture scolaire ? +\n\nL'Ontario fournit les conseils scolaires par entente provinciale ; la Colombie-Britannique l'exige depuis 2019 ; plusieurs autres provinces financent des projets pilotes. Les détails évoluent vite, vérifiez la directive de votre conseil, mais la direction est uniforme : vers la fourniture.\n\nComment gérer les préoccupations de vandalisme ? +\n\nChoisissez le matériel en conséquence : corps métallique, distribution unitaire, pièces mobiles minimales, fixations inviolables. Les conseils rapportent que le vandalisme se concentre dans les premières semaines puis chute. Le délai de réparation compte plus que la prévention : une unité brisée laissée brisée enseigne que le programme n'est pas réel.\n\nUn cycle adapté à votre trafic\n\nNombre de contenants, fréquence et prix, en un jour ouvrable.\n\nDemander une soumission",
+  "copy_sha256_without_whitespace": "e977146ad3a8682ba7c3cd7df1cfc11636909cc7e84c7ebc8670bf9ca3990380",
+  "copy_codepoints_without_whitespace": 6651
+}

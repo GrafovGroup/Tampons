@@ -1,0 +1,1519 @@
+{
+  "path": "/service-areas/edmonton",
+  "url": "https://tampons.ca/service-areas/edmonton",
+  "language": "en-CA",
+  "category": "cities",
+  "source": "archive/original/service-areas/edmonton/index.html",
+  "source_sha256": "aec0f25d36b162e34b919030909b9c20238788ffbc020ee9e3113b2c12d2976a",
+  "title": "Washroom service in Edmonton | Tampons.ca",
+  "description": "Routes cover Downtown, the University district and South Edmonton Common, anchored in government and campus facilities.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/service-areas/edmonton",
+  "alternates": {
+    "en-CA": "https://tampons.ca/service-areas/edmonton",
+    "fr-CA": "https://tampons.ca/fr/zones-desservies/edmonton",
+    "x-default": "https://tampons.ca/service-areas/edmonton"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Routes cover Downtown, the University district and South Edmonton Common, anchored in government and campus facilities."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "brn6pa-_z5qNhbHWkvcS38L9gf2NCRzMOZhxC6Kp7BU"
+    },
+    {
+      "property": "og:title",
+      "content": "Washroom service in Edmonton | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Routes cover Downtown, the University district and South Edmonton Common, anchored in government and campus facilities."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/service-areas/edmonton"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Washroom service in Edmonton | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Routes cover Downtown, the University district and South Edmonton Common, anchored in government and campus facilities."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/service-areas/edmonton"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/service-areas/edmonton"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/zones-desservies/edmonton"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/service-areas/edmonton"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Independent Canadian B2B supplier of feminine-care products and washroom services for facilities, bulk supply, dispensers, sanitary disposal and scheduled restocking.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Facility feminine-care supply & washroom service",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tampons.ca"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Service areas",
+          "item": "https://tampons.ca/service-areas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Edmonton"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you service all of Edmonton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our route days cover central Edmonton and the surrounding employment areas, and most addresses sit between existing stops rather than at the end of a dedicated trip, which is what keeps the rate competitive. Outlying sites ride the same route when they fit the day; where they do not, we switch to scheduled supply coordinated with your existing freight so restocking still lands on a predictable date rather than whenever a truck happens to be nearby. A portfolio spread across several cities stays on one contract with per-site service logs and a single consolidated invoice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often are bins serviced in Edmonton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most washrooms run on a 2 to 4 week cycle. We set frequency per washroom rather than per building, so a high-traffic tower can move to 2 weeks while a quieter floor in the same portfolio holds at 8 or 13. The first two months are a measurement window: every visit logs the fill level, and the schedule is then trued against that real data instead of the estimate we started from. A logged early fill automatically flags that washroom for review, so a cycle tightens before a second overflow rather than after a complaint."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which rules apply to employers in AB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two regimes overlap. Federally regulated employers — banks, telecom, interprovincial transport, federal Crown corporations — have been required since December 2023 to provide menstrual products free of charge in every toilet room, with a covered receptacle in each stall. Everyone else follows AB rules. Our provincial compliance page breaks both down and links the source regulations; in practice many provincially regulated employers adopt the federal standard voluntarily, because the direction of travel is uniform and retrofitting under a deadline costs more than adopting early."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Feminine-care supply and service in Edmonton",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Service note — Edmonton",
+      "id": "service-note-edmonton"
+    },
+    {
+      "level": 2,
+      "text": "Key sectors we serve in Edmonton",
+      "id": "key-sectors-we-serve-in-edmonton"
+    },
+    {
+      "level": 2,
+      "text": "Business districts on our routes",
+      "id": "business-districts-on-our-routes"
+    },
+    {
+      "level": 2,
+      "text": "How service runs in Edmonton",
+      "id": "how-service-runs-in-edmonton"
+    },
+    {
+      "level": 2,
+      "text": "Service in Edmonton: common questions",
+      "id": "service-in-edmonton-common-questions"
+    },
+    {
+      "level": 3,
+      "text": "Do you service all of Edmonton?",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "How often are bins serviced in Edmonton?",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Which rules apply to employers in AB?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Tell us how many washrooms. We'll do the rest.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/edmonton",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All services",
+      "href": "/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary disposal service",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispensers & installation",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Washroom restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All equipment",
+      "href": "/products",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Disposal bins",
+      "href": "/products/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk products",
+      "href": "/products/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All industries",
+      "href": "/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Offices",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Schools",
+      "href": "/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Healthcare",
+      "href": "/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Property management",
+      "href": "/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto & the GTA",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/service-areas/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/service-areas/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All provinces & territories",
+      "href": "/menstrual-equity-laws",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Quebec",
+      "href": "/menstrual-equity-laws/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "British Columbia",
+      "href": "/menstrual-equity-laws/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All guides",
+      "href": "/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary waste disposal guide",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How the service works",
+      "href": "/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choosing dispensers",
+      "href": "/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/service-areas/edmonton",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/edmonton",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/zones-desservies/edmonton",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/edmonton",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Home",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "AB rules →",
+      "href": "/menstrual-equity-laws/alberta",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/alberta",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Get a quote →",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Sanitary disposal",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispensers",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Workplace program",
+      "href": "/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Laws by province",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Industries",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/service-areas/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How we supply",
+      "href": "/how-we-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-we-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "About",
+      "href": "/about",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/about",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Privacy",
+      "href": "/privacy",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/privacy",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Terms",
+      "href": "/terms",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/terms",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All services",
+          "href": "/services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal service",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers & installation",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Washroom restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Equipment",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All equipment",
+          "href": "/products"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Disposal bins",
+          "href": "/products/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk products",
+          "href": "/products/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Industries",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All industries",
+          "href": "/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Offices",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Schools",
+          "href": "/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Healthcare",
+          "href": "/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Property management",
+          "href": "/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Service areas",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto & the GTA",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/service-areas/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/service-areas/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Compliance",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All provinces & territories",
+          "href": "/menstrual-equity-laws"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec",
+          "href": "/menstrual-equity-laws/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "British Columbia",
+          "href": "/menstrual-equity-laws/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All guides",
+          "href": "/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary waste disposal guide",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "How the service works",
+          "href": "/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choosing dispensers",
+          "href": "/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/service-areas/edmonton"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/zones-desservies/edmonton"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "a",
+          "text": "Service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Edmonton"
+        },
+        {
+          "kind": "h1",
+          "text": "Feminine-care supply and service in Edmonton"
+        },
+        {
+          "kind": "p",
+          "text": "Facility feminine-care in Edmonton is supplied and serviced by Tampons.ca on scheduled routes, with cycles of 2 to 13 weeks set per washroom. Routes cover Downtown, the University district and South Edmonton Common, anchored in government and campus facilities."
+        },
+        {
+          "kind": "h2",
+          "text": "Service note — Edmonton",
+          "id": "service-note-edmonton"
+        },
+        {
+          "kind": "p",
+          "text": "Provincial-capital government buildings follow procurement windows. We align installs to fiscal-year cycles and provide the documentation procurement asks for."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Key sectors we serve in Edmonton",
+          "id": "key-sectors-we-serve-in-edmonton"
+        },
+        {
+          "kind": "p",
+          "text": "Demand in Edmonton concentrates in 5 sectors, each with its own washroom traffic pattern and service cadence. An office floor holds steady weekday volume and usually settles on a four-week disposal cycle; a teaching hospital or clinic network runs on infection-prevention rules requiring no-touch units and full-unit exchange; a campus empties over the summer and surges every September; hospitality moves with bookings rather than business hours. We set frequency per washroom rather than per building, so one contract carries several of these patterns across the same portfolio without averaging them into a schedule that fits none of them:"
+        },
+        {
+          "kind": "span",
+          "text": "Government of Alberta offices"
+        },
+        {
+          "kind": "span",
+          "text": "University of Alberta campus"
+        },
+        {
+          "kind": "span",
+          "text": "Hospitals and health facilities"
+        },
+        {
+          "kind": "span",
+          "text": "Large retail centres"
+        },
+        {
+          "kind": "span",
+          "text": "Institutional buyers"
+        },
+        {
+          "kind": "h2",
+          "text": "Business districts on our routes",
+          "id": "business-districts-on-our-routes"
+        },
+        {
+          "kind": "p",
+          "text": "Route days in Edmonton cover 5 districts, so most addresses sit between existing stops rather than at the end of a special trip. That proximity sets the rate: a building on an existing day carries a fraction of the travel cost of an isolated call-out, and the difference shows up directly on the quote rather than in a line item labelled fuel. Access rules matter as much as distance, because a tower that only permits loading-dock service in an early-morning window and a suburban site with direct entry are different scheduling problems even when they sit two kilometres apart:"
+        },
+        {
+          "kind": "span",
+          "text": "Downtown"
+        },
+        {
+          "kind": "span",
+          "text": "University — Garneau"
+        },
+        {
+          "kind": "span",
+          "text": "South Edmonton Common"
+        },
+        {
+          "kind": "span",
+          "text": "West Edmonton"
+        },
+        {
+          "kind": "span",
+          "text": "Government Centre"
+        },
+        {
+          "kind": "h2",
+          "text": "How service runs in Edmonton",
+          "id": "how-service-runs-in-edmonton"
+        },
+        {
+          "kind": "p",
+          "text": "Edmonton is a provincial-capital market: government facilities, a major campus and health networks drive demand, and extreme-cold winters concentrate usage indoors across long seasons."
+        },
+        {
+          "kind": "p",
+          "text": "Edmonton's washroom portfolio is more institutional than corporate: the legislature precinct, Government Centre, the university's hospital cluster and a ring of school divisions put a large share of the city's washrooms under public-sector procurement, with its RFP cycles and documentation requirements. Winter is the operational fact everyone underestimates, minus-thirty access to suburban sites, dock doors that cannot stay open, and January's gym-and-rec-centre surge landing in the same weeks as the worst route conditions. Schedules here are built with winter contingency, not adjusted for it after. Route days here also stage our accounts in St. Albert, Sherwood Park and Leduc."
+        },
+        {
+          "kind": "a",
+          "text": "AB rules →",
+          "href": "/menstrual-equity-laws/alberta"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "White service van on a downtown route, high-rise towers behind",
+          "src": "/images/slot-city-route.webp"
+        },
+        {
+          "kind": "text",
+          "text": "Capital-region route"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Service in Edmonton: common questions",
+          "id": "service-in-edmonton-common-questions"
+        },
+        {
+          "kind": "h3",
+          "text": "Do you service all of Edmonton?"
+        },
+        {
+          "kind": "p",
+          "text": "Yes. Our route days cover central Edmonton and the surrounding employment areas, and most addresses sit between existing stops rather than at the end of a dedicated trip, which is what keeps the rate competitive. Outlying sites ride the same route when they fit the day; where they do not, we switch to scheduled supply coordinated with your existing freight so restocking still lands on a predictable date rather than whenever a truck happens to be nearby. A portfolio spread across several cities stays on one contract with per-site service logs and a single consolidated invoice."
+        },
+        {
+          "kind": "h3",
+          "text": "How often are bins serviced in Edmonton?"
+        },
+        {
+          "kind": "p",
+          "text": "Most washrooms run on a 2 to 4 week cycle. We set frequency per washroom rather than per building, so a high-traffic tower can move to 2 weeks while a quieter floor in the same portfolio holds at 8 or 13. The first two months are a measurement window: every visit logs the fill level, and the schedule is then trued against that real data instead of the estimate we started from. A logged early fill automatically flags that washroom for review, so a cycle tightens before a second overflow rather than after a complaint."
+        },
+        {
+          "kind": "h3",
+          "text": "Which rules apply to employers in AB?"
+        },
+        {
+          "kind": "p",
+          "text": "Two regimes overlap. Federally regulated employers — banks, telecom, interprovincial transport, federal Crown corporations — have been required since December 2023 to provide menstrual products free of charge in every toilet room, with a covered receptacle in each stall. Everyone else follows AB rules. Our provincial compliance page breaks both down and links the source regulations; in practice many provincially regulated employers adopt the federal standard voluntarily, because the direction of travel is uniform and retrofitting under a deadline costs more than adopting early."
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Tell us how many washrooms. We'll do the rest."
+        },
+        {
+          "kind": "p",
+          "text": "A structured quote inside two business days. No cart, no commitment. A placement plan and a price."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote →",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Independent Canadian supplier of feminine-care products and washroom service."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Workplace program",
+          "href": "/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Resources"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Laws by province",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Industries",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "text",
+          "text": "Coverage"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/service-areas/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        },
+        {
+          "kind": "text",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "a",
+          "text": "How we supply",
+          "href": "/how-we-supply"
+        },
+        {
+          "kind": "a",
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Privacy",
+          "href": "/privacy"
+        },
+        {
+          "kind": "a",
+          "text": "Terms",
+          "href": "/terms"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "General information only. Not legal advice."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "inline",
+      "question": "Do you service all of Edmonton?",
+      "answer": "Yes. Our route days cover central Edmonton and the surrounding employment areas, and most addresses sit between existing stops rather than at the end of a dedicated trip, which is what keeps the rate competitive. Outlying sites ride the same route when they fit the day; where they do not, we switch to scheduled supply coordinated with your existing freight so restocking still lands on a predictable date rather than whenever a truck happens to be nearby. A portfolio spread across several cities stays on one contract with per-site service logs and a single consolidated invoice."
+    },
+    {
+      "format": "inline",
+      "question": "How often are bins serviced in Edmonton?",
+      "answer": "Most washrooms run on a 2 to 4 week cycle. We set frequency per washroom rather than per building, so a high-traffic tower can move to 2 weeks while a quieter floor in the same portfolio holds at 8 or 13. The first two months are a measurement window: every visit logs the fill level, and the schedule is then trued against that real data instead of the estimate we started from. A logged early fill automatically flags that washroom for review, so a cycle tightens before a second overflow rather than after a complaint."
+    },
+    {
+      "format": "inline",
+      "question": "Which rules apply to employers in AB?",
+      "answer": "Two regimes overlap. Federally regulated employers — banks, telecom, interprovincial transport, federal Crown corporations — have been required since December 2023 to provide menstrual products free of charge in every toilet room, with a covered receptacle in each stall. Everyone else follows AB rules. Our provincial compliance page breaks both down and links the source regulations; in practice many provincially regulated employers adopt the federal standard voluntarily, because the direction of travel is uniform and retrofitting under a deadline costs more than adopting early."
+    }
+  ],
+  "amounts": [],
+  "quotations": [],
+  "images": [
+    {
+      "src": "/images/slot-city-route.webp",
+      "alt": "White service van on a downtown route, high-rise towers behind",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%"
+    }
+  ],
+  "local": {
+    "province_code": "AB",
+    "jurisdiction": "/menstrual-equity-laws/alberta",
+    "note": "Provincial-capital government buildings follow procurement windows. We align installs to fiscal-year cycles and provide the documentation procurement asks for.",
+    "sectors": [
+      "Government of Alberta offices",
+      "University of Alberta campus",
+      "Hospitals and health facilities",
+      "Large retail centres",
+      "Institutional buyers"
+    ],
+    "districts": [
+      "Downtown",
+      "University — Garneau",
+      "South Edmonton Common",
+      "West Edmonton",
+      "Government Centre"
+    ]
+  },
+  "switches": {
+    "EN": "/service-areas/edmonton",
+    "FR": "/fr/zones-desservies/edmonton"
+  },
+  "section_text": "Home\n\n/\n\nService areas\n\n/\n\nEdmonton\n\nFeminine-care supply and service in Edmonton\n\nFacility feminine-care in Edmonton is supplied and serviced by Tampons.ca on scheduled routes, with cycles of 2 to 13 weeks set per washroom. Routes cover Downtown, the University district and South Edmonton Common, anchored in government and campus facilities.\n\nService note — Edmonton\n\nProvincial-capital government buildings follow procurement windows. We align installs to fiscal-year cycles and provide the documentation procurement asks for.\n\nKey sectors we serve in Edmonton\n\nDemand in Edmonton concentrates in 5 sectors, each with its own washroom traffic pattern and service cadence. An office floor holds steady weekday volume and usually settles on a four-week disposal cycle; a teaching hospital or clinic network runs on infection-prevention rules requiring no-touch units and full-unit exchange; a campus empties over the summer and surges every September; hospitality moves with bookings rather than business hours. We set frequency per washroom rather than per building, so one contract carries several of these patterns across the same portfolio without averaging them into a schedule that fits none of them:\n\nGovernment of Alberta offices\n\nUniversity of Alberta campus\n\nHospitals and health facilities\n\nLarge retail centres\n\nInstitutional buyers\n\nBusiness districts on our routes\n\nRoute days in Edmonton cover 5 districts, so most addresses sit between existing stops rather than at the end of a special trip. That proximity sets the rate: a building on an existing day carries a fraction of the travel cost of an isolated call-out, and the difference shows up directly on the quote rather than in a line item labelled fuel. Access rules matter as much as distance, because a tower that only permits loading-dock service in an early-morning window and a suburban site with direct entry are different scheduling problems even when they sit two kilometres apart:\n\nDowntown\n\nUniversity — Garneau\n\nSouth Edmonton Common\n\nWest Edmonton\n\nGovernment Centre\n\nHow service runs in Edmonton\n\nEdmonton is a provincial-capital market: government facilities, a major campus and health networks drive demand, and extreme-cold winters concentrate usage indoors across long seasons.\n\nEdmonton's washroom portfolio is more institutional than corporate: the legislature precinct, Government Centre, the university's hospital cluster and a ring of school divisions put a large share of the city's washrooms under public-sector procurement, with its RFP cycles and documentation requirements. Winter is the operational fact everyone underestimates, minus-thirty access to suburban sites, dock doors that cannot stay open, and January's gym-and-rec-centre surge landing in the same weeks as the worst route conditions. Schedules here are built with winter contingency, not adjusted for it after. Route days here also stage our accounts in St. Albert, Sherwood Park and Leduc.\n\nAB rules →\n\nCapital-region route\n\nService in Edmonton: common questions\n\nDo you service all of Edmonton?\n\nYes. Our route days cover central Edmonton and the surrounding employment areas, and most addresses sit between existing stops rather than at the end of a dedicated trip, which is what keeps the rate competitive. Outlying sites ride the same route when they fit the day; where they do not, we switch to scheduled supply coordinated with your existing freight so restocking still lands on a predictable date rather than whenever a truck happens to be nearby. A portfolio spread across several cities stays on one contract with per-site service logs and a single consolidated invoice.\n\nHow often are bins serviced in Edmonton?\n\nMost washrooms run on a 2 to 4 week cycle. We set frequency per washroom rather than per building, so a high-traffic tower can move to 2 weeks while a quieter floor in the same portfolio holds at 8 or 13. The first two months are a measurement window: every visit logs the fill level, and the schedule is then trued against that real data instead of the estimate we started from. A logged early fill automatically flags that washroom for review, so a cycle tightens before a second overflow rather than after a complaint.\n\nWhich rules apply to employers in AB?\n\nTwo regimes overlap. Federally regulated employers — banks, telecom, interprovincial transport, federal Crown corporations — have been required since December 2023 to provide menstrual products free of charge in every toilet room, with a covered receptacle in each stall. Everyone else follows AB rules. Our provincial compliance page breaks both down and links the source regulations; in practice many provincially regulated employers adopt the federal standard voluntarily, because the direction of travel is uniform and retrofitting under a deadline costs more than adopting early.",
+  "copy_sha256_without_whitespace": "0d3a103b0c020cb7dfa54622b2d961dd0875e741cd4bebd4183ebfa50b89807f",
+  "copy_codepoints_without_whitespace": 5092
+}

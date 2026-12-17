@@ -1,0 +1,1597 @@
+{
+  "path": "/products/tampons",
+  "url": "https://tampons.ca/products/tampons",
+  "language": "en-CA",
+  "category": "products",
+  "source": "archive/original/products/tampons/index.html",
+  "source_sha256": "38c8b8a5f4adc37a638b5bab2046540456128e29f64cce707c12bea2cf5bed15",
+  "title": "Bulk tampons — facility equipment | Tampons.ca",
+  "description": "Dispenser-compatible tampons in institutional cases, conventional and organic cotton, brand-neutral, matched to the columns of the units on your walls.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/products/tampons",
+  "alternates": {
+    "en-CA": "https://tampons.ca/products/tampons",
+    "fr-CA": "https://tampons.ca/fr/produits/tampons",
+    "x-default": "https://tampons.ca/products/tampons"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Dispenser-compatible tampons in institutional cases, conventional and organic cotton, brand-neutral, matched to the columns of the units on your walls."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "brn6pa-_z5qNhbHWkvcS38L9gf2NCRzMOZhxC6Kp7BU"
+    },
+    {
+      "property": "og:title",
+      "content": "Bulk tampons — facility equipment | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Dispenser-compatible tampons in institutional cases, conventional and organic cotton, brand-neutral, matched to the columns of the units on your walls."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/products/tampons"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Bulk tampons — facility equipment | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Dispenser-compatible tampons in institutional cases, conventional and organic cotton, brand-neutral, matched to the columns of the units on your walls."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/products/tampons"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/products/tampons"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/produits/tampons"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/products/tampons"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Independent Canadian B2B supplier of feminine-care products and washroom services for facilities, bulk supply, dispensers, sanitary disposal and scheduled restocking.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Facility feminine-care supply & washroom service",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tampons.ca"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Equipment"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bulk tampons"
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BreadcrumbList"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Tampons in case quantities",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Formats and cases",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "How bulk tampons are serviced",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Choosing the right specification",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Where we service it",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Tell us how many washrooms. We'll do the rest.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/tampons",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All services",
+      "href": "/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary disposal service",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispensers & installation",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Washroom restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All equipment",
+      "href": "/products",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Disposal bins",
+      "href": "/products/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk products",
+      "href": "/products/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All industries",
+      "href": "/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Offices",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Schools",
+      "href": "/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Healthcare",
+      "href": "/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Property management",
+      "href": "/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto & the GTA",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/service-areas/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/service-areas/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All provinces & territories",
+      "href": "/menstrual-equity-laws",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Quebec",
+      "href": "/menstrual-equity-laws/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "British Columbia",
+      "href": "/menstrual-equity-laws/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All guides",
+      "href": "/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary waste disposal guide",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How the service works",
+      "href": "/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choosing dispensers",
+      "href": "/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/products/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Home",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Have your washrooms sized →",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "See the bulk supply service",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Toronto",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Montreal",
+      "href": "/service-areas/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Vancouver",
+      "href": "/service-areas/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Calgary",
+      "href": "/service-areas/calgary",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/calgary",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Edmonton",
+      "href": "/service-areas/edmonton",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/edmonton",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Ottawa",
+      "href": "/service-areas/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Winnipeg",
+      "href": "/service-areas/winnipeg",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/winnipeg",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Quebec City",
+      "href": "/service-areas/quebec-city",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/quebec-city",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Hamilton",
+      "href": "/service-areas/hamilton",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/hamilton",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Halifax",
+      "href": "/service-areas/halifax",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/halifax",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "All 25 service areas →",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Get a quote →",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Sanitary disposal",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispensers",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Workplace program",
+      "href": "/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Laws by province",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Industries",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/service-areas/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How we supply",
+      "href": "/how-we-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-we-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "About",
+      "href": "/about",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/about",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Privacy",
+      "href": "/privacy",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/privacy",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Terms",
+      "href": "/terms",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/terms",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All services",
+          "href": "/services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal service",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers & installation",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Washroom restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Equipment",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All equipment",
+          "href": "/products"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Disposal bins",
+          "href": "/products/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk products",
+          "href": "/products/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Industries",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All industries",
+          "href": "/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Offices",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Schools",
+          "href": "/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Healthcare",
+          "href": "/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Property management",
+          "href": "/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Service areas",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto & the GTA",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/service-areas/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/service-areas/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Compliance",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All provinces & territories",
+          "href": "/menstrual-equity-laws"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec",
+          "href": "/menstrual-equity-laws/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "British Columbia",
+          "href": "/menstrual-equity-laws/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All guides",
+          "href": "/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary waste disposal guide",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "How the service works",
+          "href": "/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choosing dispensers",
+          "href": "/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/products/tampons"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Equipment"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Bulk tampons"
+        },
+        {
+          "kind": "h1",
+          "text": "Tampons in case quantities"
+        },
+        {
+          "kind": "p",
+          "text": "Dispenser-compatible tampons in institutional cases, conventional and organic cotton, brand-neutral, matched to the columns of the units on your walls."
+        },
+        {
+          "kind": "p",
+          "text": "Facility tampon supply is a different problem from retail: the unit that matters is the case, the format that matters is the dispenser column, and the metric that matters is columns-never-empty. We stock regular and super absorbencies in both conventional and certified organic cotton, packaged for standard commercial dispenser formats, and sized to your usage data so cases arrive as columns empty. Absorbency classes are set by regulation, so a super is a super across every line we carry. What changes between lines is the cotton, the certification paperwork and the price per case, and the restock log tells you within a quarter which mix your workforce actually draws."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Formats and cases"
+        },
+        {
+          "kind": "table",
+          "columns": [
+            "Format",
+            "Case",
+            "Cotton",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Regular, applicator",
+              "500 / case",
+              "Both",
+              "The dispenser-column standard"
+            ],
+            [
+              "Super, applicator",
+              "500 / case",
+              "Both",
+              "Mixed columns available on request"
+            ],
+            [
+              "Compact / digital",
+              "600 / case",
+              "Organic",
+              "For vanity baskets and kits"
+            ],
+            [
+              "Starter mix",
+              "Custom",
+              "Both",
+              "Per-washroom opening order"
+            ]
+          ]
+        },
+        {
+          "kind": "a",
+          "text": "Have your washrooms sized →",
+          "href": "/get-a-quote"
+        },
+        {
+          "kind": "a",
+          "text": "See the bulk supply service",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Cases of individually wrapped tampons in facility supply quantities on a storage shelf",
+          "src": "/images/products/tampons.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "How bulk tampons are serviced"
+        },
+        {
+          "kind": "p",
+          "text": "Everything we supply rides one route visit rather than separate vendor trips. A technician arrives on a fixed cycle, typically every 2 to 4 weeks, tightened to 2 weeks in high-traffic sites and relaxed toward 8 or 13 weeks in quiet ones, exchanges or restocks the unit, checks levels in the same washroom while they are there, and files a dated record per washroom the same day. That log is what turns a supply arrangement into demonstrable compliance: it shows what was delivered, when, and at what fill level, which is exactly what a facilities review or a labour affairs officer asks to see. Frequency is set from your real fill data after the first two months, not from a template."
+        },
+        {
+          "kind": "h2",
+          "text": "Choosing the right specification"
+        },
+        {
+          "kind": "p",
+          "text": "Specification follows washroom traffic rather than floor area, which is the single most common sizing mistake we correct on takeover. Count the toilet stalls, not the rooms: coverage is per stall, including accessible and single-occupancy washrooms, because a shared unit outside the stalls pushes waste into the plumbing instead. Standardising one format across a portfolio pays off at restock time. One liner size, one parts inventory, one key. And the small savings from a mixed fleet rarely survive the added handling. Product cost across an office population runs about $1–3 per employee per year, so the decision that moves your invoice is service frequency, not product line."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Where we service it"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montreal",
+          "href": "/service-areas/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/service-areas/vancouver"
+        },
+        {
+          "kind": "a",
+          "text": "Calgary",
+          "href": "/service-areas/calgary"
+        },
+        {
+          "kind": "a",
+          "text": "Edmonton",
+          "href": "/service-areas/edmonton"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/service-areas/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Winnipeg",
+          "href": "/service-areas/winnipeg"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec City",
+          "href": "/service-areas/quebec-city"
+        },
+        {
+          "kind": "a",
+          "text": "Hamilton",
+          "href": "/service-areas/hamilton"
+        },
+        {
+          "kind": "a",
+          "text": "Halifax",
+          "href": "/service-areas/halifax"
+        },
+        {
+          "kind": "a",
+          "text": "All 25 service areas →",
+          "href": "/service-areas"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Tell us how many washrooms. We'll do the rest."
+        },
+        {
+          "kind": "p",
+          "text": "A structured quote inside two business days. No cart, no commitment. A placement plan and a price."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote →",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Independent Canadian supplier of feminine-care products and washroom service."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Workplace program",
+          "href": "/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Resources"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Laws by province",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Industries",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "text",
+          "text": "Coverage"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/service-areas/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        },
+        {
+          "kind": "text",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "a",
+          "text": "How we supply",
+          "href": "/how-we-supply"
+        },
+        {
+          "kind": "a",
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Privacy",
+          "href": "/privacy"
+        },
+        {
+          "kind": "a",
+          "text": "Terms",
+          "href": "/terms"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "General information only. Not legal advice."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "heading": "Formats and cases",
+      "columns": [
+        "Format",
+        "Case",
+        "Cotton",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Regular, applicator",
+          "500 / case",
+          "Both",
+          "The dispenser-column standard"
+        ],
+        [
+          "Super, applicator",
+          "500 / case",
+          "Both",
+          "Mixed columns available on request"
+        ],
+        [
+          "Compact / digital",
+          "600 / case",
+          "Organic",
+          "For vanity baskets and kits"
+        ],
+        [
+          "Starter mix",
+          "Custom",
+          "Both",
+          "Per-washroom opening order"
+        ]
+      ]
+    }
+  ],
+  "faqs": [],
+  "amounts": [
+    {
+      "heading": "Choosing the right specification",
+      "text": "Specification follows washroom traffic rather than floor area, which is the single most common sizing mistake we correct on takeover. Count the toilet stalls, not the rooms: coverage is per stall, including accessible and single-occupancy washrooms, because a shared unit outside the stalls pushes waste into the plumbing instead. Standardising one format across a portfolio pays off at restock time. One liner size, one parts inventory, one key. And the small savings from a mixed fleet rarely survive the added handling. Product cost across an office population runs about $1–3 per employee per year, so the decision that moves your invoice is service frequency, not product line."
+    }
+  ],
+  "quotations": [],
+  "images": [
+    {
+      "src": "/images/products/tampons.webp",
+      "alt": "Cases of individually wrapped tampons in facility supply quantities on a storage shelf",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "switches": {
+    "EN": "/products/tampons",
+    "FR": "/fr/produits/tampons"
+  },
+  "section_text": "Home\n\n/\n\nEquipment\n\n/\n\nBulk tampons\n\nTampons in case quantities\n\nDispenser-compatible tampons in institutional cases, conventional and organic cotton, brand-neutral, matched to the columns of the units on your walls.\n\nFacility tampon supply is a different problem from retail: the unit that matters is the case, the format that matters is the dispenser column, and the metric that matters is columns-never-empty. We stock regular and super absorbencies in both conventional and certified organic cotton, packaged for standard commercial dispenser formats, and sized to your usage data so cases arrive as columns empty. Absorbency classes are set by regulation, so a super is a super across every line we carry. What changes between lines is the cotton, the certification paperwork and the price per case, and the restock log tells you within a quarter which mix your workforce actually draws.\n\nFormats and cases\n\nFormat Case Cotton Notes Regular, applicator 500 / case Both The dispenser-column standard Super, applicator 500 / case Both Mixed columns available on request Compact / digital 600 / case Organic For vanity baskets and kits Starter mix Custom Both Per-washroom opening order\n\nHave your washrooms sized →\n\nSee the bulk supply service\n\nHow bulk tampons are serviced\n\nEverything we supply rides one route visit rather than separate vendor trips. A technician arrives on a fixed cycle, typically every 2 to 4 weeks, tightened to 2 weeks in high-traffic sites and relaxed toward 8 or 13 weeks in quiet ones, exchanges or restocks the unit, checks levels in the same washroom while they are there, and files a dated record per washroom the same day. That log is what turns a supply arrangement into demonstrable compliance: it shows what was delivered, when, and at what fill level, which is exactly what a facilities review or a labour affairs officer asks to see. Frequency is set from your real fill data after the first two months, not from a template.\n\nChoosing the right specification\n\nSpecification follows washroom traffic rather than floor area, which is the single most common sizing mistake we correct on takeover. Count the toilet stalls, not the rooms: coverage is per stall, including accessible and single-occupancy washrooms, because a shared unit outside the stalls pushes waste into the plumbing instead. Standardising one format across a portfolio pays off at restock time. One liner size, one parts inventory, one key. And the small savings from a mixed fleet rarely survive the added handling. Product cost across an office population runs about $1–3 per employee per year, so the decision that moves your invoice is service frequency, not product line.\n\nWhere we service it\n\nToronto\n\nMontreal\n\nVancouver\n\nCalgary\n\nEdmonton\n\nOttawa\n\nWinnipeg\n\nQuebec City\n\nHamilton\n\nHalifax\n\nAll 25 service areas →",
+  "copy_sha256_without_whitespace": "f971d3aee9a0aa58fa28a5760abbfdd3b076502c3e0fa6cd65605be6555f56e7",
+  "copy_codepoints_without_whitespace": 3382
+}

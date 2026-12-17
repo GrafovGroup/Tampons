@@ -1,0 +1,95 @@
+path,language,category,table,heading,row,header_1,value_1,header_2,value_2,header_3,value_3,header_4,value_4
+/blog/how-often-should-sanitary-bins-be-serviced,en-CA,articles,1,Setting frequency across a portfolio,1,Facility type,"Office, under 150 staff",Starting cycle,Every 4 weeks,,,,
+/blog/how-often-should-sanitary-bins-be-serviced,en-CA,articles,1,Setting frequency across a portfolio,2,Facility type,"Office, 150+ staff",Starting cycle,Every 2 weeks,,,,
+/blog/how-often-should-sanitary-bins-be-serviced,en-CA,articles,1,Setting frequency across a portfolio,3,Facility type,School / university,Starting cycle,Every 2 weeks (term-time),,,,
+/blog/how-often-should-sanitary-bins-be-serviced,en-CA,articles,1,Setting frequency across a portfolio,4,Facility type,Gym / fitness,Starting cycle,Weekly,,,,
+/blog/how-often-should-sanitary-bins-be-serviced,en-CA,articles,1,Setting frequency across a portfolio,5,Facility type,Healthcare,Starting cycle,Weekly,,,,
+/blog/how-often-should-sanitary-bins-be-serviced,en-CA,articles,1,Setting frequency across a portfolio,6,Facility type,Retail / hospitality,Starting cycle,Every 1–2 weeks,,,,
+/fr/blogue/how-often-should-sanitary-bins-be-serviced,fr-CA,articles,1,Régler la fréquence à l'échelle d'un portefeuille,1,Type d'installation,"Bureau, moins de 150 employés",Cycle de départ,Aux 4 semaines,,,,
+/fr/blogue/how-often-should-sanitary-bins-be-serviced,fr-CA,articles,1,Régler la fréquence à l'échelle d'un portefeuille,2,Type d'installation,"Bureau, 150+ employés",Cycle de départ,Aux 2 semaines,,,,
+/fr/blogue/how-often-should-sanitary-bins-be-serviced,fr-CA,articles,1,Régler la fréquence à l'échelle d'un portefeuille,3,Type d'installation,École / université,Cycle de départ,Aux 2 semaines (session),,,,
+/fr/blogue/how-often-should-sanitary-bins-be-serviced,fr-CA,articles,1,Régler la fréquence à l'échelle d'un portefeuille,4,Type d'installation,Gym / conditionnement,Cycle de départ,Chaque semaine,,,,
+/fr/blogue/how-often-should-sanitary-bins-be-serviced,fr-CA,articles,1,Régler la fréquence à l'échelle d'un portefeuille,5,Type d'installation,Santé,Cycle de départ,Chaque semaine,,,,
+/fr/blogue/how-often-should-sanitary-bins-be-serviced,fr-CA,articles,1,Régler la fréquence à l'échelle d'un portefeuille,6,Type d'installation,Détail / hôtellerie,Cycle de départ,Aux 1–2 semaines,,,,
+/fr/produits/dispenser-units,fr-CA,products,1,Choisir le bon format,1,Unit,Unité murale double,Capacity,~40 unités,Vend,Gratuit,Best for,Salles de bains de bureau et institutionnelles
+/fr/produits/dispenser-units,fr-CA,products,1,Choisir le bon format,2,Unit,Colonne simple compacte,Capacity,~20 unités,Vend,Gratuit,Best for,"Petites salles ou cabine unique, murs étroits"
+/fr/produits/dispenser-units,fr-CA,products,1,Choisir le bon format,3,Unit,Unité grande capacité,Capacity,~80 unités,Vend,Gratuit,Best for,"Écoles, arénas, stades et lieux d'événements"
+/fr/produits/dispenser-units,fr-CA,products,1,Choisir le bon format,4,Unit,Trousse de conversion,Capacity,Existante,Vend,Gratuit,Best for,Conserver les unités saines sans la fente à monnaie
+/fr/produits/disposal-bins,fr-CA,products,1,"Trois formats, une norme",1,Unit,Unité de cabine,Capacity,6 L,Placement,Dans la cabine,Best for,"Bureaux, cliniques : la norme par cabine"
+/fr/produits/disposal-bins,fr-CA,products,1,"Trois formats, une norme",2,Unit,Unité au sol,Capacity,20 L,Placement,"Vestiaires, aires communes",Best for,"Écoles, gyms, lieux à fortes pointes"
+/fr/produits/disposal-bins,fr-CA,products,1,"Trois formats, une norme",3,Unit,Unité murale,Capacity,8 L,Placement,Fixée au mur,Best for,Santé : le sol reste dégagé pour l'entretien
+/fr/produits/disposal-bins,fr-CA,products,1,"Trois formats, une norme",4,Unit,Caisses de sacs,Capacity,Selon l'unité,Placement,"Scellés, sans parfum",Best for,Inclus avec le service ; offerts en approvisionnement seul
+/fr/produits/organic-cotton,fr-CA,products,1,La gamme biologique,1,Product,Tampons biologiques,Case,500 / caisse,Certification,Certif. textile biologique,Notes,Compatibles avec les distributrices
+/fr/produits/organic-cotton,fr-CA,products,1,La gamme biologique,2,Product,Serviettes biologiques,Case,500 / caisse,Certification,Certif. textile biologique,Notes,Emballées individuellement
+/fr/produits/organic-cotton,fr-CA,products,1,La gamme biologique,3,Product,Documentation,Case,Par commande,Certification,Avec la première commande,Notes,Pour les rapports de durabilité
+/fr/produits/organic-cotton,fr-CA,products,1,La gamme biologique,4,Product,Programme mixte,Case,Sur mesure,Certification,—,Notes,"Biologique au personnel, conventionnel au public"
+/fr/produits/pads-liners,fr-CA,products,1,Formats et caisses,1,Format,"Serviette ultramince, emballée",Case,500 / caisse,Cotton,Les deux,Notes,Compatible avec les colonnes
+/fr/produits/pads-liners,fr-CA,products,1,Formats et caisses,2,Format,"Serviette maxi, emballée",Case,400 / caisse,Cotton,Conventionnel,Notes,Salles très achalandées et événements
+/fr/produits/pads-liners,fr-CA,products,1,Formats et caisses,3,Format,"Protège-dessous, emballé",Case,600 / caisse,Cotton,Conventionnel,Notes,Paniers et trousses
+/fr/produits/pads-liners,fr-CA,products,1,Formats et caisses,4,Format,Recharge de trousse,Case,Sur mesure,Cotton,Les deux,Notes,Recharge mixte par salle de bain
+/fr/produits/tampons,fr-CA,products,1,Formats et caisses,1,Format,"Régulier, avec applicateur",Case,500 / caisse,Cotton,Les deux,Notes,La norme des colonnes de distributrices
+/fr/produits/tampons,fr-CA,products,1,Formats et caisses,2,Format,"Super, avec applicateur",Case,500 / caisse,Cotton,Les deux,Notes,Colonnes mixtes offertes sur demande
+/fr/produits/tampons,fr-CA,products,1,Formats et caisses,3,Format,Compact / sans applicateur,Case,600 / caisse,Cotton,Biologique,Notes,Pour paniers et trousses
+/fr/produits/tampons,fr-CA,products,1,Formats et caisses,4,Format,Assortiment de départ,Case,Sur mesure,Cotton,Les deux,Notes,Commande initiale par salle de bain
+/fr/services/bulk-feminine-hygiene-supply,fr-CA,services,1,Formats de caisse typiques,1,Product,"Tampons, réguliers",Case,500 / caisse,Cotton,Les deux,Notes,Compatibles avec les colonnes de distributrices
+/fr/services/bulk-feminine-hygiene-supply,fr-CA,services,1,Formats de caisse typiques,2,Product,Serviettes ultraminces,Case,500 / caisse,Cotton,Les deux,Notes,Emballées individuellement
+/fr/services/bulk-feminine-hygiene-supply,fr-CA,services,1,Formats de caisse typiques,3,Product,Protège-dessous,Case,600 / caisse,Cotton,Conventionnel,Notes,Pour paniers et trousses
+/fr/services/bulk-feminine-hygiene-supply,fr-CA,services,1,Formats de caisse typiques,4,Product,Trousse mixte,Case,Sur mesure,Cotton,Les deux,Notes,Assortiment de départ par salle de bain
+/fr/services/feminine-hygiene-dispensers,fr-CA,services,1,Quelle unité pour quelle salle de bain,1,Unit,Unité murale double,Capacity,~40 unités,Vend,Gratuit,Best for,Salles de bains de bureau et institutionnelles
+/fr/services/feminine-hygiene-dispensers,fr-CA,services,1,Quelle unité pour quelle salle de bain,2,Unit,Colonne simple compacte,Capacity,~20 unités,Vend,Gratuit,Best for,"Petites salles ou cabine unique, murs étroits"
+/fr/services/feminine-hygiene-dispensers,fr-CA,services,1,Quelle unité pour quelle salle de bain,3,Unit,Unité grande capacité,Capacity,~80 unités,Vend,Gratuit,Best for,"Écoles, arénas, stades et lieux d'événements"
+/fr/services/feminine-hygiene-dispensers,fr-CA,services,1,Quelle unité pour quelle salle de bain,4,Unit,Trousse de conversion,Capacity,Existante,Vend,Gratuit,Best for,Conserver les unités saines sans la fente à monnaie
+/fr/services/sanitary-disposal-service,fr-CA,services,1,Choisir la bonne fréquence,1,Facility,Tour de bureaux au centre-ville,Cycle,4 semaines,Bin type,Cabine 6 L,Note,"Par cabine, salles universelles incluses"
+/fr/services/sanitary-disposal-service,fr-CA,services,1,Choisir la bonne fréquence,2,Facility,École secondaire,Cycle,2 semaines,Bin type,Sol 20 L,Note,"Horaire scolaire, pause estivale"
+/fr/services/sanitary-disposal-service,fr-CA,services,1,Choisir la bonne fréquence,3,Facility,Centre de conditionnement,Cycle,2 semaines,Bin type,Sol 20 L,Note,L'emplacement au vestiaire prime sur le nombre
+/fr/services/sanitary-disposal-service,fr-CA,services,1,Choisir la bonne fréquence,4,Facility,Clinique / cabinet médical,Cycle,4 semaines,Bin type,Mural 8 L,Note,Le mural dégage le sol pour l'entretien
+/fr/services/sanitary-disposal-service,fr-CA,services,1,Choisir la bonne fréquence,5,Facility,Entrepôt / faible effectif,Cycle,8–13 semaines,Bin type,Cabine 6 L,Note,Jumelé à une livraison pour économiser un déplacement
+/fr/services/washroom-restocking,fr-CA,services,1,Fréquences de départ,1,Facility,"Bureau, horaires hybrides",Start,Aux 2 semaines,Peaks,Mar–jeu,Note,Les pointes de mi-semaine dictent le format
+/fr/services/washroom-restocking,fr-CA,services,1,Fréquences de départ,2,Facility,Campus,Start,Hebdomadaire,Peaks,Session,Note,Pause estivale automatique
+/fr/services/washroom-restocking,fr-CA,services,1,Fréquences de départ,3,Facility,Gym / conditionnement,Start,Hebdomadaire,Peaks,"Janv., sept.",Note,Pointes saisonnières couvertes
+/fr/services/washroom-restocking,fr-CA,services,1,Fréquences de départ,4,Facility,Hôtel / lieu d'événements,Start,Selon l'événement,Peaks,Fins de semaine,Note,Calendrier synchronisé aux réservations
+/fr/services/workplace-menstrual-program,fr-CA,services,1,Ce que couvre le programme,1,Element,Fourniture de produits,Included,Unités gratuites + stock,Cadence,Tournée,Evidence,Registres de remplissage
+/fr/services/workplace-menstrual-program,fr-CA,services,1,Ce que couvre le programme,2,Element,Contenants couverts,Included,Chaque cabine,Cadence,Cycle de service,Evidence,Registre de service
+/fr/services/workplace-menstrual-program,fr-CA,services,1,Ce que couvre le programme,3,Element,Cartographie réglementaire,Included,Site par site,Cadence,Initiale + mises à jour,Evidence,Sommaire écrit
+/fr/services/workplace-menstrual-program,fr-CA,services,1,Ce que couvre le programme,4,Element,Rapports,Included,Par salle de bain,Cadence,Le jour même,Evidence,Journal daté
+/products/dispenser-units,en-CA,products,1,Picking the right unit,1,Unit,Dual-column wall unit,Capacity,~40 units,Vend,Free,Best for,Standard office and institutional washrooms
+/products/dispenser-units,en-CA,products,1,Picking the right unit,2,Unit,Compact single column,Capacity,~20 units,Vend,Free,Best for,"Small or single-stall washrooms, tight walls"
+/products/dispenser-units,en-CA,products,1,Picking the right unit,3,Unit,High-capacity unit,Capacity,~80 units,Vend,Free,Best for,"Schools, arenas, stadium and event washrooms"
+/products/dispenser-units,en-CA,products,1,Picking the right unit,4,Unit,Coin-conversion kit,Capacity,Existing,Vend,Free,Best for,Keeping sound units while dropping the coin slot
+/products/disposal-bins,en-CA,products,1,"Three formats, one standard",1,Unit,Stall unit,Capacity,6 L,Placement,"In-stall, beside fixture",Best for,"Offices, clinics. The per-stall standard"
+/products/disposal-bins,en-CA,products,1,"Three formats, one standard",2,Unit,Floor unit,Capacity,20 L,Placement,"Change rooms, common areas",Best for,"Schools, gyms, venues with sharp peaks"
+/products/disposal-bins,en-CA,products,1,"Three formats, one standard",3,Unit,Wall-mount unit,Capacity,8 L,Placement,Mounted clear of floor,Best for,"Healthcare, floors stay clear for cleaning"
+/products/disposal-bins,en-CA,products,1,"Three formats, one standard",4,Unit,Liner cases,Capacity,Sized per unit,Placement,"Sealed, scented-free",Best for,Included with service; sold with supply-only
+/products/organic-cotton,en-CA,products,1,The organic line,1,Product,Organic tampons,Case,500 / case,Certification,Organic textile cert.,Notes,Dispenser-compatible
+/products/organic-cotton,en-CA,products,1,The organic line,2,Product,Organic pads,Case,500 / case,Certification,Organic textile cert.,Notes,Individually wrapped
+/products/organic-cotton,en-CA,products,1,The organic line,3,Product,Documentation,Case,Per order,Certification,Ships with first order,Notes,For sustainability reporting
+/products/organic-cotton,en-CA,products,1,The organic line,4,Product,Mixed program,Case,Custom,Certification,—,Notes,"Organic in staff washrooms, conventional in public"
+/products/pads-liners,en-CA,products,1,Formats and cases,1,Format,"Ultra-thin pad, wrapped",Case,500 / case,Cotton,Both,Notes,Dispenser-column compatible
+/products/pads-liners,en-CA,products,1,Formats and cases,2,Format,"Maxi pad, wrapped",Case,400 / case,Cotton,Conventional,Notes,High-traffic and event washrooms
+/products/pads-liners,en-CA,products,1,Formats and cases,3,Format,"Liner, wrapped",Case,600 / case,Cotton,Conventional,Notes,Vanity baskets and kits
+/products/pads-liners,en-CA,products,1,Formats and cases,4,Format,Washroom kit refill,Case,Custom,Cotton,Both,Notes,Mixed refill per washroom
+/products/tampons,en-CA,products,1,Formats and cases,1,Format,"Regular, applicator",Case,500 / case,Cotton,Both,Notes,The dispenser-column standard
+/products/tampons,en-CA,products,1,Formats and cases,2,Format,"Super, applicator",Case,500 / case,Cotton,Both,Notes,Mixed columns available on request
+/products/tampons,en-CA,products,1,Formats and cases,3,Format,Compact / digital,Case,600 / case,Cotton,Organic,Notes,For vanity baskets and kits
+/products/tampons,en-CA,products,1,Formats and cases,4,Format,Starter mix,Case,Custom,Cotton,Both,Notes,Per-washroom opening order
+/services/bulk-feminine-hygiene-supply,en-CA,services,1,Typical case formats,1,Product,"Tampons, regular",Case,500 / case,Cotton,Both,Notes,Dispenser-column compatible
+/services/bulk-feminine-hygiene-supply,en-CA,services,1,Typical case formats,2,Product,"Pads, ultra-thin",Case,500 / case,Cotton,Both,Notes,Individually wrapped
+/services/bulk-feminine-hygiene-supply,en-CA,services,1,Typical case formats,3,Product,Liners,Case,600 / case,Cotton,Conventional,Notes,For vanity baskets and kits
+/services/bulk-feminine-hygiene-supply,en-CA,services,1,Typical case formats,4,Product,Mixed washroom kit,Case,Custom,Cotton,Both,Notes,Per-washroom starter mix
+/services/feminine-hygiene-dispensers,en-CA,services,1,Which unit fits which washroom,1,Unit,Dual-column wall unit,Capacity,~40 units,Vend,Free,Best for,Standard office and institutional washrooms
+/services/feminine-hygiene-dispensers,en-CA,services,1,Which unit fits which washroom,2,Unit,Compact single column,Capacity,~20 units,Vend,Free,Best for,"Small or single-stall washrooms, tight walls"
+/services/feminine-hygiene-dispensers,en-CA,services,1,Which unit fits which washroom,3,Unit,High-capacity unit,Capacity,~80 units,Vend,Free,Best for,"Schools, arenas, stadium and event washrooms"
+/services/feminine-hygiene-dispensers,en-CA,services,1,Which unit fits which washroom,4,Unit,Coin-conversion kit,Capacity,Existing,Vend,Free,Best for,Keeping sound units while dropping the coin slot
+/services/sanitary-disposal-service,en-CA,services,1,Choosing the right frequency,1,Facility,Downtown office tower,Cycle,4 weeks,Bin type,Stall 6 L,Note,"Per stall, all gender-neutral rooms included"
+/services/sanitary-disposal-service,en-CA,services,1,Choosing the right frequency,2,Facility,Secondary school,Cycle,2 weeks,Bin type,Floor 20 L,Note,"Term-time schedule, paused in summer"
+/services/sanitary-disposal-service,en-CA,services,1,Choosing the right frequency,3,Facility,Fitness club,Cycle,2 weeks,Bin type,Floor 20 L,Note,Change-room placement matters more than count
+/services/sanitary-disposal-service,en-CA,services,1,Choosing the right frequency,4,Facility,Clinic / medical office,Cycle,4 weeks,Bin type,Wall 8 L,Note,Wall-mount keeps floors clear for cleaning
+/services/sanitary-disposal-service,en-CA,services,1,Choosing the right frequency,5,Facility,Warehouse / low headcount,Cycle,8–13 weeks,Bin type,Stall 6 L,Note,Bundled with a supply drop to save a trip
+/services/washroom-restocking,en-CA,services,1,Starting frequencies,1,Facility,"Office, hybrid schedules",Start,Bi-weekly,Peaks,Tue–Thu,Note,Mid-week peaks drive sizing
+/services/washroom-restocking,en-CA,services,1,Starting frequencies,2,Facility,Campus,Start,Weekly,Peaks,Term-time,Note,Summer schedule pauses automatically
+/services/washroom-restocking,en-CA,services,1,Starting frequencies,3,Facility,Gym / fitness,Start,Weekly,Peaks,"Jan, Sep",Note,Resolution-season surges covered
+/services/washroom-restocking,en-CA,services,1,Starting frequencies,4,Facility,Hotel / venue,Start,Event-based,Peaks,Weekends,Note,Calendar synced to bookings
+/services/workplace-menstrual-program,en-CA,services,1,What the program covers,1,Element,Product provision,Included,Free-vend units + stock,Cadence,Route,Evidence,Fill logs
+/services/workplace-menstrual-program,en-CA,services,1,What the program covers,2,Element,Covered receptacles,Included,Every stall,Cadence,Service cycle,Evidence,Service record
+/services/workplace-menstrual-program,en-CA,services,1,What the program covers,3,Element,Regulation mapping,Included,Site-by-site,Cadence,Once + updates,Evidence,Written summary
+/services/workplace-menstrual-program,en-CA,services,1,What the program covers,4,Element,Reporting,Included,Per washroom,Cadence,Same-day,Evidence,Dated log

@@ -1,0 +1,1538 @@
+{
+  "path": "/blog/sanitary-bin-sizes-and-placement-guide",
+  "url": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide",
+  "language": "en-CA",
+  "category": "articles",
+  "source": "archive/original/blog/sanitary-bin-sizes-and-placement-guide/index.html",
+  "source_sha256": "ff6c084a9e6774be16f7514b654a52a030421974d2c879e3835d20cea94a32e5",
+  "title": "Sanitary bin sizes and placement guide | Tampons.ca",
+  "description": "Stall dimensions, capacity classes, and where bins actually fit.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide",
+    "fr-CA": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+    "x-default": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Stall dimensions, capacity classes, and where bins actually fit."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "brn6pa-_z5qNhbHWkvcS38L9gf2NCRzMOZhxC6Kp7BU"
+    },
+    {
+      "property": "og:title",
+      "content": "Sanitary bin sizes and placement guide | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Stall dimensions, capacity classes, and where bins actually fit."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Sanitary bin sizes and placement guide | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Stall dimensions, capacity classes, and where bins actually fit."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Independent Canadian B2B supplier of feminine-care products and washroom services for facilities, bulk supply, dispensers, sanitary disposal and scheduled restocking.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Facility feminine-care supply & washroom service",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "Sanitary bin sizes and placement guide",
+      "description": "Stall dimensions, capacity classes, and where bins actually fit.",
+      "datePublished": "2026-05-22",
+      "dateModified": "2026-05-22",
+      "inLanguage": "en-CA",
+      "articleSection": "Sanitary disposal",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tampons.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://tampons.ca/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sanitary bin sizes and placement guide",
+          "item": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does every stall really need its own bin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A shared bin outside the stalls forces users to carry waste through the washroom, which most will not do. The plumbing takes it instead. Per-stall coverage is also what the federal mandate's covered-receptacle requirement expects, and it spreads volume so each unit fills two to three times slower."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about accessible stalls where floor space is regulated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use a compact wall-mounted unit at seated reach height. It preserves the transfer space beside the toilet while keeping coverage, removing the bin entirely to pass a clearance measurement creates both a hygiene gap and a compliance gap."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Sanitary bin sizes and placement guide",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Key takeaways",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "The three formats that cover almost every stall",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Placement inside the stall",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "The hygiene detail that separates services",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Retrofit realities",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Frequently asked",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Tell us how many washrooms. We'll do the rest.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/sanitary-bin-sizes-and-placement-guide",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All services",
+      "href": "/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary disposal service",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispensers & installation",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Washroom restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All equipment",
+      "href": "/products",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Disposal bins",
+      "href": "/products/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk products",
+      "href": "/products/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All industries",
+      "href": "/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Offices",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Schools",
+      "href": "/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Healthcare",
+      "href": "/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Property management",
+      "href": "/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto & the GTA",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/service-areas/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/service-areas/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All provinces & territories",
+      "href": "/menstrual-equity-laws",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Quebec",
+      "href": "/menstrual-equity-laws/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "British Columbia",
+      "href": "/menstrual-equity-laws/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All guides",
+      "href": "/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary waste disposal guide",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How the service works",
+      "href": "/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choosing dispensers",
+      "href": "/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/sanitary-bin-sizes-and-placement-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/sanitary-bin-sizes-and-placement-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Get a quote →",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Sanitary disposal",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispensers",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Workplace program",
+      "href": "/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Laws by province",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Industries",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/service-areas/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How we supply",
+      "href": "/how-we-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-we-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "About",
+      "href": "/about",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/about",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Privacy",
+      "href": "/privacy",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/privacy",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Terms",
+      "href": "/terms",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/terms",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All services",
+          "href": "/services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal service",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers & installation",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Washroom restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Equipment",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All equipment",
+          "href": "/products"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Disposal bins",
+          "href": "/products/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk products",
+          "href": "/products/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Industries",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All industries",
+          "href": "/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Offices",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Schools",
+          "href": "/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Healthcare",
+          "href": "/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Property management",
+          "href": "/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Service areas",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto & the GTA",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/service-areas/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/service-areas/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Compliance",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All provinces & territories",
+          "href": "/menstrual-equity-laws"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec",
+          "href": "/menstrual-equity-laws/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "British Columbia",
+          "href": "/menstrual-equity-laws/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All guides",
+          "href": "/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary waste disposal guide",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "How the service works",
+          "href": "/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choosing dispensers",
+          "href": "/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/sanitary-bin-sizes-and-placement-guide"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Sanitary disposal"
+        },
+        {
+          "kind": "h1",
+          "text": "Sanitary bin sizes and placement guide"
+        },
+        {
+          "kind": "span",
+          "text": "2026-05-22"
+        },
+        {
+          "kind": "span",
+          "text": "6 min read"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Facility service cart with clipboard, supplies and paper stock in a washroom",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Three capacity classes cover nearly every Canadian washroom: the 6 L stall unit, the 8 L wall-mount, and the 20 L floor unit. Placement decides whether they work."
+        },
+        {
+          "kind": "h2",
+          "text": "Key takeaways"
+        },
+        {
+          "kind": "li",
+          "text": "Three formats cover nearly every stall: slimline 12–15 L default, 20–23 L for high traffic, compact wall-mount for accessible stalls."
+        },
+        {
+          "kind": "li",
+          "text": "Place beside the pan, reachable seated, away from the door swing, in every stall without exception."
+        },
+        {
+          "kind": "li",
+          "text": "Standardise one format portfolio-wide; mixed fleets complicate liners and service for phantom savings."
+        },
+        {
+          "kind": "li",
+          "text": "Full-unit exchange beats empty-in-place wherever hygiene is scrutinised."
+        },
+        {
+          "kind": "p",
+          "text": "The 6 L stall unit is the workhorse, slim enough to sit beside the fixture in a standard 900 mm stall without blocking the door swing. One per stall is the standard; a shared corner bin is the most common audit finding."
+        },
+        {
+          "kind": "p",
+          "text": "The 8 L wall-mount exists for one reason: floors. Healthcare and food-adjacent facilities need floors clear for machine cleaning, and a wall-hung unit at fixture height keeps the terminal clean honest."
+        },
+        {
+          "kind": "p",
+          "text": "The 20 L floor unit belongs where peaks are sharp, change rooms, schools, event venues. It trades footprint for capacity so the cycle between visits can stay the same as the office next door."
+        },
+        {
+          "kind": "p",
+          "text": "Placement rules of thumb: reachable from the seated position without standing; never behind the door swing; never where a knee hits it; and in change rooms, on the traffic path to the showers rather than tucked in a far corner. A bin nobody can reach politely is a bin that doesn't get used. And the contents go to the plumbing instead."
+        },
+        {
+          "kind": "h2",
+          "text": "The three formats that cover almost every stall"
+        },
+        {
+          "kind": "li",
+          "text": "Slimline units (roughly 12–15 litres) — the default for standard office stalls. Narrow enough to sit beside the toilet without crowding knee space, tall enough that capacity outlasts a four-week cycle in most washrooms."
+        },
+        {
+          "kind": "li",
+          "text": "Standard floor units (roughly 20–23 litres) — for high-traffic locations: transit hubs, gyms, schools. The extra capacity buys schedule headroom where traffic spikes."
+        },
+        {
+          "kind": "li",
+          "text": "Wall-mounted or pedal-free compact units — for accessible stalls and tight retrofits, where floor space is regulated and every centimetre of transfer clearance matters."
+        },
+        {
+          "kind": "p",
+          "text": "One format decision beats bin-by-bin optimisation: standardise on slimline everywhere except the washrooms whose logged traffic proves they need standard capacity. Mixed fleets complicate liner stock and service handling for savings that rarely materialise."
+        },
+        {
+          "kind": "h2",
+          "text": "Placement inside the stall"
+        },
+        {
+          "kind": "p",
+          "text": "The unit belongs on the side of the toilet away from the door swing, reachable from seated position without standing or turning. In practice that means beside the pan with the opening facing the user. Not behind the pan, not in the corner the door sweeps through. In accessible stalls, placement must preserve the transfer space beside the toilet; a compact wall-mounted unit at reach height keeps the floor clear and beats removing the bin entirely, which some retrofits wrongly do to pass a clearance measurement."
+        },
+        {
+          "kind": "p",
+          "text": "Every stall, no exceptions — including single-occupancy rooms, accessible rooms and any all-gender washrooms. Coverage gaps concentrate exactly where a building's most vulnerable users are, and under the federal mandate a missing receptacle in any toilet room is a compliance gap."
+        },
+        {
+          "kind": "blockquote",
+          "text": "A bin the user has to stand up to reach is a bin that gets bypassed. And everything it should have contained goes into the plumbing instead."
+        },
+        {
+          "kind": "h2",
+          "text": "The hygiene detail that separates services"
+        },
+        {
+          "kind": "p",
+          "text": "Two service models exist: empty-in-place, where a technician opens and empties the unit in the washroom, and full-unit exchange, where the bin is swapped for a sanitised one and the used unit leaves the building sealed. Exchange costs marginally more per visit and is worth it everywhere hygiene is scrutinised, healthcare, food-adjacent facilities, schools. Because the washroom never hosts an open unit, and the sanitising happens at a depot with proper equipment rather than beside the sink."
+        },
+        {
+          "kind": "h2",
+          "text": "Retrofit realities"
+        },
+        {
+          "kind": "p",
+          "text": "New construction places bins on a drawing; retrofits negotiate with rooms that already exist. Three recurring constraints and their standard answers: stalls too narrow for a floor unit beside the pan take a compact wall-mount on the partition, hinge-side, at seated reach. Heritage buildings with protected finishes take free-standing units. No drilling, with a slightly tighter service cycle because free-standing units run smaller capacities. And washrooms with floor-drain cleaning regimes (gyms, arenas, some schools) need units rated to be moved and re-placed daily without cracking the base. A durability spec worth asking about directly, because it separates commercial-grade from retail hardware faster than any brochure line."
+        },
+        {
+          "kind": "p",
+          "text": "The single most common retrofit mistake is solving the awkward stall by leaving it out. The stall that is hardest to equip, narrowest, oldest, furthest, is used by someone every day, and under a per-stall requirement it is the one an inspector finds. Every stall has a workable format; the constraint changes which one, never whether."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Frequently asked"
+        },
+        {
+          "kind": "button",
+          "text": "Does every stall really need its own bin? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Yes. A shared bin outside the stalls forces users to carry waste through the washroom, which most will not do. The plumbing takes it instead. Per-stall coverage is also what the federal mandate's covered-receptacle requirement expects, and it spreads volume so each unit fills two to three times slower."
+        },
+        {
+          "kind": "button",
+          "text": "What about accessible stalls where floor space is regulated? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Use a compact wall-mounted unit at seated reach height. It preserves the transfer space beside the toilet while keeping coverage, removing the bin entirely to pass a clearance measurement creates both a hygiene gap and a compliance gap."
+        },
+        {
+          "kind": "text",
+          "text": "Get a cycle matched to your traffic"
+        },
+        {
+          "kind": "text",
+          "text": "Bin count, frequency and price, within one business day."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Tell us how many washrooms. We'll do the rest."
+        },
+        {
+          "kind": "p",
+          "text": "A structured quote inside two business days. No cart, no commitment. A placement plan and a price."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote →",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Independent Canadian supplier of feminine-care products and washroom service."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Workplace program",
+          "href": "/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Resources"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Laws by province",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Industries",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "text",
+          "text": "Coverage"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/service-areas/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        },
+        {
+          "kind": "text",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "a",
+          "text": "How we supply",
+          "href": "/how-we-supply"
+        },
+        {
+          "kind": "a",
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Privacy",
+          "href": "/privacy"
+        },
+        {
+          "kind": "a",
+          "text": "Terms",
+          "href": "/terms"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "General information only. Not legal advice."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "Does every stall really need its own bin?",
+      "answer": "Yes. A shared bin outside the stalls forces users to carry waste through the washroom, which most will not do. The plumbing takes it instead. Per-stall coverage is also what the federal mandate's covered-receptacle requirement expects, and it spreads volume so each unit fills two to three times slower.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "What about accessible stalls where floor space is regulated?",
+      "answer": "Use a compact wall-mounted unit at seated reach height. It preserves the transfer space beside the toilet while keeping coverage, removing the bin entirely to pass a clearance measurement creates both a hygiene gap and a compliance gap.",
+      "expanded": false
+    }
+  ],
+  "amounts": [],
+  "quotations": [
+    "A bin the user has to stand up to reach is a bin that gets bypassed. And everything it should have contained goes into the plumbing instead."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Facility service cart with clipboard, supplies and paper stock in a washroom",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Sanitary bin sizes and placement guide",
+    "description": "Stall dimensions, capacity classes, and where bins actually fit.",
+    "datePublished": "2026-05-22",
+    "dateModified": "2026-05-22",
+    "inLanguage": "en-CA",
+    "articleSection": "Sanitary disposal",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/sanitary-bin-sizes-and-placement-guide",
+    "FR": "/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+  },
+  "section_text": "Blog\n\n/\n\nSanitary disposal\n\nSanitary bin sizes and placement guide\n\n2026-05-22\n\n6 min read\n\nThree capacity classes cover nearly every Canadian washroom: the 6 L stall unit, the 8 L wall-mount, and the 20 L floor unit. Placement decides whether they work.\n\nKey takeaways\n\nThree formats cover nearly every stall: slimline 12–15 L default, 20–23 L for high traffic, compact wall-mount for accessible stalls.\n\nPlace beside the pan, reachable seated, away from the door swing, in every stall without exception.\n\nStandardise one format portfolio-wide; mixed fleets complicate liners and service for phantom savings.\n\nFull-unit exchange beats empty-in-place wherever hygiene is scrutinised.\n\nThe 6 L stall unit is the workhorse, slim enough to sit beside the fixture in a standard 900 mm stall without blocking the door swing. One per stall is the standard; a shared corner bin is the most common audit finding.\n\nThe 8 L wall-mount exists for one reason: floors. Healthcare and food-adjacent facilities need floors clear for machine cleaning, and a wall-hung unit at fixture height keeps the terminal clean honest.\n\nThe 20 L floor unit belongs where peaks are sharp, change rooms, schools, event venues. It trades footprint for capacity so the cycle between visits can stay the same as the office next door.\n\nPlacement rules of thumb: reachable from the seated position without standing; never behind the door swing; never where a knee hits it; and in change rooms, on the traffic path to the showers rather than tucked in a far corner. A bin nobody can reach politely is a bin that doesn't get used. And the contents go to the plumbing instead.\n\nThe three formats that cover almost every stall\n\nSlimline units (roughly 12–15 litres) — the default for standard office stalls. Narrow enough to sit beside the toilet without crowding knee space, tall enough that capacity outlasts a four-week cycle in most washrooms.\n\nStandard floor units (roughly 20–23 litres) — for high-traffic locations: transit hubs, gyms, schools. The extra capacity buys schedule headroom where traffic spikes.\n\nWall-mounted or pedal-free compact units — for accessible stalls and tight retrofits, where floor space is regulated and every centimetre of transfer clearance matters.\n\nOne format decision beats bin-by-bin optimisation: standardise on slimline everywhere except the washrooms whose logged traffic proves they need standard capacity. Mixed fleets complicate liner stock and service handling for savings that rarely materialise.\n\nPlacement inside the stall\n\nThe unit belongs on the side of the toilet away from the door swing, reachable from seated position without standing or turning. In practice that means beside the pan with the opening facing the user. Not behind the pan, not in the corner the door sweeps through. In accessible stalls, placement must preserve the transfer space beside the toilet; a compact wall-mounted unit at reach height keeps the floor clear and beats removing the bin entirely, which some retrofits wrongly do to pass a clearance measurement.\n\nEvery stall, no exceptions — including single-occupancy rooms, accessible rooms and any all-gender washrooms. Coverage gaps concentrate exactly where a building's most vulnerable users are, and under the federal mandate a missing receptacle in any toilet room is a compliance gap.\n\nA bin the user has to stand up to reach is a bin that gets bypassed. And everything it should have contained goes into the plumbing instead.\n\nThe hygiene detail that separates services\n\nTwo service models exist: empty-in-place, where a technician opens and empties the unit in the washroom, and full-unit exchange, where the bin is swapped for a sanitised one and the used unit leaves the building sealed. Exchange costs marginally more per visit and is worth it everywhere hygiene is scrutinised, healthcare, food-adjacent facilities, schools. Because the washroom never hosts an open unit, and the sanitising happens at a depot with proper equipment rather than beside the sink.\n\nRetrofit realities\n\nNew construction places bins on a drawing; retrofits negotiate with rooms that already exist. Three recurring constraints and their standard answers: stalls too narrow for a floor unit beside the pan take a compact wall-mount on the partition, hinge-side, at seated reach. Heritage buildings with protected finishes take free-standing units. No drilling, with a slightly tighter service cycle because free-standing units run smaller capacities. And washrooms with floor-drain cleaning regimes (gyms, arenas, some schools) need units rated to be moved and re-placed daily without cracking the base. A durability spec worth asking about directly, because it separates commercial-grade from retail hardware faster than any brochure line.\n\nThe single most common retrofit mistake is solving the awkward stall by leaving it out. The stall that is hardest to equip, narrowest, oldest, furthest, is used by someone every day, and under a per-stall requirement it is the one an inspector finds. Every stall has a workable format; the constraint changes which one, never whether.\n\nFrequently asked\n\nDoes every stall really need its own bin? +\n\nYes. A shared bin outside the stalls forces users to carry waste through the washroom, which most will not do. The plumbing takes it instead. Per-stall coverage is also what the federal mandate's covered-receptacle requirement expects, and it spreads volume so each unit fills two to three times slower.\n\nWhat about accessible stalls where floor space is regulated? +\n\nUse a compact wall-mounted unit at seated reach height. It preserves the transfer space beside the toilet while keeping coverage, removing the bin entirely to pass a clearance measurement creates both a hygiene gap and a compliance gap.\n\nGet a cycle matched to your traffic\n\nBin count, frequency and price, within one business day.\n\nGet a quote",
+  "copy_sha256_without_whitespace": "fbd8f5310cd7cab7804eb6dcaf348ba70ff88b17c5f65fd66a1a6f89ddd38fc1",
+  "copy_codepoints_without_whitespace": 5958
+}

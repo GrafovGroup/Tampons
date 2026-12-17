@@ -1,0 +1,1519 @@
+{
+  "path": "/service-areas/st-johns",
+  "url": "https://tampons.ca/service-areas/st-johns",
+  "language": "en-CA",
+  "category": "cities",
+  "source": "archive/original/service-areas/st-johns/index.html",
+  "source_sha256": "dc832623df76149fbeca9981e4405ab5a5c2bc6117703c79ae59943e7f0da17e",
+  "title": "Washroom service in St. John's | Tampons.ca",
+  "description": "Routes cover Downtown and the Kenmount Road corridor. The Atlantic-east anchor for offshore energy, Memorial's campus and government.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/service-areas/st-johns",
+  "alternates": {
+    "en-CA": "https://tampons.ca/service-areas/st-johns",
+    "fr-CA": "https://tampons.ca/fr/zones-desservies/st-johns",
+    "x-default": "https://tampons.ca/service-areas/st-johns"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Routes cover Downtown and the Kenmount Road corridor. The Atlantic-east anchor for offshore energy, Memorial's campus and government."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "brn6pa-_z5qNhbHWkvcS38L9gf2NCRzMOZhxC6Kp7BU"
+    },
+    {
+      "property": "og:title",
+      "content": "Washroom service in St. John's | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Routes cover Downtown and the Kenmount Road corridor. The Atlantic-east anchor for offshore energy, Memorial's campus and government."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/service-areas/st-johns"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Washroom service in St. John's | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Routes cover Downtown and the Kenmount Road corridor. The Atlantic-east anchor for offshore energy, Memorial's campus and government."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/service-areas/st-johns"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/service-areas/st-johns"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/zones-desservies/st-johns"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/service-areas/st-johns"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Independent Canadian B2B supplier of feminine-care products and washroom services for facilities, bulk supply, dispensers, sanitary disposal and scheduled restocking.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Facility feminine-care supply & washroom service",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tampons.ca"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Service areas",
+          "item": "https://tampons.ca/service-areas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "St. John's"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you service all of St. John's?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our route days cover central St. John's and the surrounding employment areas, and most addresses sit between existing stops rather than at the end of a dedicated trip, which is what keeps the rate competitive. Outlying sites ride the same route when they fit the day; where they do not, we switch to scheduled supply coordinated with your existing freight so restocking still lands on a predictable date rather than whenever a truck happens to be nearby. A portfolio spread across several cities stays on one contract with per-site service logs and a single consolidated invoice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often are bins serviced in St. John's?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most washrooms run on a 2 to 4 week cycle. We set frequency per washroom rather than per building, so a high-traffic tower can move to 2 weeks while a quieter floor in the same portfolio holds at 8 or 13. The first two months are a measurement window: every visit logs the fill level, and the schedule is then trued against that real data instead of the estimate we started from. A logged early fill automatically flags that washroom for review, so a cycle tightens before a second overflow rather than after a complaint."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which rules apply to employers in NL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two regimes overlap. Federally regulated employers — banks, telecom, interprovincial transport, federal Crown corporations — have been required since December 2023 to provide menstrual products free of charge in every toilet room, with a covered receptacle in each stall. Everyone else follows NL rules. Our provincial compliance page breaks both down and links the source regulations; in practice many provincially regulated employers adopt the federal standard voluntarily, because the direction of travel is uniform and retrofitting under a deadline costs more than adopting early."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Feminine-care supply and service in St. John's",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Service note — St. John's",
+      "id": "service-note-st-johns"
+    },
+    {
+      "level": 2,
+      "text": "Key sectors we serve in St. John's",
+      "id": "key-sectors-we-serve-in-st-johns"
+    },
+    {
+      "level": 2,
+      "text": "Business districts on our routes",
+      "id": "business-districts-on-our-routes"
+    },
+    {
+      "level": 2,
+      "text": "How service runs in St. John's",
+      "id": "how-service-runs-in-st-johns"
+    },
+    {
+      "level": 2,
+      "text": "Service in St. John's: common questions",
+      "id": "service-in-st-johns-common-questions"
+    },
+    {
+      "level": 3,
+      "text": "Do you service all of St. John's?",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "How often are bins serviced in St. John's?",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Which rules apply to employers in NL?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Tell us how many washrooms. We'll do the rest.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/st-johns",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All services",
+      "href": "/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary disposal service",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispensers & installation",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Washroom restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All equipment",
+      "href": "/products",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Disposal bins",
+      "href": "/products/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk products",
+      "href": "/products/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All industries",
+      "href": "/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Offices",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Schools",
+      "href": "/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Healthcare",
+      "href": "/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Property management",
+      "href": "/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto & the GTA",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/service-areas/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/service-areas/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All provinces & territories",
+      "href": "/menstrual-equity-laws",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Quebec",
+      "href": "/menstrual-equity-laws/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "British Columbia",
+      "href": "/menstrual-equity-laws/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All guides",
+      "href": "/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary waste disposal guide",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How the service works",
+      "href": "/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choosing dispensers",
+      "href": "/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/service-areas/st-johns",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/st-johns",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/zones-desservies/st-johns",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/st-johns",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Home",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "NL rules →",
+      "href": "/menstrual-equity-laws/newfoundland-labrador",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/newfoundland-labrador",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Get a quote →",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Sanitary disposal",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispensers",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Workplace program",
+      "href": "/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Laws by province",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Industries",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/service-areas/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How we supply",
+      "href": "/how-we-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-we-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "About",
+      "href": "/about",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/about",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Privacy",
+      "href": "/privacy",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/privacy",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Terms",
+      "href": "/terms",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/terms",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All services",
+          "href": "/services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal service",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers & installation",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Washroom restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Equipment",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All equipment",
+          "href": "/products"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Disposal bins",
+          "href": "/products/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk products",
+          "href": "/products/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Industries",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All industries",
+          "href": "/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Offices",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Schools",
+          "href": "/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Healthcare",
+          "href": "/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Property management",
+          "href": "/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Service areas",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto & the GTA",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/service-areas/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/service-areas/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Compliance",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All provinces & territories",
+          "href": "/menstrual-equity-laws"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec",
+          "href": "/menstrual-equity-laws/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "British Columbia",
+          "href": "/menstrual-equity-laws/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All guides",
+          "href": "/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary waste disposal guide",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "How the service works",
+          "href": "/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choosing dispensers",
+          "href": "/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/service-areas/st-johns"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/zones-desservies/st-johns"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "a",
+          "text": "Service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "St. John's"
+        },
+        {
+          "kind": "h1",
+          "text": "Feminine-care supply and service in St. John's"
+        },
+        {
+          "kind": "p",
+          "text": "Facility feminine-care in St. John's is supplied and serviced by Tampons.ca on scheduled routes, with cycles of 2 to 13 weeks set per washroom. Routes cover Downtown and the Kenmount Road corridor. The Atlantic-east anchor for offshore energy, Memorial's campus and government."
+        },
+        {
+          "kind": "h2",
+          "text": "Service note — St. John's",
+          "id": "service-note-st-johns"
+        },
+        {
+          "kind": "p",
+          "text": "Weather can close roads here without notice, stock levels run one cycle deeper than mainland sites so a missed window never becomes a run-out."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Key sectors we serve in St. John's",
+          "id": "key-sectors-we-serve-in-st-johns"
+        },
+        {
+          "kind": "p",
+          "text": "Demand in St. John's concentrates in 5 sectors, each with its own washroom traffic pattern and service cadence. An office floor holds steady weekday volume and usually settles on a four-week disposal cycle; a teaching hospital or clinic network runs on infection-prevention rules requiring no-touch units and full-unit exchange; a campus empties over the summer and surges every September; hospitality moves with bookings rather than business hours. We set frequency per washroom rather than per building, so one contract carries several of these patterns across the same portfolio without averaging them into a schedule that fits none of them:"
+        },
+        {
+          "kind": "span",
+          "text": "Offshore energy offices"
+        },
+        {
+          "kind": "span",
+          "text": "Memorial University campus"
+        },
+        {
+          "kind": "span",
+          "text": "Healthcare facilities"
+        },
+        {
+          "kind": "span",
+          "text": "Government offices"
+        },
+        {
+          "kind": "span",
+          "text": "Port facilities"
+        },
+        {
+          "kind": "h2",
+          "text": "Business districts on our routes",
+          "id": "business-districts-on-our-routes"
+        },
+        {
+          "kind": "p",
+          "text": "Route days in St. John's cover 5 districts, so most addresses sit between existing stops rather than at the end of a special trip. That proximity sets the rate: a building on an existing day carries a fraction of the travel cost of an isolated call-out, and the difference shows up directly on the quote rather than in a line item labelled fuel. Access rules matter as much as distance, because a tower that only permits loading-dock service in an early-morning window and a suburban site with direct entry are different scheduling problems even when they sit two kilometres apart:"
+        },
+        {
+          "kind": "span",
+          "text": "Downtown"
+        },
+        {
+          "kind": "span",
+          "text": "Kenmount Road"
+        },
+        {
+          "kind": "span",
+          "text": "Torbay Road"
+        },
+        {
+          "kind": "span",
+          "text": "Mount Pearl"
+        },
+        {
+          "kind": "span",
+          "text": "Paradise"
+        },
+        {
+          "kind": "h2",
+          "text": "How service runs in St. John's",
+          "id": "how-service-runs-in-st-johns"
+        },
+        {
+          "kind": "p",
+          "text": "Newfoundland and Labrador provides free menstrual products in schools and public buildings — St. John's buyers know the program and expect suppliers who can document against it."
+        },
+        {
+          "kind": "p",
+          "text": "St. John's is the network's easternmost anchor and its most weather-governed: Atlantic systems compress service windows, and the pre-storm top-up is standard practice, not an exception. The demand base is government, health care and the offshore economy, provincial offices, the Health Sciences Centre, Memorial University and the supply-and-service firms that support offshore energy. The harbourfront's hospitality strip adds a seasonal tourism layer. Distances to the next serviceable market are the largest in our network, which makes local route density in the metro area the entire economic story."
+        },
+        {
+          "kind": "a",
+          "text": "NL rules →",
+          "href": "/menstrual-equity-laws/newfoundland-labrador"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "White service van on a downtown route, high-rise towers behind",
+          "src": "/images/slot-city-route.webp"
+        },
+        {
+          "kind": "text",
+          "text": "Atlantic-east route · deep stock"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Service in St. John's: common questions",
+          "id": "service-in-st-johns-common-questions"
+        },
+        {
+          "kind": "h3",
+          "text": "Do you service all of St. John's?"
+        },
+        {
+          "kind": "p",
+          "text": "Yes. Our route days cover central St. John's and the surrounding employment areas, and most addresses sit between existing stops rather than at the end of a dedicated trip, which is what keeps the rate competitive. Outlying sites ride the same route when they fit the day; where they do not, we switch to scheduled supply coordinated with your existing freight so restocking still lands on a predictable date rather than whenever a truck happens to be nearby. A portfolio spread across several cities stays on one contract with per-site service logs and a single consolidated invoice."
+        },
+        {
+          "kind": "h3",
+          "text": "How often are bins serviced in St. John's?"
+        },
+        {
+          "kind": "p",
+          "text": "Most washrooms run on a 2 to 4 week cycle. We set frequency per washroom rather than per building, so a high-traffic tower can move to 2 weeks while a quieter floor in the same portfolio holds at 8 or 13. The first two months are a measurement window: every visit logs the fill level, and the schedule is then trued against that real data instead of the estimate we started from. A logged early fill automatically flags that washroom for review, so a cycle tightens before a second overflow rather than after a complaint."
+        },
+        {
+          "kind": "h3",
+          "text": "Which rules apply to employers in NL?"
+        },
+        {
+          "kind": "p",
+          "text": "Two regimes overlap. Federally regulated employers — banks, telecom, interprovincial transport, federal Crown corporations — have been required since December 2023 to provide menstrual products free of charge in every toilet room, with a covered receptacle in each stall. Everyone else follows NL rules. Our provincial compliance page breaks both down and links the source regulations; in practice many provincially regulated employers adopt the federal standard voluntarily, because the direction of travel is uniform and retrofitting under a deadline costs more than adopting early."
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Tell us how many washrooms. We'll do the rest."
+        },
+        {
+          "kind": "p",
+          "text": "A structured quote inside two business days. No cart, no commitment. A placement plan and a price."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote →",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Independent Canadian supplier of feminine-care products and washroom service."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Workplace program",
+          "href": "/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Resources"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Laws by province",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Industries",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "text",
+          "text": "Coverage"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/service-areas/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        },
+        {
+          "kind": "text",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "a",
+          "text": "How we supply",
+          "href": "/how-we-supply"
+        },
+        {
+          "kind": "a",
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Privacy",
+          "href": "/privacy"
+        },
+        {
+          "kind": "a",
+          "text": "Terms",
+          "href": "/terms"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "General information only. Not legal advice."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "inline",
+      "question": "Do you service all of St. John's?",
+      "answer": "Yes. Our route days cover central St. John's and the surrounding employment areas, and most addresses sit between existing stops rather than at the end of a dedicated trip, which is what keeps the rate competitive. Outlying sites ride the same route when they fit the day; where they do not, we switch to scheduled supply coordinated with your existing freight so restocking still lands on a predictable date rather than whenever a truck happens to be nearby. A portfolio spread across several cities stays on one contract with per-site service logs and a single consolidated invoice."
+    },
+    {
+      "format": "inline",
+      "question": "How often are bins serviced in St. John's?",
+      "answer": "Most washrooms run on a 2 to 4 week cycle. We set frequency per washroom rather than per building, so a high-traffic tower can move to 2 weeks while a quieter floor in the same portfolio holds at 8 or 13. The first two months are a measurement window: every visit logs the fill level, and the schedule is then trued against that real data instead of the estimate we started from. A logged early fill automatically flags that washroom for review, so a cycle tightens before a second overflow rather than after a complaint."
+    },
+    {
+      "format": "inline",
+      "question": "Which rules apply to employers in NL?",
+      "answer": "Two regimes overlap. Federally regulated employers — banks, telecom, interprovincial transport, federal Crown corporations — have been required since December 2023 to provide menstrual products free of charge in every toilet room, with a covered receptacle in each stall. Everyone else follows NL rules. Our provincial compliance page breaks both down and links the source regulations; in practice many provincially regulated employers adopt the federal standard voluntarily, because the direction of travel is uniform and retrofitting under a deadline costs more than adopting early."
+    }
+  ],
+  "amounts": [],
+  "quotations": [],
+  "images": [
+    {
+      "src": "/images/slot-city-route.webp",
+      "alt": "White service van on a downtown route, high-rise towers behind",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%"
+    }
+  ],
+  "local": {
+    "province_code": "NL",
+    "jurisdiction": "/menstrual-equity-laws/newfoundland-labrador",
+    "note": "Weather can close roads here without notice, stock levels run one cycle deeper than mainland sites so a missed window never becomes a run-out.",
+    "sectors": [
+      "Offshore energy offices",
+      "Memorial University campus",
+      "Healthcare facilities",
+      "Government offices",
+      "Port facilities"
+    ],
+    "districts": [
+      "Downtown",
+      "Kenmount Road",
+      "Torbay Road",
+      "Mount Pearl",
+      "Paradise"
+    ]
+  },
+  "switches": {
+    "EN": "/service-areas/st-johns",
+    "FR": "/fr/zones-desservies/st-johns"
+  },
+  "section_text": "Home\n\n/\n\nService areas\n\n/\n\nSt. John's\n\nFeminine-care supply and service in St. John's\n\nFacility feminine-care in St. John's is supplied and serviced by Tampons.ca on scheduled routes, with cycles of 2 to 13 weeks set per washroom. Routes cover Downtown and the Kenmount Road corridor. The Atlantic-east anchor for offshore energy, Memorial's campus and government.\n\nService note — St. John's\n\nWeather can close roads here without notice, stock levels run one cycle deeper than mainland sites so a missed window never becomes a run-out.\n\nKey sectors we serve in St. John's\n\nDemand in St. John's concentrates in 5 sectors, each with its own washroom traffic pattern and service cadence. An office floor holds steady weekday volume and usually settles on a four-week disposal cycle; a teaching hospital or clinic network runs on infection-prevention rules requiring no-touch units and full-unit exchange; a campus empties over the summer and surges every September; hospitality moves with bookings rather than business hours. We set frequency per washroom rather than per building, so one contract carries several of these patterns across the same portfolio without averaging them into a schedule that fits none of them:\n\nOffshore energy offices\n\nMemorial University campus\n\nHealthcare facilities\n\nGovernment offices\n\nPort facilities\n\nBusiness districts on our routes\n\nRoute days in St. John's cover 5 districts, so most addresses sit between existing stops rather than at the end of a special trip. That proximity sets the rate: a building on an existing day carries a fraction of the travel cost of an isolated call-out, and the difference shows up directly on the quote rather than in a line item labelled fuel. Access rules matter as much as distance, because a tower that only permits loading-dock service in an early-morning window and a suburban site with direct entry are different scheduling problems even when they sit two kilometres apart:\n\nDowntown\n\nKenmount Road\n\nTorbay Road\n\nMount Pearl\n\nParadise\n\nHow service runs in St. John's\n\nNewfoundland and Labrador provides free menstrual products in schools and public buildings — St. John's buyers know the program and expect suppliers who can document against it.\n\nSt. John's is the network's easternmost anchor and its most weather-governed: Atlantic systems compress service windows, and the pre-storm top-up is standard practice, not an exception. The demand base is government, health care and the offshore economy, provincial offices, the Health Sciences Centre, Memorial University and the supply-and-service firms that support offshore energy. The harbourfront's hospitality strip adds a seasonal tourism layer. Distances to the next serviceable market are the largest in our network, which makes local route density in the metro area the entire economic story.\n\nNL rules →\n\nAtlantic-east route · deep stock\n\nService in St. John's: common questions\n\nDo you service all of St. John's?\n\nYes. Our route days cover central St. John's and the surrounding employment areas, and most addresses sit between existing stops rather than at the end of a dedicated trip, which is what keeps the rate competitive. Outlying sites ride the same route when they fit the day; where they do not, we switch to scheduled supply coordinated with your existing freight so restocking still lands on a predictable date rather than whenever a truck happens to be nearby. A portfolio spread across several cities stays on one contract with per-site service logs and a single consolidated invoice.\n\nHow often are bins serviced in St. John's?\n\nMost washrooms run on a 2 to 4 week cycle. We set frequency per washroom rather than per building, so a high-traffic tower can move to 2 weeks while a quieter floor in the same portfolio holds at 8 or 13. The first two months are a measurement window: every visit logs the fill level, and the schedule is then trued against that real data instead of the estimate we started from. A logged early fill automatically flags that washroom for review, so a cycle tightens before a second overflow rather than after a complaint.\n\nWhich rules apply to employers in NL?\n\nTwo regimes overlap. Federally regulated employers — banks, telecom, interprovincial transport, federal Crown corporations — have been required since December 2023 to provide menstrual products free of charge in every toilet room, with a covered receptacle in each stall. Everyone else follows NL rules. Our provincial compliance page breaks both down and links the source regulations; in practice many provincially regulated employers adopt the federal standard voluntarily, because the direction of travel is uniform and retrofitting under a deadline costs more than adopting early.",
+  "copy_sha256_without_whitespace": "9ac3b919a399b095435f360f241b27c9ee9b13c63b53091da8d1c8fbfb6e8a05",
+  "copy_codepoints_without_whitespace": 4977
+}

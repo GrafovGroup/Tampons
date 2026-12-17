@@ -1,0 +1,1534 @@
+{
+  "path": "/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+  "url": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+  "language": "en-CA",
+  "category": "articles",
+  "source": "archive/original/blog/property-managers-guide-to-multi-tenant-washroom-supply/index.html",
+  "source_sha256": "11b0d692bb4d17c7a070692674b7a5ca2ac04a78dc4c5d3f6bb62b66ae3d9111",
+  "title": "A property manager's guide to multi-tenant washroom supply | Tampons.ca",
+  "description": "Common areas, tenant suites, chargebacks. Who pays for what, and how to structure it.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+    "fr-CA": "https://tampons.ca/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply",
+    "x-default": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Common areas, tenant suites, chargebacks. Who pays for what, and how to structure it."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "brn6pa-_z5qNhbHWkvcS38L9gf2NCRzMOZhxC6Kp7BU"
+    },
+    {
+      "property": "og:title",
+      "content": "A property manager's guide to multi-tenant washroom supply | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Common areas, tenant suites, chargebacks. Who pays for what, and how to structure it."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "A property manager's guide to multi-tenant washroom supply | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Common areas, tenant suites, chargebacks. Who pays for what, and how to structure it."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Independent Canadian B2B supplier of feminine-care products and washroom services for facilities, bulk supply, dispensers, sanitary disposal and scheduled restocking.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Facility feminine-care supply & washroom service",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "A property manager's guide to multi-tenant washroom supply",
+      "description": "Common areas, tenant suites, chargebacks. Who pays for what, and how to structure it.",
+      "datePublished": "2026-01-30",
+      "dateModified": "2026-01-30",
+      "inLanguage": "en-CA",
+      "articleSection": "Property management",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tampons.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://tampons.ca/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "A property manager's guide to multi-tenant washroom supply",
+          "item": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does washroom supply flow through CAM charges?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As a documented operating cost: the service contract invoice maps to a per-building schedule and log, which is what reconciliation reviewers and auditing tenants ask for. The line survives scrutiny because every dollar traces to a dated visit at a named washroom."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What belongs in the landlord's scope vs the tenant's?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common-area and shared-floor washrooms belong to base building. They serve every tenant and no single one. Washrooms inside a large single-tenant demise can go either way; most landlords offer the base-building service as an opt-in extension so the whole tower runs one standard."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A property manager's guide to multi-tenant washroom supply",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Key takeaways",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "The base-building vs tenant question",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Making the CAM line defensible",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Standards across a portfolio",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Retail, industrial and mixed-use wrinkles",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Frequently asked",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Tell us how many washrooms. We'll do the rest.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All services",
+      "href": "/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary disposal service",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispensers & installation",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Washroom restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All equipment",
+      "href": "/products",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Disposal bins",
+      "href": "/products/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk products",
+      "href": "/products/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All industries",
+      "href": "/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Offices",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Schools",
+      "href": "/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Healthcare",
+      "href": "/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Property management",
+      "href": "/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto & the GTA",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/service-areas/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/service-areas/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All provinces & territories",
+      "href": "/menstrual-equity-laws",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Quebec",
+      "href": "/menstrual-equity-laws/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "British Columbia",
+      "href": "/menstrual-equity-laws/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All guides",
+      "href": "/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary waste disposal guide",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How the service works",
+      "href": "/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choosing dispensers",
+      "href": "/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Get a quote →",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Sanitary disposal",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispensers",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Workplace program",
+      "href": "/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Laws by province",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Industries",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/service-areas/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How we supply",
+      "href": "/how-we-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-we-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "About",
+      "href": "/about",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/about",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Privacy",
+      "href": "/privacy",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/privacy",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Terms",
+      "href": "/terms",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/terms",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All services",
+          "href": "/services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal service",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers & installation",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Washroom restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Equipment",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All equipment",
+          "href": "/products"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Disposal bins",
+          "href": "/products/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk products",
+          "href": "/products/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Industries",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All industries",
+          "href": "/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Offices",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Schools",
+          "href": "/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Healthcare",
+          "href": "/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Property management",
+          "href": "/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Service areas",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto & the GTA",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/service-areas/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/service-areas/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Compliance",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All provinces & territories",
+          "href": "/menstrual-equity-laws"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec",
+          "href": "/menstrual-equity-laws/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "British Columbia",
+          "href": "/menstrual-equity-laws/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All guides",
+          "href": "/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary waste disposal guide",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "How the service works",
+          "href": "/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choosing dispensers",
+          "href": "/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Property management"
+        },
+        {
+          "kind": "h1",
+          "text": "A property manager's guide to multi-tenant washroom supply"
+        },
+        {
+          "kind": "span",
+          "text": "2026-01-30"
+        },
+        {
+          "kind": "span",
+          "text": "6 min read"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Facility service cart with clipboard, supplies and paper stock in a washroom",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "In a multi-tenant building the washroom question is really a boundary question: what's common area, what's tenant space, and which costs flow through CAM. Structure it once and the program runs quietly."
+        },
+        {
+          "kind": "h2",
+          "text": "Key takeaways"
+        },
+        {
+          "kind": "li",
+          "text": "Base-building treatment beats tenant-by-tenant: common-area washrooms serve everyone and get missed by opt-in models."
+        },
+        {
+          "kind": "li",
+          "text": "A CAM line survives tenant audits in proportion to its service log, informal supply buying cannot be reconstructed."
+        },
+        {
+          "kind": "li",
+          "text": "Portfolio spec: one unit standard, one product mix, one cadence template, per-site logs on one invoice."
+        },
+        {
+          "kind": "li",
+          "text": "Washroom condition ranks among top office-tenant complaints; a portfolio standard is the structural fix."
+        },
+        {
+          "kind": "p",
+          "text": "Common areas are the landlord's program. Ground-floor and shared-corridor washrooms get free-vend units and per-stall bins under the building's service agreement, recovered through operating costs like any other washroom expense."
+        },
+        {
+          "kind": "p",
+          "text": "Tenant suites are opt-in lines. Full-floor tenants with in-suite washrooms decide their own provision. But adding them to the building's route as an opt-in line beats each tenant sourcing a separate vendor into your building."
+        },
+        {
+          "kind": "p",
+          "text": "Regulation maps suite by suite. A federally regulated tenant carries its own provision obligation even in a provincially regulated building. A portfolio audit that maps this per suite prevents both gaps and duplicated spend."
+        },
+        {
+          "kind": "p",
+          "text": "Chargebacks live or die on records. Per-building, per-tenant service logs formatted for CAM reconciliation are the difference between a clean year-end and a dispute. Specify the record format in the service agreement itself."
+        },
+        {
+          "kind": "h2",
+          "text": "The base-building vs tenant question"
+        },
+        {
+          "kind": "p",
+          "text": "Every multi-tenant washroom program starts with one structural decision: is washroom supply a base-building service inside the operating costs, or a tenant-by-tenant amenity? The market has been moving toward base-building for a simple reason, common-area washrooms serve everyone and no one, and tenant-by-tenant programs leave exactly those washrooms unserved. Base-building treatment also produces one contract, one service standard and one line in the CAM reconciliation instead of a patchwork of tenant arrangements at different standards."
+        },
+        {
+          "kind": "li",
+          "text": "Base-building model — landlord contracts service for all common-area and shared-floor washrooms; cost flows through operating costs. Uniform standard, simplest administration."
+        },
+        {
+          "kind": "li",
+          "text": "Tenant-amenity model — tenants opt in for their demised washrooms. Works in single-tenant floors; collapses in shared-floor buildings."
+        },
+        {
+          "kind": "li",
+          "text": "Hybrid — base building covers common areas, tenants add service inside large demises. The realistic model for mixed towers."
+        },
+        {
+          "kind": "h2",
+          "text": "Making the CAM line defensible"
+        },
+        {
+          "kind": "p",
+          "text": "Washroom supply lands in CAM reconciliation, and CAM lines survive scrutiny in proportion to their documentation. A professional service contract produces exactly what a reconciliation reviewer wants to see: a per-building service log, per-washroom coverage, and an invoice that maps to the schedule. The informal alternative, janitorial buying product ad hoc, produces a supplies line nobody can break down two years later when a tenant audits."
+        },
+        {
+          "kind": "blockquote",
+          "text": "A CAM line with a service log behind it is an operating cost. The same line without one is an argument waiting for a tenant audit."
+        },
+        {
+          "kind": "h2",
+          "text": "Standards across a portfolio"
+        },
+        {
+          "kind": "p",
+          "text": "Portfolio managers gain the most from treating washroom supply as a spec, not a per-building decision: one unit standard, one product mix, one service cadence template flexed per building's traffic, one consolidated invoice with per-site breakdowns. New acquisitions onboard by checklist. Dispositions hand over a documented program instead of a mystery. And when the sustainability committee asks what the buildings do, there is one answer instead of thirty. Tenant-satisfaction surveys consistently rank washroom condition among the top facility complaints in office buildings. A portfolio-wide standard is the structural fix, and it costs less than managing exceptions."
+        },
+        {
+          "kind": "h2",
+          "text": "Retail, industrial and mixed-use wrinkles"
+        },
+        {
+          "kind": "p",
+          "text": "The office model transfers to other asset classes with adjustments worth knowing. Retail common-area washrooms carry public traffic with sharp seasonal peaks — December service needs are not November's, and the schedule should say so in advance. Industrial sites flip the ratio: small washroom counts, but shift patterns mean usage concentrates at break windows, and a schedule set from office assumptions misses every peak. Mixed-use towers are the administration test, residential floors, office floors and podium retail on one CAM structure but with different service intensities; the per-washroom log is what lets one contract carry three service profiles without cross-subsidy arguments at reconciliation."
+        },
+        {
+          "kind": "p",
+          "text": "Across all classes, the acquisition moment is the cheap intervention point. A building joining the portfolio gets the standard spec during onboarding. While contracts are being novated anyway, for a fraction of the effort of converting it as a standalone project in year two. Portfolio teams that added washroom standards to their acquisition checklist stopped having legacy-building exceptions within a cycle."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Frequently asked"
+        },
+        {
+          "kind": "button",
+          "text": "How does washroom supply flow through CAM charges? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "As a documented operating cost: the service contract invoice maps to a per-building schedule and log, which is what reconciliation reviewers and auditing tenants ask for. The line survives scrutiny because every dollar traces to a dated visit at a named washroom."
+        },
+        {
+          "kind": "button",
+          "text": "What belongs in the landlord's scope vs the tenant's? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Common-area and shared-floor washrooms belong to base building. They serve every tenant and no single one. Washrooms inside a large single-tenant demise can go either way; most landlords offer the base-building service as an opt-in extension so the whole tower runs one standard."
+        },
+        {
+          "kind": "text",
+          "text": "Get a cycle matched to your traffic"
+        },
+        {
+          "kind": "text",
+          "text": "Bin count, frequency and price, within one business day."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Tell us how many washrooms. We'll do the rest."
+        },
+        {
+          "kind": "p",
+          "text": "A structured quote inside two business days. No cart, no commitment. A placement plan and a price."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote →",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Independent Canadian supplier of feminine-care products and washroom service."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Workplace program",
+          "href": "/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Resources"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Laws by province",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Industries",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "text",
+          "text": "Coverage"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/service-areas/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        },
+        {
+          "kind": "text",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "a",
+          "text": "How we supply",
+          "href": "/how-we-supply"
+        },
+        {
+          "kind": "a",
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Privacy",
+          "href": "/privacy"
+        },
+        {
+          "kind": "a",
+          "text": "Terms",
+          "href": "/terms"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "General information only. Not legal advice."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "How does washroom supply flow through CAM charges?",
+      "answer": "As a documented operating cost: the service contract invoice maps to a per-building schedule and log, which is what reconciliation reviewers and auditing tenants ask for. The line survives scrutiny because every dollar traces to a dated visit at a named washroom.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "What belongs in the landlord's scope vs the tenant's?",
+      "answer": "Common-area and shared-floor washrooms belong to base building. They serve every tenant and no single one. Washrooms inside a large single-tenant demise can go either way; most landlords offer the base-building service as an opt-in extension so the whole tower runs one standard.",
+      "expanded": false
+    }
+  ],
+  "amounts": [],
+  "quotations": [
+    "A CAM line with a service log behind it is an operating cost. The same line without one is an argument waiting for a tenant audit."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Facility service cart with clipboard, supplies and paper stock in a washroom",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "A property manager's guide to multi-tenant washroom supply",
+    "description": "Common areas, tenant suites, chargebacks. Who pays for what, and how to structure it.",
+    "datePublished": "2026-01-30",
+    "dateModified": "2026-01-30",
+    "inLanguage": "en-CA",
+    "articleSection": "Property management",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+    "FR": "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply"
+  },
+  "section_text": "Blog\n\n/\n\nProperty management\n\nA property manager's guide to multi-tenant washroom supply\n\n2026-01-30\n\n6 min read\n\nIn a multi-tenant building the washroom question is really a boundary question: what's common area, what's tenant space, and which costs flow through CAM. Structure it once and the program runs quietly.\n\nKey takeaways\n\nBase-building treatment beats tenant-by-tenant: common-area washrooms serve everyone and get missed by opt-in models.\n\nA CAM line survives tenant audits in proportion to its service log, informal supply buying cannot be reconstructed.\n\nPortfolio spec: one unit standard, one product mix, one cadence template, per-site logs on one invoice.\n\nWashroom condition ranks among top office-tenant complaints; a portfolio standard is the structural fix.\n\nCommon areas are the landlord's program. Ground-floor and shared-corridor washrooms get free-vend units and per-stall bins under the building's service agreement, recovered through operating costs like any other washroom expense.\n\nTenant suites are opt-in lines. Full-floor tenants with in-suite washrooms decide their own provision. But adding them to the building's route as an opt-in line beats each tenant sourcing a separate vendor into your building.\n\nRegulation maps suite by suite. A federally regulated tenant carries its own provision obligation even in a provincially regulated building. A portfolio audit that maps this per suite prevents both gaps and duplicated spend.\n\nChargebacks live or die on records. Per-building, per-tenant service logs formatted for CAM reconciliation are the difference between a clean year-end and a dispute. Specify the record format in the service agreement itself.\n\nThe base-building vs tenant question\n\nEvery multi-tenant washroom program starts with one structural decision: is washroom supply a base-building service inside the operating costs, or a tenant-by-tenant amenity? The market has been moving toward base-building for a simple reason, common-area washrooms serve everyone and no one, and tenant-by-tenant programs leave exactly those washrooms unserved. Base-building treatment also produces one contract, one service standard and one line in the CAM reconciliation instead of a patchwork of tenant arrangements at different standards.\n\nBase-building model — landlord contracts service for all common-area and shared-floor washrooms; cost flows through operating costs. Uniform standard, simplest administration.\n\nTenant-amenity model — tenants opt in for their demised washrooms. Works in single-tenant floors; collapses in shared-floor buildings.\n\nHybrid — base building covers common areas, tenants add service inside large demises. The realistic model for mixed towers.\n\nMaking the CAM line defensible\n\nWashroom supply lands in CAM reconciliation, and CAM lines survive scrutiny in proportion to their documentation. A professional service contract produces exactly what a reconciliation reviewer wants to see: a per-building service log, per-washroom coverage, and an invoice that maps to the schedule. The informal alternative, janitorial buying product ad hoc, produces a supplies line nobody can break down two years later when a tenant audits.\n\nA CAM line with a service log behind it is an operating cost. The same line without one is an argument waiting for a tenant audit.\n\nStandards across a portfolio\n\nPortfolio managers gain the most from treating washroom supply as a spec, not a per-building decision: one unit standard, one product mix, one service cadence template flexed per building's traffic, one consolidated invoice with per-site breakdowns. New acquisitions onboard by checklist. Dispositions hand over a documented program instead of a mystery. And when the sustainability committee asks what the buildings do, there is one answer instead of thirty. Tenant-satisfaction surveys consistently rank washroom condition among the top facility complaints in office buildings. A portfolio-wide standard is the structural fix, and it costs less than managing exceptions.\n\nRetail, industrial and mixed-use wrinkles\n\nThe office model transfers to other asset classes with adjustments worth knowing. Retail common-area washrooms carry public traffic with sharp seasonal peaks — December service needs are not November's, and the schedule should say so in advance. Industrial sites flip the ratio: small washroom counts, but shift patterns mean usage concentrates at break windows, and a schedule set from office assumptions misses every peak. Mixed-use towers are the administration test, residential floors, office floors and podium retail on one CAM structure but with different service intensities; the per-washroom log is what lets one contract carry three service profiles without cross-subsidy arguments at reconciliation.\n\nAcross all classes, the acquisition moment is the cheap intervention point. A building joining the portfolio gets the standard spec during onboarding. While contracts are being novated anyway, for a fraction of the effort of converting it as a standalone project in year two. Portfolio teams that added washroom standards to their acquisition checklist stopped having legacy-building exceptions within a cycle.\n\nFrequently asked\n\nHow does washroom supply flow through CAM charges? +\n\nAs a documented operating cost: the service contract invoice maps to a per-building schedule and log, which is what reconciliation reviewers and auditing tenants ask for. The line survives scrutiny because every dollar traces to a dated visit at a named washroom.\n\nWhat belongs in the landlord's scope vs the tenant's? +\n\nCommon-area and shared-floor washrooms belong to base building. They serve every tenant and no single one. Washrooms inside a large single-tenant demise can go either way; most landlords offer the base-building service as an opt-in extension so the whole tower runs one standard.\n\nGet a cycle matched to your traffic\n\nBin count, frequency and price, within one business day.\n\nGet a quote",
+  "copy_sha256_without_whitespace": "e08aed851d9ea4f6060213dc04d3ad930260a99c53cedac4060af63d362263ed",
+  "copy_codepoints_without_whitespace": 6101
+}

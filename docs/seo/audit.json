@@ -1,0 +1,122 @@
+{
+  "pages": 192,
+  "sitemap": 192,
+  "off_sitemap": [],
+  "by_language": {
+    "en-CA": 96,
+    "fr-CA": 96
+  },
+  "by_category": {
+    "company": 6,
+    "articles": 42,
+    "directories": 14,
+    "contact": 2,
+    "faq": 2,
+    "legal": 4,
+    "quote": 2,
+    "guides": 6,
+    "home": 2,
+    "industries": 16,
+    "jurisdictions": 26,
+    "products": 10,
+    "services": 10,
+    "cities": 50
+  },
+  "pairs": 96,
+  "reciprocal_hreflang": 192,
+  "switches_align": 192,
+  "self_canonical": 192,
+  "robots": {
+    "index, follow": 192
+  },
+  "valid_title_description_h1": 192,
+  "distinct_titles": 189,
+  "distinct_descriptions": 192,
+  "distinct_h1s": 192,
+  "h1_counts": {
+    "1": 192
+  },
+  "depth": {
+    "0": 2,
+    "1": 102,
+    "2": 88
+  },
+  "unreachable": [],
+  "link_results": {
+    "resolved": 11449,
+    "external": 58
+  },
+  "suggested_link_reviews": {
+    "Homepage overview link opens a form or a single detail page": 6,
+    "Footer category label opens a single detail page": 576,
+    "Additional jurisdictions link opens Manitoba": 26
+  },
+  "french_home_anchor": 65,
+  "graph_edges": 7678,
+  "fragments": 218,
+  "distinct_external": [
+    "https://laws-lois.justice.gc.ca/eng/acts/L-2/",
+    "https://laws-lois.justice.gc.ca/eng/regulations/SOR-86-304/index.html",
+    "https://laws-lois.justice.gc.ca/fra/lois/L-2/",
+    "https://laws-lois.justice.gc.ca/fra/reglements/DORS-86-304/index.html",
+    "https://www.cnesst.gouv.qc.ca/en",
+    "https://www.cnesst.gouv.qc.ca/fr",
+    "https://www.ontario.ca/fr/lois/reglement/900851",
+    "https://www.ontario.ca/laws/regulation/900851",
+    "https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-04-general-conditions"
+  ],
+  "duplicate_ids": {},
+  "images": 130,
+  "unique_images": 19,
+  "images_with_text_alt": 130,
+  "size_mismatches": 70,
+  "files_with_size_mismatch": 15,
+  "google_verification": {
+    "en-CA": 96
+  },
+  "og_matches_canonical": 192,
+  "og_locale_matches": 192,
+  "og_image": {
+    "https://tampons.ca/og.png": 192
+  },
+  "twitter_image": {
+    "https://tampons.ca/og.png": 192
+  },
+  "og_type": {
+    "website": 192
+  },
+  "social_text_matches": 192,
+  "json_ld": 724,
+  "schema_types": {
+    "Organization": 192,
+    "Service": 192,
+    "BlogPosting + Article": 42,
+    "BreadcrumbList": 172,
+    "FAQPage": 113,
+    "ItemList": 12,
+    "WebSite": 1
+  },
+  "schema_url_checks": {
+    "captured": 903,
+    "missing": 25
+  },
+  "missing_schema_urls": {
+    "https://tampons.ca/fr/service-areas": 25
+  },
+  "faqs": 328,
+  "faq_formats": {
+    "accordion": 124,
+    "inline": 204
+  },
+  "faq_languages": {
+    "en-CA": 165,
+    "fr-CA": 163
+  },
+  "unique_faqs": 254,
+  "tables": 22,
+  "table_rows": 94,
+  "pricing_mentions": 58,
+  "pricing_pages": 38,
+  "quotations": 42,
+  "codepoints_without_whitespace": 931682
+}

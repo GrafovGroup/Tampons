@@ -1,0 +1,1534 @@
+{
+  "path": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+  "url": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+  "language": "fr-CA",
+  "category": "articles",
+  "source": "archive/original/fr/blogue/sanitary-bin-sizes-and-placement-guide/index.html",
+  "source_sha256": "61fe1915b599860ee26b18c50592526a829713baffad8ee2ad556dfeed034e7d",
+  "title": "Tailles et emplacement des contenants | Tampons.ca",
+  "description": "Dimensions des cabines, classes de capacité et emplacements réels des contenants.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide",
+    "fr-CA": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+    "x-default": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Dimensions des cabines, classes de capacité et emplacements réels des contenants."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "Tailles et emplacement des contenants | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Dimensions des cabines, classes de capacité et emplacements réels des contenants."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Tailles et emplacement des contenants | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Dimensions des cabines, classes de capacité et emplacements réels des contenants."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "Tailles et emplacement des contenants",
+      "description": "Dimensions des cabines, classes de capacité et emplacements réels des contenants.",
+      "datePublished": "2026-05-22",
+      "dateModified": "2026-05-22",
+      "inLanguage": "fr-CA",
+      "articleSection": "Élimination hygiénique",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://tampons.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blogue",
+          "item": "https://tampons.ca/fr/blogue"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tailles et emplacement des contenants",
+          "item": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Chaque cabine a-t-elle vraiment besoin de son contenant ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Un contenant partagé hors des cabines force à transporter les rebuts à travers la salle de bains, ce que la plupart ne feront pas : la plomberie s'en charge à la place. La couverture par cabine est aussi ce que l'exigence fédérale attend, et elle répartit le volume : chaque unité se remplit deux à trois fois moins vite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Et les cabines accessibles où l'espace au sol est réglementé ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Utilisez une unité murale compacte à hauteur d'atteinte assise. Elle préserve l'espace de transfert tout en maintenant la couverture, retirer le contenant pour réussir une mesure de dégagement crée à la fois un trou d'hygiène et un écart de conformité."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Tailles et emplacement des contenants",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Points clés",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Les trois formats qui couvrent presque toutes les cabines",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Le placement dans la cabine",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Le détail d'hygiène qui distingue les services",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Réalités de la rénovation",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Questions fréquentes",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/sanitary-bin-sizes-and-placement-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/sanitary-bin-sizes-and-placement-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/sanitary-bin-sizes-and-placement-guide"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Élimination hygiénique"
+        },
+        {
+          "kind": "h1",
+          "text": "Tailles et emplacement des contenants"
+        },
+        {
+          "kind": "span",
+          "text": "2026-05-22"
+        },
+        {
+          "kind": "span",
+          "text": "Lecture de 6 min"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Trois classes de capacité couvrent presque toutes les salles de bains canadiennes : l'unité de cabine de 6 L, la murale de 8 L et l'unité au sol de 20 L. L'emplacement décide de leur efficacité."
+        },
+        {
+          "kind": "h2",
+          "text": "Points clés"
+        },
+        {
+          "kind": "li",
+          "text": "Trois formats couvrent presque tout : mince 12–15 L par défaut, 20–23 L pour fort trafic, mural compact pour cabines accessibles."
+        },
+        {
+          "kind": "li",
+          "text": "Placez à côté de la cuvette, accessible en position assise, loin du battant, dans chaque cabine sans exception."
+        },
+        {
+          "kind": "li",
+          "text": "Standardisez un format pour tout le portefeuille ; les flottes mixtes compliquent doublures et service."
+        },
+        {
+          "kind": "li",
+          "text": "L'échange complet d'unité bat la vidange sur place partout où l'hygiène est scrutée."
+        },
+        {
+          "kind": "p",
+          "text": "L'unité de cabine de 6 L est le cheval de trait, assez mince pour se placer à côté de l'appareil dans une cabine standard de 900 mm sans bloquer la porte. Une par cabine est la norme."
+        },
+        {
+          "kind": "p",
+          "text": "La murale de 8 L existe pour une raison : les planchers. Les établissements de santé exigent des sols dégagés pour le nettoyage mécanique."
+        },
+        {
+          "kind": "p",
+          "text": "L'unité au sol de 20 L appartient aux pointes fortes, vestiaires, écoles, lieux d'événements. Elle échange l'encombrement contre la capacité."
+        },
+        {
+          "kind": "p",
+          "text": "Règles d'emplacement : accessible en position assise ; jamais derrière la porte ; jamais où un genou la frappe ; et aux vestiaires, sur le chemin des douches plutôt que dans un coin éloigné. Un contenant inaccessible ne sert pas, et le contenu part dans la plomberie."
+        },
+        {
+          "kind": "h2",
+          "text": "Les trois formats qui couvrent presque toutes les cabines"
+        },
+        {
+          "kind": "li",
+          "text": "Unités minces (environ 12–15 litres) — le défaut pour les cabines de bureau standard. Assez étroites pour se placer à côté de la toilette sans gêner les genoux, assez hautes pour que la capacité dépasse un cycle de quatre semaines dans la plupart des salles."
+        },
+        {
+          "kind": "li",
+          "text": "Unités au sol standard (environ 20–23 litres) — pour les emplacements très fréquentés : pôles de transport, gyms, écoles. La capacité supplémentaire achète de la marge d'horaire."
+        },
+        {
+          "kind": "li",
+          "text": "Unités compactes murales ou sans pédale — pour les cabines accessibles et les rénovations serrées, où l'espace au sol est réglementé et chaque centimètre de dégagement compte."
+        },
+        {
+          "kind": "p",
+          "text": "Une décision de format vaut mieux qu'une optimisation contenant par contenant : standardisez le format mince partout sauf dans les salles dont le trafic consigné prouve le besoin de capacité standard. Les flottes mixtes compliquent le stock de doublures pour des économies qui se matérialisent rarement."
+        },
+        {
+          "kind": "h2",
+          "text": "Le placement dans la cabine"
+        },
+        {
+          "kind": "p",
+          "text": "L'unité va du côté de la toilette opposé au battant de porte, accessible en position assise sans se lever ni se tourner. En pratique : à côté de la cuvette, ouverture vers l'utilisatrice : pas derrière la cuvette, pas dans le coin balayé par la porte. Dans les cabines accessibles, le placement doit préserver l'espace de transfert ; une unité murale compacte à hauteur d'atteinte garde le sol dégagé et vaut mieux que retirer le contenant, ce que certaines rénovations font à tort pour réussir une mesure de dégagement."
+        },
+        {
+          "kind": "p",
+          "text": "Chaque cabine, sans exception — y compris les salles individuelles, accessibles et non genrées. Les trous de couverture se concentrent exactement là où se trouvent les usagers les plus vulnérables, et sous le mandat fédéral un contenant manquant dans tout cabinet est un écart de conformité."
+        },
+        {
+          "kind": "blockquote",
+          "text": "Un contenant qu'il faut se lever pour atteindre est un contenant contourné, et tout ce qu'il aurait dû contenir part dans la plomberie."
+        },
+        {
+          "kind": "h2",
+          "text": "Le détail d'hygiène qui distingue les services"
+        },
+        {
+          "kind": "p",
+          "text": "Deux modèles existent : la vidange sur place, où le technicien ouvre et vide l'unité dans la salle de bains, et l'échange complet, où le contenant est remplacé par une unité désinfectée et l'unité usagée quitte l'immeuble scellée. L'échange coûte légèrement plus par visite et se justifie partout où l'hygiène est scrutée, santé, alimentaire, écoles : parce que la salle de bains n'accueille jamais d'unité ouverte, et la désinfection se fait en dépôt avec l'équipement approprié plutôt qu'à côté du lavabo."
+        },
+        {
+          "kind": "h2",
+          "text": "Réalités de la rénovation"
+        },
+        {
+          "kind": "p",
+          "text": "Le neuf place les contenants sur un plan ; la rénovation négocie avec des pièces existantes. Trois contraintes récurrentes et leurs réponses standard : les cabines trop étroites pour une unité au sol prennent un modèle mural compact sur la cloison, côté charnière, à hauteur d'atteinte assise. Les immeubles patrimoniaux aux finis protégés prennent des unités autoportantes, sans perçage, avec un cycle un peu plus serré, les autoportantes ayant des capacités moindres. Et les salles au nettoyage par drain de plancher (gyms, arénas, certaines écoles) exigent des unités conçues pour être déplacées quotidiennement sans fissurer la base : une spécification de durabilité à demander directement, qui sépare le commercial du grand public plus vite que toute brochure."
+        },
+        {
+          "kind": "p",
+          "text": "L'erreur de rénovation la plus courante est de résoudre la cabine difficile en l'omettant. La cabine la plus dure à équiper : la plus étroite, la plus vieille, la plus loin, sert quelqu'un chaque jour, et sous une exigence par cabine c'est celle que l'inspecteur trouve. Chaque cabine a un format praticable ; la contrainte change lequel, jamais si."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "kind": "button",
+          "text": "Chaque cabine a-t-elle vraiment besoin de son contenant ? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Oui. Un contenant partagé hors des cabines force à transporter les rebuts à travers la salle de bains, ce que la plupart ne feront pas : la plomberie s'en charge à la place. La couverture par cabine est aussi ce que l'exigence fédérale attend, et elle répartit le volume : chaque unité se remplit deux à trois fois moins vite."
+        },
+        {
+          "kind": "button",
+          "text": "Et les cabines accessibles où l'espace au sol est réglementé ? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Utilisez une unité murale compacte à hauteur d'atteinte assise. Elle préserve l'espace de transfert tout en maintenant la couverture, retirer le contenant pour réussir une mesure de dégagement crée à la fois un trou d'hygiène et un écart de conformité."
+        },
+        {
+          "kind": "text",
+          "text": "Un cycle adapté à votre trafic"
+        },
+        {
+          "kind": "text",
+          "text": "Nombre de contenants, fréquence et prix, en un jour ouvrable."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "Chaque cabine a-t-elle vraiment besoin de son contenant ?",
+      "answer": "Oui. Un contenant partagé hors des cabines force à transporter les rebuts à travers la salle de bains, ce que la plupart ne feront pas : la plomberie s'en charge à la place. La couverture par cabine est aussi ce que l'exigence fédérale attend, et elle répartit le volume : chaque unité se remplit deux à trois fois moins vite.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "Et les cabines accessibles où l'espace au sol est réglementé ?",
+      "answer": "Utilisez une unité murale compacte à hauteur d'atteinte assise. Elle préserve l'espace de transfert tout en maintenant la couverture, retirer le contenant pour réussir une mesure de dégagement crée à la fois un trou d'hygiène et un écart de conformité.",
+      "expanded": false
+    }
+  ],
+  "amounts": [],
+  "quotations": [
+    "Un contenant qu'il faut se lever pour atteindre est un contenant contourné, et tout ce qu'il aurait dû contenir part dans la plomberie."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Tailles et emplacement des contenants",
+    "description": "Dimensions des cabines, classes de capacité et emplacements réels des contenants.",
+    "datePublished": "2026-05-22",
+    "dateModified": "2026-05-22",
+    "inLanguage": "fr-CA",
+    "articleSection": "Élimination hygiénique",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/sanitary-bin-sizes-and-placement-guide",
+    "FR": "/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+  },
+  "section_text": "Blogue\n\n/\n\nÉlimination hygiénique\n\nTailles et emplacement des contenants\n\n2026-05-22\n\nLecture de 6 min\n\nTrois classes de capacité couvrent presque toutes les salles de bains canadiennes : l'unité de cabine de 6 L, la murale de 8 L et l'unité au sol de 20 L. L'emplacement décide de leur efficacité.\n\nPoints clés\n\nTrois formats couvrent presque tout : mince 12–15 L par défaut, 20–23 L pour fort trafic, mural compact pour cabines accessibles.\n\nPlacez à côté de la cuvette, accessible en position assise, loin du battant, dans chaque cabine sans exception.\n\nStandardisez un format pour tout le portefeuille ; les flottes mixtes compliquent doublures et service.\n\nL'échange complet d'unité bat la vidange sur place partout où l'hygiène est scrutée.\n\nL'unité de cabine de 6 L est le cheval de trait, assez mince pour se placer à côté de l'appareil dans une cabine standard de 900 mm sans bloquer la porte. Une par cabine est la norme.\n\nLa murale de 8 L existe pour une raison : les planchers. Les établissements de santé exigent des sols dégagés pour le nettoyage mécanique.\n\nL'unité au sol de 20 L appartient aux pointes fortes, vestiaires, écoles, lieux d'événements. Elle échange l'encombrement contre la capacité.\n\nRègles d'emplacement : accessible en position assise ; jamais derrière la porte ; jamais où un genou la frappe ; et aux vestiaires, sur le chemin des douches plutôt que dans un coin éloigné. Un contenant inaccessible ne sert pas, et le contenu part dans la plomberie.\n\nLes trois formats qui couvrent presque toutes les cabines\n\nUnités minces (environ 12–15 litres) — le défaut pour les cabines de bureau standard. Assez étroites pour se placer à côté de la toilette sans gêner les genoux, assez hautes pour que la capacité dépasse un cycle de quatre semaines dans la plupart des salles.\n\nUnités au sol standard (environ 20–23 litres) — pour les emplacements très fréquentés : pôles de transport, gyms, écoles. La capacité supplémentaire achète de la marge d'horaire.\n\nUnités compactes murales ou sans pédale — pour les cabines accessibles et les rénovations serrées, où l'espace au sol est réglementé et chaque centimètre de dégagement compte.\n\nUne décision de format vaut mieux qu'une optimisation contenant par contenant : standardisez le format mince partout sauf dans les salles dont le trafic consigné prouve le besoin de capacité standard. Les flottes mixtes compliquent le stock de doublures pour des économies qui se matérialisent rarement.\n\nLe placement dans la cabine\n\nL'unité va du côté de la toilette opposé au battant de porte, accessible en position assise sans se lever ni se tourner. En pratique : à côté de la cuvette, ouverture vers l'utilisatrice : pas derrière la cuvette, pas dans le coin balayé par la porte. Dans les cabines accessibles, le placement doit préserver l'espace de transfert ; une unité murale compacte à hauteur d'atteinte garde le sol dégagé et vaut mieux que retirer le contenant, ce que certaines rénovations font à tort pour réussir une mesure de dégagement.\n\nChaque cabine, sans exception — y compris les salles individuelles, accessibles et non genrées. Les trous de couverture se concentrent exactement là où se trouvent les usagers les plus vulnérables, et sous le mandat fédéral un contenant manquant dans tout cabinet est un écart de conformité.\n\nUn contenant qu'il faut se lever pour atteindre est un contenant contourné, et tout ce qu'il aurait dû contenir part dans la plomberie.\n\nLe détail d'hygiène qui distingue les services\n\nDeux modèles existent : la vidange sur place, où le technicien ouvre et vide l'unité dans la salle de bains, et l'échange complet, où le contenant est remplacé par une unité désinfectée et l'unité usagée quitte l'immeuble scellée. L'échange coûte légèrement plus par visite et se justifie partout où l'hygiène est scrutée, santé, alimentaire, écoles : parce que la salle de bains n'accueille jamais d'unité ouverte, et la désinfection se fait en dépôt avec l'équipement approprié plutôt qu'à côté du lavabo.\n\nRéalités de la rénovation\n\nLe neuf place les contenants sur un plan ; la rénovation négocie avec des pièces existantes. Trois contraintes récurrentes et leurs réponses standard : les cabines trop étroites pour une unité au sol prennent un modèle mural compact sur la cloison, côté charnière, à hauteur d'atteinte assise. Les immeubles patrimoniaux aux finis protégés prennent des unités autoportantes, sans perçage, avec un cycle un peu plus serré, les autoportantes ayant des capacités moindres. Et les salles au nettoyage par drain de plancher (gyms, arénas, certaines écoles) exigent des unités conçues pour être déplacées quotidiennement sans fissurer la base : une spécification de durabilité à demander directement, qui sépare le commercial du grand public plus vite que toute brochure.\n\nL'erreur de rénovation la plus courante est de résoudre la cabine difficile en l'omettant. La cabine la plus dure à équiper : la plus étroite, la plus vieille, la plus loin, sert quelqu'un chaque jour, et sous une exigence par cabine c'est celle que l'inspecteur trouve. Chaque cabine a un format praticable ; la contrainte change lequel, jamais si.\n\nQuestions fréquentes\n\nChaque cabine a-t-elle vraiment besoin de son contenant ? +\n\nOui. Un contenant partagé hors des cabines force à transporter les rebuts à travers la salle de bains, ce que la plupart ne feront pas : la plomberie s'en charge à la place. La couverture par cabine est aussi ce que l'exigence fédérale attend, et elle répartit le volume : chaque unité se remplit deux à trois fois moins vite.\n\nEt les cabines accessibles où l'espace au sol est réglementé ? +\n\nUtilisez une unité murale compacte à hauteur d'atteinte assise. Elle préserve l'espace de transfert tout en maintenant la couverture, retirer le contenant pour réussir une mesure de dégagement crée à la fois un trou d'hygiène et un écart de conformité.\n\nUn cycle adapté à votre trafic\n\nNombre de contenants, fréquence et prix, en un jour ouvrable.\n\nDemander une soumission",
+  "copy_sha256_without_whitespace": "632b280f075e8f1abb4d324c7dc3c9f25260efa4b0550fa3f1da64f01bdee9c0",
+  "copy_codepoints_without_whitespace": 6280
+}

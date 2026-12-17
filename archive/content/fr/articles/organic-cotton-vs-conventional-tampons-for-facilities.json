@@ -1,0 +1,1535 @@
+{
+  "path": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+  "url": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+  "language": "fr-CA",
+  "category": "articles",
+  "source": "archive/original/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities/index.html",
+  "source_sha256": "263dc24d155e61596f7c8c9d2ae97579d89703f11cdb390b73134a7a098c2a39",
+  "title": "Coton biologique ou conventionnel : quoi stocker | Tampons.ca",
+  "description": "Les différences honnêtes, l'écart de coût et un modèle de programme mixte.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/organic-cotton-vs-conventional-tampons-for-facilities",
+    "fr-CA": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+    "x-default": "https://tampons.ca/blog/organic-cotton-vs-conventional-tampons-for-facilities"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Les différences honnêtes, l'écart de coût et un modèle de programme mixte."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "Coton biologique ou conventionnel : quoi stocker | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Les différences honnêtes, l'écart de coût et un modèle de programme mixte."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Coton biologique ou conventionnel : quoi stocker | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Les différences honnêtes, l'écart de coût et un modèle de programme mixte."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/organic-cotton-vs-conventional-tampons-for-facilities"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/organic-cotton-vs-conventional-tampons-for-facilities"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "Coton biologique ou conventionnel : quoi stocker",
+      "description": "Les différences honnêtes, l'écart de coût et un modèle de programme mixte.",
+      "datePublished": "2025-11-07",
+      "dateModified": "2025-11-07",
+      "inLanguage": "fr-CA",
+      "articleSection": "Approvisionnement",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://tampons.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blogue",
+          "item": "https://tampons.ca/fr/blogue"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Coton biologique ou conventionnel : quoi stocker",
+          "item": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Les tampons biologiques fonctionnent-ils dans les distributrices standard ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui : les gammes biologiques de qualité sont emballées aux mêmes formats. La fiabilité et les taux de blocage sont équivalents entre bons fabricants ; le mécanisme se soucie de la géométrie de l'emballage, pas de la certification du coton."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il sonder le personnel avant de choisir ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un programme mixte répond mieux qu'un sondage : la préférence déclarée et le tirage réel diffèrent, et le registre mesure le vrai silencieusement. Faites un trimestre de colonnes mixtes et laissez les données fixer le partage d'achat."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Coton biologique ou conventionnel : quoi stocker",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Points clés",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Ce qui diffère réellement entre les produits",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Le cadre de décision pour un programme",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Ce que montrent les données de recharge",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Les questions à poser à tout fournisseur",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Questions fréquentes",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/organic-cotton-vs-conventional-tampons-for-facilities",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/organic-cotton-vs-conventional-tampons-for-facilities",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/organic-cotton-vs-conventional-tampons-for-facilities"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Approvisionnement"
+        },
+        {
+          "kind": "h1",
+          "text": "Coton biologique ou conventionnel : quoi stocker"
+        },
+        {
+          "kind": "span",
+          "text": "2025-11-07"
+        },
+        {
+          "kind": "span",
+          "text": "Lecture de 5 min"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "La question du biologique atterrit tôt ou tard sur le bureau de chaque gestionnaire, via un sondage du personnel ou un comité de durabilité. Voici la réponse opérationnelle, sans marketing."
+        },
+        {
+          "kind": "h2",
+          "text": "Points clés"
+        },
+        {
+          "kind": "li",
+          "text": "Les classes d'absorption sont réglementées identiquement : les vraies différences : coût, perception, documents."
+        },
+        {
+          "kind": "li",
+          "text": "Le biologique coûte 20 à 40 % de plus l'unité ; sur 1 à 3 $/employé/année, la prime est en cents."
+        },
+        {
+          "kind": "li",
+          "text": "Les programmes mixtes à deux colonnes laissent les données révéler la préférence en un trimestre."
+        },
+        {
+          "kind": "li",
+          "text": "Les gammes certifiées portent la documentation qu'exige l'ESG ; les allégations non certifiées, rien."
+        },
+        {
+          "kind": "p",
+          "text": "Ce qui diffère réellement : les produits certifiés utilisent du coton cultivé biologiquement, vérifié par certification textile. Fonctionnellement, les formats institutionnels sont équivalents."
+        },
+        {
+          "kind": "p",
+          "text": "L'écart de coût est réel mais modeste en quantités de caisse : une prime mesurable, pas un multiple. Par employé par an, il disparaît dans l'arrondi."
+        },
+        {
+          "kind": "p",
+          "text": "Qui le demande : sondages du personnel, rapports de durabilité et campus. Si votre organisation rapporte sur l'approvisionnement durable, la documentation de certification justifie la ligne."
+        },
+        {
+          "kind": "p",
+          "text": "Le modèle mixte le plus courant : biologique dans les salles du personnel, conventionnel dans les salles publiques à fort volume. Les deux gammes suivent la même tournée et le même registre."
+        },
+        {
+          "kind": "h2",
+          "text": "Ce qui diffère réellement entre les produits"
+        },
+        {
+          "kind": "p",
+          "text": "La différence fonctionnelle est plus petite que le marketing ne le suggère, et la différence matérielle est réelle. Les tampons conventionnels mélangent généralement coton et rayonne ou viscose ; les gammes certifiées biologiques utilisent 100 pour cent de coton biologique, traité sans blanchiment au chlore, souvent avec applicateurs en carton. Les normes d'absorption sont réglementées identiquement : un super est un super dans les deux mondes, parce que les classes d'absorption relèvent de la réglementation, pas du palier marketing."
+        },
+        {
+          "kind": "p",
+          "text": "Pour un acheteur d'installations, les différences qui comptent : le coût unitaire (le biologique coûte vingt à quarante pour cent de plus), la perception de l'effectif (les gammes biologiques répondent à une préférence qu'une part mesurable tient fermement), et la piste documentaire (les gammes certifiées viennent avec les documents que le rapport ESG exige). La performance en distributrice, fiabilité, comportement d'emballage, taux de blocage, est équivalente entre fabricants de qualité des deux types."
+        },
+        {
+          "kind": "h2",
+          "text": "Le cadre de décision pour un programme"
+        },
+        {
+          "kind": "li",
+          "text": "Programmes contraints par le budget, menés par la conformité — conventionnel de qualité. Le mandat exige la fourniture, pas une certification ; un produit conventionnel fiable bat une gamme biologique qui étrangle le réapprovisionnement."
+        },
+        {
+          "kind": "li",
+          "text": "Programmes avec une surface ESG — biologique certifié ou offre mixte ; la prime est en cents par employé et la revendication est documentable."
+        },
+        {
+          "kind": "li",
+          "text": "Programmes mixtes — une colonne conventionnelle, une biologique dans les distributrices à deux colonnes. Les utilisatrices choisissent ; les données de recharge rapportent la vraie préférence en un trimestre."
+        },
+        {
+          "kind": "blockquote",
+          "text": "L'absorption est réglementée ; la préférence est réelle ; la prime est en cents. Laissez les données de recharge : pas le débat, choisir votre gamme."
+        },
+        {
+          "kind": "h2",
+          "text": "Ce que montrent les données de recharge"
+        },
+        {
+          "kind": "p",
+          "text": "Les sites à colonnes mixtes rapportent un schéma constant : le biologique commence minoritaire, croît deux ou trois mois à mesure qu'on le remarque, puis se stabilise, souvent entre le tiers et la moitié du tirage selon la démographie. Ce partage stabilisé est le seul chiffre qui compte pour l'achat, et il est gratuit : le registre de service le contient déjà. Les programmes qui ont deviné d'avance ont sur- ou sous-acheté ; ceux qui ont laissé un trimestre de données décider ont eu la bonne gamme et ont cessé d'y penser."
+        },
+        {
+          "kind": "h2",
+          "text": "Les questions à poser à tout fournisseur"
+        },
+        {
+          "kind": "p",
+          "text": "Cinq questions séparent le marketing de la substance plus vite que toute brochure. Quelle certification la gamme biologique porte-t-elle, et pouvez-vous envoyer le certificat courant ? Quel est l'écart de coût unitaire à nos volumes, pour les deux gammes ? Les formats de distribution sont-ils identiques, pour qu'un programme mixte n'exige aucun changement de matériel ? Que montrent vos données de recharge sur l'adoption du biologique dans des comptes comme le nôtre ? Et la gamme peut-elle s'ajuster par site sans modification de contrat ? Un fournisseur fluide dans ces réponses opère de vrais programmes mixtes ; celui qui répond par adjectifs revend un catalogue. La question du certificat compte doublement parce que les certifications expirent : un document courant, pas un logo sur une boîte, est ce que votre dossier ESG citera."
+        },
+        {
+          "kind": "p",
+          "text": "Il est aussi juste de demander ce qui se passe côté élimination. Biologique et conventionnel se traitent identiquement au rebut : la différence de durabilité vit dans l'approvisionnement et le traitement, pas dans le contenant. Un fournisseur qui prétend le contraire improvise, et l'improvisation dit ce que vaut le reste de la fiche."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "kind": "button",
+          "text": "Les tampons biologiques fonctionnent-ils dans les distributrices standard ? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Oui : les gammes biologiques de qualité sont emballées aux mêmes formats. La fiabilité et les taux de blocage sont équivalents entre bons fabricants ; le mécanisme se soucie de la géométrie de l'emballage, pas de la certification du coton."
+        },
+        {
+          "kind": "button",
+          "text": "Faut-il sonder le personnel avant de choisir ? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Un programme mixte répond mieux qu'un sondage : la préférence déclarée et le tirage réel diffèrent, et le registre mesure le vrai silencieusement. Faites un trimestre de colonnes mixtes et laissez les données fixer le partage d'achat."
+        },
+        {
+          "kind": "text",
+          "text": "Un cycle adapté à votre trafic"
+        },
+        {
+          "kind": "text",
+          "text": "Nombre de contenants, fréquence et prix, en un jour ouvrable."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "Les tampons biologiques fonctionnent-ils dans les distributrices standard ?",
+      "answer": "Oui : les gammes biologiques de qualité sont emballées aux mêmes formats. La fiabilité et les taux de blocage sont équivalents entre bons fabricants ; le mécanisme se soucie de la géométrie de l'emballage, pas de la certification du coton.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "Faut-il sonder le personnel avant de choisir ?",
+      "answer": "Un programme mixte répond mieux qu'un sondage : la préférence déclarée et le tirage réel diffèrent, et le registre mesure le vrai silencieusement. Faites un trimestre de colonnes mixtes et laissez les données fixer le partage d'achat.",
+      "expanded": false
+    }
+  ],
+  "amounts": [
+    {
+      "heading": "Points clés",
+      "text": "Le biologique coûte 20 à 40 % de plus l'unité ; sur 1 à 3 $/employé/année, la prime est en cents."
+    }
+  ],
+  "quotations": [
+    "L'absorption est réglementée ; la préférence est réelle ; la prime est en cents. Laissez les données de recharge : pas le débat, choisir votre gamme."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Coton biologique ou conventionnel : quoi stocker",
+    "description": "Les différences honnêtes, l'écart de coût et un modèle de programme mixte.",
+    "datePublished": "2025-11-07",
+    "dateModified": "2025-11-07",
+    "inLanguage": "fr-CA",
+    "articleSection": "Approvisionnement",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/organic-cotton-vs-conventional-tampons-for-facilities",
+    "FR": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+  },
+  "section_text": "Blogue\n\n/\n\nApprovisionnement\n\nCoton biologique ou conventionnel : quoi stocker\n\n2025-11-07\n\nLecture de 5 min\n\nLa question du biologique atterrit tôt ou tard sur le bureau de chaque gestionnaire, via un sondage du personnel ou un comité de durabilité. Voici la réponse opérationnelle, sans marketing.\n\nPoints clés\n\nLes classes d'absorption sont réglementées identiquement : les vraies différences : coût, perception, documents.\n\nLe biologique coûte 20 à 40 % de plus l'unité ; sur 1 à 3 $/employé/année, la prime est en cents.\n\nLes programmes mixtes à deux colonnes laissent les données révéler la préférence en un trimestre.\n\nLes gammes certifiées portent la documentation qu'exige l'ESG ; les allégations non certifiées, rien.\n\nCe qui diffère réellement : les produits certifiés utilisent du coton cultivé biologiquement, vérifié par certification textile. Fonctionnellement, les formats institutionnels sont équivalents.\n\nL'écart de coût est réel mais modeste en quantités de caisse : une prime mesurable, pas un multiple. Par employé par an, il disparaît dans l'arrondi.\n\nQui le demande : sondages du personnel, rapports de durabilité et campus. Si votre organisation rapporte sur l'approvisionnement durable, la documentation de certification justifie la ligne.\n\nLe modèle mixte le plus courant : biologique dans les salles du personnel, conventionnel dans les salles publiques à fort volume. Les deux gammes suivent la même tournée et le même registre.\n\nCe qui diffère réellement entre les produits\n\nLa différence fonctionnelle est plus petite que le marketing ne le suggère, et la différence matérielle est réelle. Les tampons conventionnels mélangent généralement coton et rayonne ou viscose ; les gammes certifiées biologiques utilisent 100 pour cent de coton biologique, traité sans blanchiment au chlore, souvent avec applicateurs en carton. Les normes d'absorption sont réglementées identiquement : un super est un super dans les deux mondes, parce que les classes d'absorption relèvent de la réglementation, pas du palier marketing.\n\nPour un acheteur d'installations, les différences qui comptent : le coût unitaire (le biologique coûte vingt à quarante pour cent de plus), la perception de l'effectif (les gammes biologiques répondent à une préférence qu'une part mesurable tient fermement), et la piste documentaire (les gammes certifiées viennent avec les documents que le rapport ESG exige). La performance en distributrice, fiabilité, comportement d'emballage, taux de blocage, est équivalente entre fabricants de qualité des deux types.\n\nLe cadre de décision pour un programme\n\nProgrammes contraints par le budget, menés par la conformité — conventionnel de qualité. Le mandat exige la fourniture, pas une certification ; un produit conventionnel fiable bat une gamme biologique qui étrangle le réapprovisionnement.\n\nProgrammes avec une surface ESG — biologique certifié ou offre mixte ; la prime est en cents par employé et la revendication est documentable.\n\nProgrammes mixtes — une colonne conventionnelle, une biologique dans les distributrices à deux colonnes. Les utilisatrices choisissent ; les données de recharge rapportent la vraie préférence en un trimestre.\n\nL'absorption est réglementée ; la préférence est réelle ; la prime est en cents. Laissez les données de recharge : pas le débat, choisir votre gamme.\n\nCe que montrent les données de recharge\n\nLes sites à colonnes mixtes rapportent un schéma constant : le biologique commence minoritaire, croît deux ou trois mois à mesure qu'on le remarque, puis se stabilise, souvent entre le tiers et la moitié du tirage selon la démographie. Ce partage stabilisé est le seul chiffre qui compte pour l'achat, et il est gratuit : le registre de service le contient déjà. Les programmes qui ont deviné d'avance ont sur- ou sous-acheté ; ceux qui ont laissé un trimestre de données décider ont eu la bonne gamme et ont cessé d'y penser.\n\nLes questions à poser à tout fournisseur\n\nCinq questions séparent le marketing de la substance plus vite que toute brochure. Quelle certification la gamme biologique porte-t-elle, et pouvez-vous envoyer le certificat courant ? Quel est l'écart de coût unitaire à nos volumes, pour les deux gammes ? Les formats de distribution sont-ils identiques, pour qu'un programme mixte n'exige aucun changement de matériel ? Que montrent vos données de recharge sur l'adoption du biologique dans des comptes comme le nôtre ? Et la gamme peut-elle s'ajuster par site sans modification de contrat ? Un fournisseur fluide dans ces réponses opère de vrais programmes mixtes ; celui qui répond par adjectifs revend un catalogue. La question du certificat compte doublement parce que les certifications expirent : un document courant, pas un logo sur une boîte, est ce que votre dossier ESG citera.\n\nIl est aussi juste de demander ce qui se passe côté élimination. Biologique et conventionnel se traitent identiquement au rebut : la différence de durabilité vit dans l'approvisionnement et le traitement, pas dans le contenant. Un fournisseur qui prétend le contraire improvise, et l'improvisation dit ce que vaut le reste de la fiche.\n\nQuestions fréquentes\n\nLes tampons biologiques fonctionnent-ils dans les distributrices standard ? +\n\nOui : les gammes biologiques de qualité sont emballées aux mêmes formats. La fiabilité et les taux de blocage sont équivalents entre bons fabricants ; le mécanisme se soucie de la géométrie de l'emballage, pas de la certification du coton.\n\nFaut-il sonder le personnel avant de choisir ? +\n\nUn programme mixte répond mieux qu'un sondage : la préférence déclarée et le tirage réel diffèrent, et le registre mesure le vrai silencieusement. Faites un trimestre de colonnes mixtes et laissez les données fixer le partage d'achat.\n\nUn cycle adapté à votre trafic\n\nNombre de contenants, fréquence et prix, en un jour ouvrable.\n\nDemander une soumission",
+  "copy_sha256_without_whitespace": "1d7027f68b45cde29e43776c3504c71f93857bf37a358db9ef977d1b140e1720",
+  "copy_codepoints_without_whitespace": 6227
+}

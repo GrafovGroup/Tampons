@@ -1,0 +1,2264 @@
+{
+  "path": "/fr",
+  "url": "https://tampons.ca/fr",
+  "language": "fr-CA",
+  "category": "home",
+  "source": "archive/original/fr/index.html",
+  "source_sha256": "3b8703919fff35dd9af344dd0e735bd689dccbf7df9d3433b3774c1eb81f2021",
+  "title": "Tampons.ca — Hygiène féminine B2B au Canada",
+  "description": "Fournisseur B2B canadien indépendant : élimination hygiénique, distributrices, vrac et réapprovisionnement. Demandez une soumission.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr",
+  "alternates": {
+    "en-CA": "https://tampons.ca",
+    "fr-CA": "https://tampons.ca/fr",
+    "x-default": "https://tampons.ca"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Fournisseur B2B canadien indépendant : élimination hygiénique, distributrices, vrac et réapprovisionnement. Demandez une soumission."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "Tampons.ca — Hygiène féminine B2B au Canada"
+    },
+    {
+      "property": "og:description",
+      "content": "Fournisseur B2B canadien indépendant : élimination hygiénique, distributrices, vrac et réapprovisionnement. Demandez une soumission."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Tampons.ca — Hygiène féminine B2B au Canada"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Fournisseur B2B canadien indépendant : élimination hygiénique, distributrices, vrac et réapprovisionnement. Demandez une soumission."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qui doit fournir des produits menstruels au Canada ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depuis décembre 2023, les employeurs sous réglementation fédérale doivent fournir des produits menstruels gratuits dans chaque salle de bain, ainsi qu'un contenant couvert. Les lieux de travail sous réglementation provinciale suivent les règles de leur province."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "À quelle fréquence faut-il faire le service des contenants ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La plupart des salles de bains fonctionnent sur un cycle de 4 semaines. Les sites à fort achalandage passent à 2 semaines, les sites plus calmes à 8 ou 13 semaines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fournissez-vous les distributrices ou seulement les produits ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les deux. Nous fournissons et installons les distributrices, ou nous approvisionnons les unités déjà en place."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pouvez-vous desservir plusieurs sites sous un même compte ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Un contrat, une facturation consolidée, et des registres de service par site, de deux immeubles à un portefeuille national."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment une soumission est-elle calculée ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Selon le nombre de salles de bains, la fréquence de service, le nombre de contenants et de distributrices, la gamme de produits et l'emplacement."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Salles de bains jamais à court. Contenants toujours vidés.",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Cinq services. Un seul fournisseur.",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Depuis décembre 2023, les employeurs sous réglementation fédérale doivent fournir des produits menstruels gratuits.",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Du premier appel à la tournée planifiée.",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Installations que nous desservons",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Service dans 25 régions métropolitaines, partout au pays.",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Ce que les gestionnaires demandent en premier",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "formulaire complet",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Voir la portée complète du service",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "01 Service d'élimination hygiénique Contenants doublés et scellés, entretenus selon un calendrier de tournée : collecte, désinfection, remplacement du sac, documenté à chaque visite.",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "02 Distributrices d'hygiène féminine Fourniture, installation et entretien d'unités gratuites ou à monnaie. Nous adaptons l'unité à la salle de bain, et non l'inverse.",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "03 Approvisionnement en vrac Tampons, serviettes et protège-dessous en quantités institutionnelles. Coton conventionnel ou biologique, sans marque imposée.",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "04 Réapprovisionnement des salles de bains Réapprovisionnement planifié pour éviter les ruptures entre les visites. Consommation suivie par salle de bain et par site.",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "05 Programme menstruel en milieu de travail Clé en main : audit, plan de placement, déploiement gratuit et rapports pour les portefeuilles multisites.",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Lire les règles par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Programme de conformité",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Tous les secteurs →",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "01 Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "02 Écoles (primaire-secondaire)",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "03 Universités et collèges",
+      "href": "/fr/industries/universities-colleges",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/universities-colleges",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "04 Gyms et centres de conditionnement",
+      "href": "/fr/industries/gyms-fitness",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/gyms-fitness",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "05 Santé et cliniques",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "06 Hôtels et hôtellerie",
+      "href": "/fr/industries/hospitality",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/hospitality",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "07 Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "08 Secteur public et institutionnel",
+      "href": "/fr/industries/government-institutional",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/government-institutional",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Toutes les zones desservies",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Calgary",
+      "href": "/fr/zones-desservies/calgary",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/calgary",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Edmonton",
+      "href": "/fr/zones-desservies/edmonton",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/edmonton",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Winnipeg",
+      "href": "/fr/zones-desservies/winnipeg",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/winnipeg",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Ville de Québec",
+      "href": "/fr/zones-desservies/quebec-city",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/quebec-city",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Hamilton",
+      "href": "/fr/zones-desservies/hamilton",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/hamilton",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Halifax",
+      "href": "/fr/zones-desservies/halifax",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/halifax",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Kitchener-Waterloo",
+      "href": "/fr/zones-desservies/kitchener-waterloo",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/kitchener-waterloo",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "London",
+      "href": "/fr/zones-desservies/london",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/london",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "St. Catharines-Niagara",
+      "href": "/fr/zones-desservies/st-catharines-niagara",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/st-catharines-niagara",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Victoria",
+      "href": "/fr/zones-desservies/victoria",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/victoria",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "+ 11 autres",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Fournisseur indépendant · Partout au Canada"
+        },
+        {
+          "kind": "h1",
+          "text": "Salles de bains jamais à court. Contenants toujours vidés."
+        },
+        {
+          "kind": "p",
+          "text": "Type d'installation, nombre de salles de bains, courriel. Nous revenons avec une fréquence de service et un prix en un jour ouvrable."
+        },
+        {
+          "kind": "span",
+          "text": "Aucun engagement"
+        },
+        {
+          "kind": "span",
+          "text": "Réponse en 1 jour ouvrable"
+        },
+        {
+          "kind": "span",
+          "text": "Service EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Trois détails, un prix"
+        },
+        {
+          "kind": "text",
+          "text": "Assez pour établir votre fréquence de service et votre tarif."
+        },
+        {
+          "kind": "span",
+          "text": "Type d'installation"
+        },
+        {
+          "kind": "option",
+          "text": "Immeuble de bureaux",
+          "value": "office"
+        },
+        {
+          "kind": "option",
+          "text": "École ou université",
+          "value": "school"
+        },
+        {
+          "kind": "option",
+          "text": "Santé",
+          "value": "healthcare"
+        },
+        {
+          "kind": "option",
+          "text": "Hôtel ou hôtellerie",
+          "value": "hospitality"
+        },
+        {
+          "kind": "option",
+          "text": "Gym ou centre de conditionnement",
+          "value": "fitness"
+        },
+        {
+          "kind": "option",
+          "text": "Portefeuille de gestion immobilière",
+          "value": "property"
+        },
+        {
+          "kind": "option",
+          "text": "Autre chose",
+          "value": "other"
+        },
+        {
+          "kind": "span",
+          "text": "Salles de bains"
+        },
+        {
+          "kind": "input",
+          "text": "",
+          "name": "washrooms",
+          "type": "number",
+          "placeholder": "12"
+        },
+        {
+          "kind": "span",
+          "text": "Sites"
+        },
+        {
+          "kind": "input",
+          "text": "",
+          "name": "sites",
+          "type": "number",
+          "placeholder": "1"
+        },
+        {
+          "kind": "span",
+          "text": "Courriel de travail"
+        },
+        {
+          "kind": "input",
+          "text": "",
+          "name": "email",
+          "type": "email",
+          "placeholder": "camille@entreprise.ca"
+        },
+        {
+          "kind": "button",
+          "text": "Obtenir mon prix",
+          "type": "submit"
+        },
+        {
+          "kind": "text",
+          "text": "Besoin d'une soumission détaillée ? Utilisez le"
+        },
+        {
+          "kind": "a",
+          "text": "formulaire complet",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Bureaux"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Écoles"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Universités"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Gyms et sports"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Santé"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Hôtellerie"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Gestion immobilière"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Gouvernement"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Bureaux"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Écoles"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Universités"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Gyms et sports"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Santé"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Hôtellerie"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Gestion immobilière"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Gouvernement"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Ce que nous faisons"
+        },
+        {
+          "kind": "h2",
+          "text": "Cinq services. Un seul fournisseur."
+        },
+        {
+          "kind": "a",
+          "text": "Voir la portée complète du service",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "a",
+          "text": "01 Service d'élimination hygiénique Contenants doublés et scellés, entretenus selon un calendrier de tournée : collecte, désinfection, remplacement du sac, documenté à chaque visite.",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "02 Distributrices d'hygiène féminine Fourniture, installation et entretien d'unités gratuites ou à monnaie. Nous adaptons l'unité à la salle de bain, et non l'inverse.",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "03 Approvisionnement en vrac Tampons, serviettes et protège-dessous en quantités institutionnelles. Coton conventionnel ou biologique, sans marque imposée.",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "04 Réapprovisionnement des salles de bains Réapprovisionnement planifié pour éviter les ruptures entre les visites. Consommation suivie par salle de bain et par site.",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "05 Programme menstruel en milieu de travail Clé en main : audit, plan de placement, déploiement gratuit et rapports pour les portefeuilles multisites.",
+          "href": "/fr/services/workplace-menstrual-program"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Conformité"
+        },
+        {
+          "kind": "h2",
+          "text": "Depuis décembre 2023, les employeurs sous réglementation fédérale doivent fournir des produits menstruels gratuits."
+        },
+        {
+          "kind": "p",
+          "text": "Cela s'applique à chaque salle de bain d'un lieu de travail sous réglementation fédérale. Les règles provinciales varient, écoles, établissements publics et immeubles à locataires multiples suivent chacun leur propre trajectoire."
+        },
+        {
+          "kind": "a",
+          "text": "Lire les règles par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Programme de conformité",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Base fédérale"
+        },
+        {
+          "kind": "text",
+          "text": "Produits menstruels dans toutes les salles de bains, plus un contenant couvert dans chacune."
+        },
+        {
+          "kind": "text",
+          "text": "Couche provinciale"
+        },
+        {
+          "kind": "text",
+          "text": "13 pages en langage clair : une par province et territoire."
+        },
+        {
+          "kind": "text",
+          "text": "Notre rôle"
+        },
+        {
+          "kind": "text",
+          "text": "Audit, placement, conversion en distribution gratuite et registres de service prêts pour vérification."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Fonctionnement"
+        },
+        {
+          "kind": "h2",
+          "text": "Du premier appel à la tournée planifiée."
+        },
+        {
+          "kind": "p",
+          "text": "Quatre étapes. La plupart des sites passent du contact au premier remplissage en moins de trois semaines."
+        },
+        {
+          "kind": "p",
+          "text": "La plupart des sites passent du premier contact au premier remplissage en moins de trois semaines. La visite des lieux vient d'abord et elle est gratuite : nous comptons les cabines plutôt que les salles, relevons les surfaces de montage, vérifions le matériel déjà en place et notons les contraintes d'accès qui déterminent l'horaire, quais au centre-ville, accès escorté dans les édifices gouvernementaux, service entre les quarts dans les usines. Le plan de placement et un prix ferme suivent en deux jours ouvrables, chiffrés par salle de bains."
+        },
+        {
+          "kind": "text",
+          "text": "01 — Visite des lieux"
+        },
+        {
+          "kind": "text",
+          "text": "Visite des lieux"
+        },
+        {
+          "kind": "text",
+          "text": "Nous relevons les salles de bains, les surfaces de montage, les unités existantes et les habitudes d'achalandage."
+        },
+        {
+          "kind": "text",
+          "text": "02 — Plan de placement"
+        },
+        {
+          "kind": "text",
+          "text": "Plan de placement"
+        },
+        {
+          "kind": "text",
+          "text": "Type d'unité, gamme de produits, format de contenant et fréquence de service, pour chaque salle de bain."
+        },
+        {
+          "kind": "text",
+          "text": "03 — Installation"
+        },
+        {
+          "kind": "text",
+          "text": "Installation et premier remplissage"
+        },
+        {
+          "kind": "text",
+          "text": "Distributrices installées, contenants placés, premier stock livré, généralement en une seule visite."
+        },
+        {
+          "kind": "text",
+          "text": "04 — Service planifié"
+        },
+        {
+          "kind": "text",
+          "text": "Service planifié"
+        },
+        {
+          "kind": "text",
+          "text": "Les techniciens réapprovisionnent, changent les contenants et déposent un registre de service accessible à tout moment."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Installations que nous desservons"
+        },
+        {
+          "kind": "p",
+          "text": "Un programme de salles de bains est façonné par l'immeuble qu'il dessert : le même matériel suit des calendriers différents selon ces huit types. Un bureau a un trafic stable et s'installe généralement sur un cycle de quatre semaines ; un gym concentre la charge en trois fenêtres quotidiennes et la triple chaque janvier ; une école se vide l'été et culmine en septembre ; un hôpital suit des règles de prévention des infections qui exigent des unités sans contact et l'échange complet. La fréquence, le placement et la documentation changent selon le type : pas les produits."
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs →",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "01 Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "02 Écoles (primaire-secondaire)",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "03 Universités et collèges",
+          "href": "/fr/industries/universities-colleges"
+        },
+        {
+          "kind": "a",
+          "text": "04 Gyms et centres de conditionnement",
+          "href": "/fr/industries/gyms-fitness"
+        },
+        {
+          "kind": "a",
+          "text": "05 Santé et cliniques",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "06 Hôtels et hôtellerie",
+          "href": "/fr/industries/hospitality"
+        },
+        {
+          "kind": "a",
+          "text": "07 Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "a",
+          "text": "08 Secteur public et institutionnel",
+          "href": "/fr/industries/government-institutional"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "h2",
+          "text": "Service dans 25 régions métropolitaines, partout au pays."
+        },
+        {
+          "kind": "p",
+          "text": "Les tournées de service couvrent les grands centres. Les sites éloignés reçoivent un approvisionnement planifié avec échange de contenants."
+        },
+        {
+          "kind": "p",
+          "text": "Le service en tournée couvre 25 régions métropolitaines canadiennes, ce qui rend les visites planifiées économiques : un site situé entre des arrêts existants porte une fraction du coût de déplacement d'un trajet dédié, et cet écart paraît directement dans le tarif. Ailleurs, nous expédions selon un programme d'approvisionnement planifié, coordonné avec votre transport existant. Les portefeuilles multiprovinces fonctionnent sous un contrat unique avec registres par site et facturation consolidée, et tout site au Québec ou de compétence fédérale reçoit la documentation bilingue de série."
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones desservies",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "a",
+          "text": "Calgary",
+          "href": "/fr/zones-desservies/calgary"
+        },
+        {
+          "kind": "a",
+          "text": "Edmonton",
+          "href": "/fr/zones-desservies/edmonton"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Winnipeg",
+          "href": "/fr/zones-desservies/winnipeg"
+        },
+        {
+          "kind": "a",
+          "text": "Ville de Québec",
+          "href": "/fr/zones-desservies/quebec-city"
+        },
+        {
+          "kind": "a",
+          "text": "Hamilton",
+          "href": "/fr/zones-desservies/hamilton"
+        },
+        {
+          "kind": "a",
+          "text": "Halifax",
+          "href": "/fr/zones-desservies/halifax"
+        },
+        {
+          "kind": "a",
+          "text": "Kitchener-Waterloo",
+          "href": "/fr/zones-desservies/kitchener-waterloo"
+        },
+        {
+          "kind": "a",
+          "text": "London",
+          "href": "/fr/zones-desservies/london"
+        },
+        {
+          "kind": "a",
+          "text": "St. Catharines-Niagara",
+          "href": "/fr/zones-desservies/st-catharines-niagara"
+        },
+        {
+          "kind": "a",
+          "text": "Victoria",
+          "href": "/fr/zones-desservies/victoria"
+        },
+        {
+          "kind": "a",
+          "text": "+ 11 autres",
+          "href": "/fr/zones-desservies"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Questions fréquentes"
+        },
+        {
+          "kind": "h2",
+          "text": "Ce que les gestionnaires demandent en premier"
+        },
+        {
+          "kind": "button",
+          "text": "Qui doit fournir des produits menstruels au Canada ? −",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Depuis décembre 2023, les employeurs sous réglementation fédérale doivent fournir des produits menstruels gratuits dans chaque salle de bain, ainsi qu'un contenant couvert. Les lieux de travail sous réglementation provinciale suivent les règles de leur province."
+        },
+        {
+          "kind": "button",
+          "text": "À quelle fréquence faut-il faire le service des contenants ? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "La plupart des salles de bains fonctionnent sur un cycle de 4 semaines. Les sites à fort achalandage passent à 2 semaines, les sites plus calmes à 8 ou 13 semaines."
+        },
+        {
+          "kind": "button",
+          "text": "Fournissez-vous les distributrices ou seulement les produits ? +",
+          "id": "faq-question-3",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Les deux. Nous fournissons et installons les distributrices, ou nous approvisionnons les unités déjà en place."
+        },
+        {
+          "kind": "button",
+          "text": "Pouvez-vous desservir plusieurs sites sous un même compte ? +",
+          "id": "faq-question-4",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Oui. Un contrat, une facturation consolidée, et des registres de service par site, de deux immeubles à un portefeuille national."
+        },
+        {
+          "kind": "button",
+          "text": "Comment une soumission est-elle calculée ? +",
+          "id": "faq-question-5",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Selon le nombre de salles de bains, la fréquence de service, le nombre de contenants et de distributrices, la gamme de produits et l'emplacement."
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "Qui doit fournir des produits menstruels au Canada ?",
+      "answer": "Depuis décembre 2023, les employeurs sous réglementation fédérale doivent fournir des produits menstruels gratuits dans chaque salle de bain, ainsi qu'un contenant couvert. Les lieux de travail sous réglementation provinciale suivent les règles de leur province.",
+      "expanded": true
+    },
+    {
+      "format": "accordion",
+      "question": "À quelle fréquence faut-il faire le service des contenants ?",
+      "answer": "La plupart des salles de bains fonctionnent sur un cycle de 4 semaines. Les sites à fort achalandage passent à 2 semaines, les sites plus calmes à 8 ou 13 semaines.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "Fournissez-vous les distributrices ou seulement les produits ?",
+      "answer": "Les deux. Nous fournissons et installons les distributrices, ou nous approvisionnons les unités déjà en place.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "Pouvez-vous desservir plusieurs sites sous un même compte ?",
+      "answer": "Oui. Un contrat, une facturation consolidée, et des registres de service par site, de deux immeubles à un portefeuille national.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "Comment une soumission est-elle calculée ?",
+      "answer": "Selon le nombre de salles de bains, la fréquence de service, le nombre de contenants et de distributrices, la gamme de produits et l'emplacement.",
+      "expanded": false
+    }
+  ],
+  "amounts": [],
+  "quotations": [],
+  "images": [],
+  "switches": {
+    "EN": "/",
+    "FR": "/fr"
+  },
+  "section_text": "Fournisseur indépendant · Partout au Canada\n\nSalles de bains jamais à court. Contenants toujours vidés.\n\nType d'installation, nombre de salles de bains, courriel. Nous revenons avec une fréquence de service et un prix en un jour ouvrable.\n\nAucun engagement\n\nRéponse en 1 jour ouvrable\n\nService EN / FR\n\nTrois détails, un prix\n\nAssez pour établir votre fréquence de service et votre tarif.\n\nType d'installation\n\nImmeuble de bureaux\n\nÉcole ou université\n\nSanté\n\nHôtel ou hôtellerie\n\nGym ou centre de conditionnement\n\nPortefeuille de gestion immobilière\n\nAutre chose\n\nSalles de bains\n\nSites\n\nCourriel de travail\n\nObtenir mon prix\n\nBesoin d'une soumission détaillée ? Utilisez le\n\nformulaire complet\n\n.\n\nBureaux\n\n/\n\nÉcoles\n\n/\n\nUniversités\n\n/\n\nGyms et sports\n\n/\n\nSanté\n\n/\n\nHôtellerie\n\n/\n\nGestion immobilière\n\n/\n\nGouvernement\n\n/\n\nBureaux\n\n/\n\nÉcoles\n\n/\n\nUniversités\n\n/\n\nGyms et sports\n\n/\n\nSanté\n\n/\n\nHôtellerie\n\n/\n\nGestion immobilière\n\n/\n\nGouvernement\n\n/\n\nCe que nous faisons\n\nCinq services. Un seul fournisseur.\n\nVoir la portée complète du service\n\n01 Service d'élimination hygiénique Contenants doublés et scellés, entretenus selon un calendrier de tournée : collecte, désinfection, remplacement du sac, documenté à chaque visite.\n\n02 Distributrices d'hygiène féminine Fourniture, installation et entretien d'unités gratuites ou à monnaie. Nous adaptons l'unité à la salle de bain, et non l'inverse.\n\n03 Approvisionnement en vrac Tampons, serviettes et protège-dessous en quantités institutionnelles. Coton conventionnel ou biologique, sans marque imposée.\n\n04 Réapprovisionnement des salles de bains Réapprovisionnement planifié pour éviter les ruptures entre les visites. Consommation suivie par salle de bain et par site.\n\n05 Programme menstruel en milieu de travail Clé en main : audit, plan de placement, déploiement gratuit et rapports pour les portefeuilles multisites.\n\nConformité\n\nDepuis décembre 2023, les employeurs sous réglementation fédérale doivent fournir des produits menstruels gratuits.\n\nCela s'applique à chaque salle de bain d'un lieu de travail sous réglementation fédérale. Les règles provinciales varient, écoles, établissements publics et immeubles à locataires multiples suivent chacun leur propre trajectoire.\n\nLire les règles par province\n\nProgramme de conformité\n\nBase fédérale\n\nProduits menstruels dans toutes les salles de bains, plus un contenant couvert dans chacune.\n\nCouche provinciale\n\n13 pages en langage clair : une par province et territoire.\n\nNotre rôle\n\nAudit, placement, conversion en distribution gratuite et registres de service prêts pour vérification.\n\nFonctionnement\n\nDu premier appel à la tournée planifiée.\n\nQuatre étapes. La plupart des sites passent du contact au premier remplissage en moins de trois semaines.\n\nLa plupart des sites passent du premier contact au premier remplissage en moins de trois semaines. La visite des lieux vient d'abord et elle est gratuite : nous comptons les cabines plutôt que les salles, relevons les surfaces de montage, vérifions le matériel déjà en place et notons les contraintes d'accès qui déterminent l'horaire, quais au centre-ville, accès escorté dans les édifices gouvernementaux, service entre les quarts dans les usines. Le plan de placement et un prix ferme suivent en deux jours ouvrables, chiffrés par salle de bains.\n\n01 — Visite des lieux\n\nVisite des lieux\n\nNous relevons les salles de bains, les surfaces de montage, les unités existantes et les habitudes d'achalandage.\n\n02 — Plan de placement\n\nPlan de placement\n\nType d'unité, gamme de produits, format de contenant et fréquence de service, pour chaque salle de bain.\n\n03 — Installation\n\nInstallation et premier remplissage\n\nDistributrices installées, contenants placés, premier stock livré, généralement en une seule visite.\n\n04 — Service planifié\n\nService planifié\n\nLes techniciens réapprovisionnent, changent les contenants et déposent un registre de service accessible à tout moment.\n\nInstallations que nous desservons\n\nUn programme de salles de bains est façonné par l'immeuble qu'il dessert : le même matériel suit des calendriers différents selon ces huit types. Un bureau a un trafic stable et s'installe généralement sur un cycle de quatre semaines ; un gym concentre la charge en trois fenêtres quotidiennes et la triple chaque janvier ; une école se vide l'été et culmine en septembre ; un hôpital suit des règles de prévention des infections qui exigent des unités sans contact et l'échange complet. La fréquence, le placement et la documentation changent selon le type : pas les produits.\n\nTous les secteurs →\n\n01 Bureaux\n\n02 Écoles (primaire-secondaire)\n\n03 Universités et collèges\n\n04 Gyms et centres de conditionnement\n\n05 Santé et cliniques\n\n06 Hôtels et hôtellerie\n\n07 Gestion immobilière\n\n08 Secteur public et institutionnel\n\nCouverture\n\nService dans 25 régions métropolitaines, partout au pays.\n\nLes tournées de service couvrent les grands centres. Les sites éloignés reçoivent un approvisionnement planifié avec échange de contenants.\n\nLe service en tournée couvre 25 régions métropolitaines canadiennes, ce qui rend les visites planifiées économiques : un site situé entre des arrêts existants porte une fraction du coût de déplacement d'un trajet dédié, et cet écart paraît directement dans le tarif. Ailleurs, nous expédions selon un programme d'approvisionnement planifié, coordonné avec votre transport existant. Les portefeuilles multiprovinces fonctionnent sous un contrat unique avec registres par site et facturation consolidée, et tout site au Québec ou de compétence fédérale reçoit la documentation bilingue de série.\n\nToutes les zones desservies\n\nToronto\n\nMontréal\n\nVancouver\n\nCalgary\n\nEdmonton\n\nOttawa\n\nWinnipeg\n\nVille de Québec\n\nHamilton\n\nHalifax\n\nKitchener-Waterloo\n\nLondon\n\nSt. Catharines-Niagara\n\nVictoria\n\n+ 11 autres\n\nQuestions fréquentes\n\nCe que les gestionnaires demandent en premier\n\nQui doit fournir des produits menstruels au Canada ? −\n\nDepuis décembre 2023, les employeurs sous réglementation fédérale doivent fournir des produits menstruels gratuits dans chaque salle de bain, ainsi qu'un contenant couvert. Les lieux de travail sous réglementation provinciale suivent les règles de leur province.\n\nÀ quelle fréquence faut-il faire le service des contenants ? +\n\nLa plupart des salles de bains fonctionnent sur un cycle de 4 semaines. Les sites à fort achalandage passent à 2 semaines, les sites plus calmes à 8 ou 13 semaines.\n\nFournissez-vous les distributrices ou seulement les produits ? +\n\nLes deux. Nous fournissons et installons les distributrices, ou nous approvisionnons les unités déjà en place.\n\nPouvez-vous desservir plusieurs sites sous un même compte ? +\n\nOui. Un contrat, une facturation consolidée, et des registres de service par site, de deux immeubles à un portefeuille national.\n\nComment une soumission est-elle calculée ? +\n\nSelon le nombre de salles de bains, la fréquence de service, le nombre de contenants et de distributrices, la gamme de produits et l'emplacement.",
+  "copy_sha256_without_whitespace": "86ef5c0f964ced541cb243cdff23ebfa5826add2e79f95c02476e81eb6346dcc",
+  "copy_codepoints_without_whitespace": 7117
+}

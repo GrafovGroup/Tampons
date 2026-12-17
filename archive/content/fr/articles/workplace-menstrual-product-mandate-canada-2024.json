@@ -1,0 +1,1555 @@
+{
+  "path": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+  "url": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+  "language": "fr-CA",
+  "category": "articles",
+  "source": "archive/original/fr/blogue/workplace-menstrual-product-mandate-canada-2024/index.html",
+  "source_sha256": "096073914efdadf035795e6669be670a61522d22f57456e0f1be1e17a4292528",
+  "title": "Le mandat de 2023, expliqué | Tampons.ca",
+  "description": "Ce que les employeurs sous réglementation fédérale doivent fournir depuis décembre 2023, et ce que cela signifie pour vos salles de bains.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/workplace-menstrual-product-mandate-canada-2024",
+    "fr-CA": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+    "x-default": "https://tampons.ca/blog/workplace-menstrual-product-mandate-canada-2024"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Ce que les employeurs sous réglementation fédérale doivent fournir depuis décembre 2023, et ce que cela signifie pour vos salles de bains."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "Le mandat de 2023, expliqué | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Ce que les employeurs sous réglementation fédérale doivent fournir depuis décembre 2023, et ce que cela signifie pour vos salles de bains."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Le mandat de 2023, expliqué | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Ce que les employeurs sous réglementation fédérale doivent fournir depuis décembre 2023, et ce que cela signifie pour vos salles de bains."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/workplace-menstrual-product-mandate-canada-2024"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/workplace-menstrual-product-mandate-canada-2024"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "Le mandat de 2023, expliqué",
+      "description": "Ce que les employeurs sous réglementation fédérale doivent fournir depuis décembre 2023, et ce que cela signifie pour vos salles de bains.",
+      "datePublished": "2026-07-18",
+      "dateModified": "2026-07-18",
+      "inLanguage": "fr-CA",
+      "articleSection": "Conformité",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://tampons.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blogue",
+          "item": "https://tampons.ca/fr/blogue"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Le mandat de 2023, expliqué",
+          "item": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "La règle vise-t-elle les locataires d'une tour privée ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, si le locataire est un employeur sous réglementation fédérale, l'obligation suit l'employeur, pas l'immeuble."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles preuves conserver ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Des registres datés par salle de bain, niveaux de stock, service des contenants, signature du technicien."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Le mandat de 2023, expliqué",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Points clés",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Qui la règle fédérale couvre réellement",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "À quoi ressemble la conformité en pratique",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Où en sont les employeurs sous réglementation provinciale",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "La piste de vérification que les employeurs sous-estiment",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Budgéter le déploiement",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Questions fréquentes",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/workplace-menstrual-product-mandate-canada-2024",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/workplace-menstrual-product-mandate-canada-2024",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/workplace-menstrual-product-mandate-canada-2024"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Conformité"
+        },
+        {
+          "kind": "h1",
+          "text": "Le mandat de 2023, expliqué"
+        },
+        {
+          "kind": "span",
+          "text": "2026-07-18"
+        },
+        {
+          "kind": "span",
+          "text": "Lecture de 7 min"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Depuis le 15 décembre 2023, les employeurs sous réglementation fédérale doivent fournir des produits menstruels gratuits dans chaque salle de bain, salles pour hommes et universelles incluses, plus un contenant couvert. Voici ce que cela signifie en pratique."
+        },
+        {
+          "kind": "h2",
+          "text": "Points clés"
+        },
+        {
+          "kind": "li",
+          "text": "Depuis décembre 2023, les employeurs fédéraux doivent offrir des produits menstruels gratuits dans chaque cabinet de toilette, avec contenant couvert dans chaque cabine."
+        },
+        {
+          "kind": "li",
+          "text": "Les distributrices payantes ne sont pas conformes : les unités existantes doivent passer à la distribution gratuite."
+        },
+        {
+          "kind": "li",
+          "text": "Les règles provinciales varient mais vont dans une seule direction ; l'adoption volontaire précoce bat la mise à niveau sous échéance."
+        },
+        {
+          "kind": "li",
+          "text": "La conformité exige une piste de vérification : des registres prouvant la disponibilité réelle des produits."
+        },
+        {
+          "kind": "p",
+          "text": "La règle se trouve dans le Règlement canadien sur la santé et la sécurité au travail, sous le Code canadien du travail. Elle vise les employeurs sous réglementation fédérale : banques, télécoms, transport aérien et interprovincial, sociétés d'État, environ 6 % des travailleurs canadiens, mais une grande part des locataires de bureaux majeurs."
+        },
+        {
+          "kind": "p",
+          "text": "La liste opérationnelle est courte : produits offerts sans frais dans chaque salle de bain ; un contenant couvert dans chacune ; et l'obligation pratique de garder les deux approvisionnés et entretenus."
+        },
+        {
+          "kind": "p",
+          "text": "Les unités à monnaie ne sont pas conformes. Gratuit signifie gratuit au point d'utilisation. Convertir les unités saines coûte généralement moins cher que les remplacer."
+        },
+        {
+          "kind": "p",
+          "text": "Chaque salle de bain signifie chaque salle de bain. La lacune la plus courante dans nos audits : les salles pour hommes et universelles, l'exigence les inclut."
+        },
+        {
+          "kind": "p",
+          "text": "Les employeurs provinciaux ne sont pas visés par cette règle, mais elle est devenue la référence citée par les employés. Nos pages provinciales détaillent ce qui s'applique chez vous."
+        },
+        {
+          "kind": "h2",
+          "text": "Qui la règle fédérale couvre réellement"
+        },
+        {
+          "kind": "p",
+          "text": "La modification de décembre 2023 au Code canadien du travail vise les employeurs sous réglementation fédérale — banques, télécommunications, transport interprovincial, compagnies aériennes, transport maritime, sociétés d'État fédérales et fonction publique fédérale. C'est environ six pour cent des employés canadiens, mais la liste comprend certains des plus grands portefeuilles de salles de bains au pays : chaque succursale bancaire, chaque aérogare de compétence fédérale, chaque gare de triage."
+        },
+        {
+          "kind": "p",
+          "text": "L'exigence est précise : des produits menstruels, tampons et serviettes, offerts gratuitement dans chaque cabinet de toilette, peu importe l'indication sur la porte, plus un contenant de rebut couvert dans chaque cabine. Un employeur qui fournit des produits uniquement dans la salle de bains des femmes n'a pas satisfait à l'exigence."
+        },
+        {
+          "kind": "h2",
+          "text": "À quoi ressemble la conformité en pratique"
+        },
+        {
+          "kind": "li",
+          "text": "Couverture : chaque cabinet de toilette, y compris les salles individuelles et accessibles : pas seulement les salles à cabines multiples des femmes."
+        },
+        {
+          "kind": "li",
+          "text": "Disponibilité : un approvisionnement continu, pas une boîte de départ qui s'épuise : une distributrice vide est un écart de conformité."
+        },
+        {
+          "kind": "li",
+          "text": "Élimination : un contenant couvert dans chaque cabine, vidé selon un calendrier qui prévient les débordements."
+        },
+        {
+          "kind": "li",
+          "text": "Aucune récupération de coûts : les distributrices payantes ne sont pas conformes ; les unités à pièces existantes doivent être converties en distribution gratuite."
+        },
+        {
+          "kind": "h2",
+          "text": "Où en sont les employeurs sous réglementation provinciale"
+        },
+        {
+          "kind": "p",
+          "text": "La plupart des milieux de travail canadiens relèvent des provinces, qui avancent à des rythmes différents. La Colombie-Britannique a modifié son règlement avant le fédéral ; l'Ontario impose des exigences dans certains secteurs ; plusieurs provinces mènent des consultations. La direction est à sens unique, aucune juridiction n'assouplit ses exigences, et c'est pourquoi beaucoup d'employeurs provinciaux adoptent volontairement la norme fédérale maintenant plutôt que de se mettre à niveau sous échéance plus tard."
+        },
+        {
+          "kind": "blockquote",
+          "text": "Adopter la norme fédérale avant que votre province ne l'exige coûte une fraction d'une mise à niveau précipitée, et les employés voient la différence immédiatement."
+        },
+        {
+          "kind": "h2",
+          "text": "La piste de vérification que les employeurs sous-estiment"
+        },
+        {
+          "kind": "p",
+          "text": "L'exigence discrète du mandat, c'est la preuve. Si un agent des affaires du travail le demande, l'employeur doit démontrer que les produits étaient réellement disponibles : pas seulement que des distributrices ont été installées. Un registre de service montrant les visites de réapprovisionnement, les niveaux et les dates fait la différence entre une politique sur papier et une conformité démontrée. Les arrangements informels ne laissent aucune trace, et il est impossible d'en reconstituer une après une plainte."
+        },
+        {
+          "kind": "h2",
+          "text": "Budgéter le déploiement"
+        },
+        {
+          "kind": "p",
+          "text": "La structure de coûts surprend par le bas. Le produit revient à un à trois dollars par employé par année pour une population de bureau. Les distributrices sont une dépense unique : les unités commerciales à deux colonnes s'installent pour quelques centaines de dollars chacune, et la conversion d'unités à pièces coûte moins. Le service d'élimination se facture par contenant par visite et suit le nombre de salles de bains, pas l'effectif. Pour un bureau fédéral de deux cents personnes, le programme complet, distributrices dans chaque cabinet, contenants couverts dans chaque cabine, service planifié, coûte généralement moins qu'un seul dîner traiteur mensuel."
+        },
+        {
+          "kind": "p",
+          "text": "La séquence qui évite les reprises : audit des salles de bains d'abord (comptez les cabinets et les cabines : le chiffre dépasse toujours le plan des installations, parce que les salles individuelles et accessibles sont oubliées), puis pose et conversion des distributrices en une visite par immeuble, puis démarrage du service la même semaine. Ajouter l'élimination après coup signifie rouvrir chaque salle de bains deux fois."
+        },
+        {
+          "kind": "p",
+          "text": "Un avertissement tiré de vrais déploiements : la conformité par trousse de départ échoue en un trimestre. L'employeur qui installe des distributrices et remet une caisse de produits aux installations est conforme exactement le temps que dure la caisse. L'exigence de disponibilité est continue, et la disponibilité continue est une tournée et un calendrier, pas un bon de commande."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "kind": "button",
+          "text": "La règle vise-t-elle les locataires d'une tour privée ? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Oui, si le locataire est un employeur sous réglementation fédérale, l'obligation suit l'employeur, pas l'immeuble."
+        },
+        {
+          "kind": "button",
+          "text": "Quelles preuves conserver ? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Des registres datés par salle de bain, niveaux de stock, service des contenants, signature du technicien."
+        },
+        {
+          "kind": "text",
+          "text": "Un cycle adapté à votre trafic"
+        },
+        {
+          "kind": "text",
+          "text": "Nombre de contenants, fréquence et prix, en un jour ouvrable."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "La règle vise-t-elle les locataires d'une tour privée ?",
+      "answer": "Oui, si le locataire est un employeur sous réglementation fédérale, l'obligation suit l'employeur, pas l'immeuble.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "Quelles preuves conserver ?",
+      "answer": "Des registres datés par salle de bain, niveaux de stock, service des contenants, signature du technicien.",
+      "expanded": false
+    }
+  ],
+  "amounts": [],
+  "quotations": [
+    "Adopter la norme fédérale avant que votre province ne l'exige coûte une fraction d'une mise à niveau précipitée, et les employés voient la différence immédiatement."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Le mandat de 2023, expliqué",
+    "description": "Ce que les employeurs sous réglementation fédérale doivent fournir depuis décembre 2023, et ce que cela signifie pour vos salles de bains.",
+    "datePublished": "2026-07-18",
+    "dateModified": "2026-07-18",
+    "inLanguage": "fr-CA",
+    "articleSection": "Conformité",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/workplace-menstrual-product-mandate-canada-2024",
+    "FR": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+  },
+  "section_text": "Blogue\n\n/\n\nConformité\n\nLe mandat de 2023, expliqué\n\n2026-07-18\n\nLecture de 7 min\n\nDepuis le 15 décembre 2023, les employeurs sous réglementation fédérale doivent fournir des produits menstruels gratuits dans chaque salle de bain, salles pour hommes et universelles incluses, plus un contenant couvert. Voici ce que cela signifie en pratique.\n\nPoints clés\n\nDepuis décembre 2023, les employeurs fédéraux doivent offrir des produits menstruels gratuits dans chaque cabinet de toilette, avec contenant couvert dans chaque cabine.\n\nLes distributrices payantes ne sont pas conformes : les unités existantes doivent passer à la distribution gratuite.\n\nLes règles provinciales varient mais vont dans une seule direction ; l'adoption volontaire précoce bat la mise à niveau sous échéance.\n\nLa conformité exige une piste de vérification : des registres prouvant la disponibilité réelle des produits.\n\nLa règle se trouve dans le Règlement canadien sur la santé et la sécurité au travail, sous le Code canadien du travail. Elle vise les employeurs sous réglementation fédérale : banques, télécoms, transport aérien et interprovincial, sociétés d'État, environ 6 % des travailleurs canadiens, mais une grande part des locataires de bureaux majeurs.\n\nLa liste opérationnelle est courte : produits offerts sans frais dans chaque salle de bain ; un contenant couvert dans chacune ; et l'obligation pratique de garder les deux approvisionnés et entretenus.\n\nLes unités à monnaie ne sont pas conformes. Gratuit signifie gratuit au point d'utilisation. Convertir les unités saines coûte généralement moins cher que les remplacer.\n\nChaque salle de bain signifie chaque salle de bain. La lacune la plus courante dans nos audits : les salles pour hommes et universelles, l'exigence les inclut.\n\nLes employeurs provinciaux ne sont pas visés par cette règle, mais elle est devenue la référence citée par les employés. Nos pages provinciales détaillent ce qui s'applique chez vous.\n\nQui la règle fédérale couvre réellement\n\nLa modification de décembre 2023 au Code canadien du travail vise les employeurs sous réglementation fédérale — banques, télécommunications, transport interprovincial, compagnies aériennes, transport maritime, sociétés d'État fédérales et fonction publique fédérale. C'est environ six pour cent des employés canadiens, mais la liste comprend certains des plus grands portefeuilles de salles de bains au pays : chaque succursale bancaire, chaque aérogare de compétence fédérale, chaque gare de triage.\n\nL'exigence est précise : des produits menstruels, tampons et serviettes, offerts gratuitement dans chaque cabinet de toilette, peu importe l'indication sur la porte, plus un contenant de rebut couvert dans chaque cabine. Un employeur qui fournit des produits uniquement dans la salle de bains des femmes n'a pas satisfait à l'exigence.\n\nÀ quoi ressemble la conformité en pratique\n\nCouverture : chaque cabinet de toilette, y compris les salles individuelles et accessibles : pas seulement les salles à cabines multiples des femmes.\n\nDisponibilité : un approvisionnement continu, pas une boîte de départ qui s'épuise : une distributrice vide est un écart de conformité.\n\nÉlimination : un contenant couvert dans chaque cabine, vidé selon un calendrier qui prévient les débordements.\n\nAucune récupération de coûts : les distributrices payantes ne sont pas conformes ; les unités à pièces existantes doivent être converties en distribution gratuite.\n\nOù en sont les employeurs sous réglementation provinciale\n\nLa plupart des milieux de travail canadiens relèvent des provinces, qui avancent à des rythmes différents. La Colombie-Britannique a modifié son règlement avant le fédéral ; l'Ontario impose des exigences dans certains secteurs ; plusieurs provinces mènent des consultations. La direction est à sens unique, aucune juridiction n'assouplit ses exigences, et c'est pourquoi beaucoup d'employeurs provinciaux adoptent volontairement la norme fédérale maintenant plutôt que de se mettre à niveau sous échéance plus tard.\n\nAdopter la norme fédérale avant que votre province ne l'exige coûte une fraction d'une mise à niveau précipitée, et les employés voient la différence immédiatement.\n\nLa piste de vérification que les employeurs sous-estiment\n\nL'exigence discrète du mandat, c'est la preuve. Si un agent des affaires du travail le demande, l'employeur doit démontrer que les produits étaient réellement disponibles : pas seulement que des distributrices ont été installées. Un registre de service montrant les visites de réapprovisionnement, les niveaux et les dates fait la différence entre une politique sur papier et une conformité démontrée. Les arrangements informels ne laissent aucune trace, et il est impossible d'en reconstituer une après une plainte.\n\nBudgéter le déploiement\n\nLa structure de coûts surprend par le bas. Le produit revient à un à trois dollars par employé par année pour une population de bureau. Les distributrices sont une dépense unique : les unités commerciales à deux colonnes s'installent pour quelques centaines de dollars chacune, et la conversion d'unités à pièces coûte moins. Le service d'élimination se facture par contenant par visite et suit le nombre de salles de bains, pas l'effectif. Pour un bureau fédéral de deux cents personnes, le programme complet, distributrices dans chaque cabinet, contenants couverts dans chaque cabine, service planifié, coûte généralement moins qu'un seul dîner traiteur mensuel.\n\nLa séquence qui évite les reprises : audit des salles de bains d'abord (comptez les cabinets et les cabines : le chiffre dépasse toujours le plan des installations, parce que les salles individuelles et accessibles sont oubliées), puis pose et conversion des distributrices en une visite par immeuble, puis démarrage du service la même semaine. Ajouter l'élimination après coup signifie rouvrir chaque salle de bains deux fois.\n\nUn avertissement tiré de vrais déploiements : la conformité par trousse de départ échoue en un trimestre. L'employeur qui installe des distributrices et remet une caisse de produits aux installations est conforme exactement le temps que dure la caisse. L'exigence de disponibilité est continue, et la disponibilité continue est une tournée et un calendrier, pas un bon de commande.\n\nQuestions fréquentes\n\nLa règle vise-t-elle les locataires d'une tour privée ? +\n\nOui, si le locataire est un employeur sous réglementation fédérale, l'obligation suit l'employeur, pas l'immeuble.\n\nQuelles preuves conserver ? +\n\nDes registres datés par salle de bain, niveaux de stock, service des contenants, signature du technicien.\n\nUn cycle adapté à votre trafic\n\nNombre de contenants, fréquence et prix, en un jour ouvrable.\n\nDemander une soumission",
+  "copy_sha256_without_whitespace": "13443cb3978a85e9cdb7e15b60e1885317c177d03cadf70430f64eb7e000a2d7",
+  "copy_codepoints_without_whitespace": 6975
+}

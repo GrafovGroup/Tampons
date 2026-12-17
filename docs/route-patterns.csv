@@ -1,0 +1,15 @@
+pattern,matches
+/blog/[slug],21
+/fr/blogue/[slug],21
+/fr/guides/[guide],3
+/fr/industries/[industry],8
+/fr/lois-equite-menstruelle/[province],13
+/fr/produits/[product],5
+/fr/services/[service],5
+/fr/zones-desservies/[city],25
+/guides/[guide],3
+/industries/[industry],8
+/menstrual-equity-laws/[province],13
+/products/[product],5
+/service-areas/[city],25
+/services/[service],5

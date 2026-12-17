@@ -1,0 +1,1538 @@
+{
+  "path": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+  "url": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada",
+  "language": "fr-CA",
+  "category": "articles",
+  "source": "archive/original/fr/blogue/sanitary-waste-disposal-regulations-canada/index.html",
+  "source_sha256": "2398d0a312fea9681854b44239db1b66e1110ba84ccc5909e8e5a06410ce44cd",
+  "title": "Réglementation de l'élimination des déchets sanitaires | Tampons.ca",
+  "description": "Quelles règles régissent réellement les déchets sanitaires, et ce qu'un inspecteur vérifie.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada",
+    "fr-CA": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada",
+    "x-default": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Quelles règles régissent réellement les déchets sanitaires, et ce qu'un inspecteur vérifie."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "Réglementation de l'élimination des déchets sanitaires | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Quelles règles régissent réellement les déchets sanitaires, et ce qu'un inspecteur vérifie."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Réglementation de l'élimination des déchets sanitaires | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Quelles règles régissent réellement les déchets sanitaires, et ce qu'un inspecteur vérifie."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "Réglementation de l'élimination des déchets sanitaires",
+      "description": "Quelles règles régissent réellement les déchets sanitaires, et ce qu'un inspecteur vérifie.",
+      "datePublished": "2026-05-08",
+      "dateModified": "2026-05-08",
+      "inLanguage": "fr-CA",
+      "articleSection": "Conformité",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://tampons.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blogue",
+          "item": "https://tampons.ca/fr/blogue"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Réglementation de l'élimination des déchets sanitaires",
+          "item": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Les rebuts hygiéniques sont-ils biomédicaux ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aux volumes ordinaires de salle de bains, non : ils sont traités comme déchets solides non dangereux dans les municipalités canadiennes. Les milieux de santé avec flux cliniques relèvent d'un régime distinct. Ce qui compte pour les régulateurs : le confinement et l'entretien : des unités couvertes qui ne débordent pas, sur calendrier documenté."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels dossiers devrions-nous pouvoir produire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quatre choses : quelles cabines ont des contenants, le calendrier par salle de bains, les registres datés avec niveaux, et la déclaration de traitement en aval du fournisseur. Un contrat professionnel génère les quatre automatiquement ; les arrangements informels, aucun."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Réglementation de l'élimination des déchets sanitaires",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Points clés",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Les trois couches réglementaires applicables",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Ce que les inspecteurs regardent vraiment",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Bâtir une routine défendable",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Où s'en vont les règles",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Questions fréquentes",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/sanitary-waste-disposal-regulations-canada",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/sanitary-waste-disposal-regulations-canada",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/sanitary-waste-disposal-regulations-canada"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/sanitary-waste-disposal-regulations-canada"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Conformité"
+        },
+        {
+          "kind": "h1",
+          "text": "Réglementation de l'élimination des déchets sanitaires"
+        },
+        {
+          "kind": "span",
+          "text": "2026-05-08"
+        },
+        {
+          "kind": "span",
+          "text": "Lecture de 7 min"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Les déchets sanitaires se trouvent au croisement de trois cadres : exigences des salles de bains, gestion des déchets et protection de la plomberie. Rien de compliqué, mais chacun comporte une vérification possible."
+        },
+        {
+          "kind": "h2",
+          "text": "Points clés"
+        },
+        {
+          "kind": "li",
+          "text": "Trois couches s'appliquent : fédéral, SST provinciale, municipal : des questions différentes, une routine y répond."
+        },
+        {
+          "kind": "li",
+          "text": "Les inspecteurs regardent l'état d'abord ; en cas de défaillance, c'est le registre qui ferme le constat."
+        },
+        {
+          "kind": "li",
+          "text": "Routine défendable : couverture par cabine, calendrier nommé, registres datés, déclaration de traitement en aval."
+        },
+        {
+          "kind": "li",
+          "text": "Multiprovince : bâtissez selon la norme la plus stricte une fois, plutôt que de suivre cinquante minimums."
+        },
+        {
+          "kind": "p",
+          "text": "Exigences des salles de bains. Les lieux de travail fédéraux doivent fournir des contenants couverts dans chaque salle de bain, avec des produits menstruels gratuits. Les codes provinciaux expriment la même idée comme un devoir d'équipement adéquat."
+        },
+        {
+          "kind": "p",
+          "text": "Gestion des déchets. Les déchets sanitaires courants sont traités comme déchets généraux en sacs scellés : ce ne sont pas des déchets biomédicaux, qui forment un flux réglementé distinct en santé."
+        },
+        {
+          "kind": "p",
+          "text": "Protection de la plomberie. Les règlements municipaux interdisent de jeter aux toilettes des produits qui ne se dispersent pas. Pour un propriétaire, la sanction n'est pas l'amende, c'est le refoulement et la facture de restauration."
+        },
+        {
+          "kind": "p",
+          "text": "La documentation qui survit à un audit : des registres datés par salle de bain montrant que les contenants existent, sont entretenus selon un calendrier, et l'ont réellement été à ces dates."
+        },
+        {
+          "kind": "h2",
+          "text": "Les trois couches réglementaires applicables"
+        },
+        {
+          "kind": "p",
+          "text": "Les rebuts hygiéniques au Canada relèvent de trois cadres qui se chevauchent, et la confusion entre eux est l'origine de la plupart des écarts :"
+        },
+        {
+          "kind": "li",
+          "text": "Règles fédérales du travail — la modification au Code canadien du travail exige des contenants couverts dans chaque cabine des milieux fédéraux, entretenus pour fonctionner. C'est une obligation de normes du travail, pas de classification des déchets."
+        },
+        {
+          "kind": "li",
+          "text": "Santé et sécurité provinciales — chaque province exige des salles de bains salubres ; plusieurs régimes d'inspection traitent les contenants débordants comme une infraction d'entretien avec ordres de suivi."
+        },
+        {
+          "kind": "li",
+          "text": "Gestion municipale des déchets — les rebuts hygiéniques sont généralement des déchets solides non dangereux, mais les municipalités diffèrent sur la classification des volumes commerciaux, d'où l'importance de la documentation du traitement en aval."
+        },
+        {
+          "kind": "p",
+          "text": "À retenir : les règles côté salle de bains portent sur la présence et l'entretien des contenants ; les règles côté déchets, sur l'après-collecte. Un programme conforme répond aux deux, et le registre de service est la preuve de chacun."
+        },
+        {
+          "kind": "h2",
+          "text": "Ce que les inspecteurs regardent vraiment"
+        },
+        {
+          "kind": "p",
+          "text": "Les inspections de salles de bains sont visuelles et rapides. L'inspecteur vérifie que les contenants existent dans chaque cabine, sont couverts, ne débordent pas, et que la salle montre une routine d'entretien fonctionnelle, en pratique, il regarde l'état, pas la paperasse, jusqu'à ce que quelque chose cloche. Alors la paperasse devient tout : le calendrier, les registres de visite, et la preuve que la défaillance était une exception. Les installations qui produisent un registre daté ferment les constats rapidement ; celles qui ne peuvent pas sont présumées sans routine."
+        },
+        {
+          "kind": "blockquote",
+          "text": "En inspection, la différence entre un incident et un schéma, c'est le registre. Sans dossier, chaque incident se lit comme le schéma."
+        },
+        {
+          "kind": "h2",
+          "text": "Bâtir une routine défendable"
+        },
+        {
+          "kind": "p",
+          "text": "Une routine défendable a quatre éléments documentés : couverture par cabine (y compris salles accessibles et individuelles), calendrier nommé par salle de bains, registres de visite avec dates et niveaux, et déclaration de traitement en aval du fournisseur. Rien de tout cela n'est coûteux ; tout existe automatiquement dans un contrat de service professionnel. Les installations en difficulté sont presque toujours celles aux arrangements informels : un ajout au contrat de conciergerie sans consignation, ou une pratique au-besoin qui ne laisse rien à montrer quand la question arrive."
+        },
+        {
+          "kind": "p",
+          "text": "Pour les portefeuilles multiprovinces, la variance entre régimes compte moins qu'il n'y paraît : bâtissez selon la norme la plus stricte, contenants couverts par cabine sur calendrier consigné, et chaque régime provincial est satisfait par la même routine."
+        },
+        {
+          "kind": "h2",
+          "text": "Où s'en vont les règles"
+        },
+        {
+          "kind": "p",
+          "text": "La direction réglementaire se lit plus facilement que le détail : chaque changement récent va dans le même sens. Le mandat fédéral a ajouté fourniture et élimination en 2023 ; la Colombie-Britannique et l'Ontario ont bougé plus tôt sur les écoles ; plusieurs provinces consultent sur les milieux de travail. Rien, dans aucune juridiction canadienne, n'a assoupli une exigence de salle de bains en dix ans. Pour un planificateur, l'implication est pratique, bâtissez selon la norme la plus stricte actuelle, parce qu'elle est la meilleure prévision disponible de la prochaine révision de votre propre juridiction. Les installations qui ont adopté l'élimination couverte par cabine et la fourniture gratuite avant l'exigence ont converti un futur projet de conformité en poste déjà acquis."
+        },
+        {
+          "kind": "p",
+          "text": "Le deuxième signal directionnel est la documentation. Les règles récentes précisent de plus en plus non seulement ce qui doit exister mais ce qui doit être démontrable, entretenu, approvisionné, fonctionnel. Ce choix de mots vise exactement les arrangements informels : une règle qui dit démontrable fait du registre une partie de la norme légale, pas une bonne pratique à côté."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "kind": "button",
+          "text": "Les rebuts hygiéniques sont-ils biomédicaux ? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Aux volumes ordinaires de salle de bains, non : ils sont traités comme déchets solides non dangereux dans les municipalités canadiennes. Les milieux de santé avec flux cliniques relèvent d'un régime distinct. Ce qui compte pour les régulateurs : le confinement et l'entretien : des unités couvertes qui ne débordent pas, sur calendrier documenté."
+        },
+        {
+          "kind": "button",
+          "text": "Quels dossiers devrions-nous pouvoir produire ? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Quatre choses : quelles cabines ont des contenants, le calendrier par salle de bains, les registres datés avec niveaux, et la déclaration de traitement en aval du fournisseur. Un contrat professionnel génère les quatre automatiquement ; les arrangements informels, aucun."
+        },
+        {
+          "kind": "text",
+          "text": "Un cycle adapté à votre trafic"
+        },
+        {
+          "kind": "text",
+          "text": "Nombre de contenants, fréquence et prix, en un jour ouvrable."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "Les rebuts hygiéniques sont-ils biomédicaux ?",
+      "answer": "Aux volumes ordinaires de salle de bains, non : ils sont traités comme déchets solides non dangereux dans les municipalités canadiennes. Les milieux de santé avec flux cliniques relèvent d'un régime distinct. Ce qui compte pour les régulateurs : le confinement et l'entretien : des unités couvertes qui ne débordent pas, sur calendrier documenté.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "Quels dossiers devrions-nous pouvoir produire ?",
+      "answer": "Quatre choses : quelles cabines ont des contenants, le calendrier par salle de bains, les registres datés avec niveaux, et la déclaration de traitement en aval du fournisseur. Un contrat professionnel génère les quatre automatiquement ; les arrangements informels, aucun.",
+      "expanded": false
+    }
+  ],
+  "amounts": [],
+  "quotations": [
+    "En inspection, la différence entre un incident et un schéma, c'est le registre. Sans dossier, chaque incident se lit comme le schéma."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Réglementation de l'élimination des déchets sanitaires",
+    "description": "Quelles règles régissent réellement les déchets sanitaires, et ce qu'un inspecteur vérifie.",
+    "datePublished": "2026-05-08",
+    "dateModified": "2026-05-08",
+    "inLanguage": "fr-CA",
+    "articleSection": "Conformité",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/sanitary-waste-disposal-regulations-canada",
+    "FR": "/fr/blogue/sanitary-waste-disposal-regulations-canada"
+  },
+  "section_text": "Blogue\n\n/\n\nConformité\n\nRéglementation de l'élimination des déchets sanitaires\n\n2026-05-08\n\nLecture de 7 min\n\nLes déchets sanitaires se trouvent au croisement de trois cadres : exigences des salles de bains, gestion des déchets et protection de la plomberie. Rien de compliqué, mais chacun comporte une vérification possible.\n\nPoints clés\n\nTrois couches s'appliquent : fédéral, SST provinciale, municipal : des questions différentes, une routine y répond.\n\nLes inspecteurs regardent l'état d'abord ; en cas de défaillance, c'est le registre qui ferme le constat.\n\nRoutine défendable : couverture par cabine, calendrier nommé, registres datés, déclaration de traitement en aval.\n\nMultiprovince : bâtissez selon la norme la plus stricte une fois, plutôt que de suivre cinquante minimums.\n\nExigences des salles de bains. Les lieux de travail fédéraux doivent fournir des contenants couverts dans chaque salle de bain, avec des produits menstruels gratuits. Les codes provinciaux expriment la même idée comme un devoir d'équipement adéquat.\n\nGestion des déchets. Les déchets sanitaires courants sont traités comme déchets généraux en sacs scellés : ce ne sont pas des déchets biomédicaux, qui forment un flux réglementé distinct en santé.\n\nProtection de la plomberie. Les règlements municipaux interdisent de jeter aux toilettes des produits qui ne se dispersent pas. Pour un propriétaire, la sanction n'est pas l'amende, c'est le refoulement et la facture de restauration.\n\nLa documentation qui survit à un audit : des registres datés par salle de bain montrant que les contenants existent, sont entretenus selon un calendrier, et l'ont réellement été à ces dates.\n\nLes trois couches réglementaires applicables\n\nLes rebuts hygiéniques au Canada relèvent de trois cadres qui se chevauchent, et la confusion entre eux est l'origine de la plupart des écarts :\n\nRègles fédérales du travail — la modification au Code canadien du travail exige des contenants couverts dans chaque cabine des milieux fédéraux, entretenus pour fonctionner. C'est une obligation de normes du travail, pas de classification des déchets.\n\nSanté et sécurité provinciales — chaque province exige des salles de bains salubres ; plusieurs régimes d'inspection traitent les contenants débordants comme une infraction d'entretien avec ordres de suivi.\n\nGestion municipale des déchets — les rebuts hygiéniques sont généralement des déchets solides non dangereux, mais les municipalités diffèrent sur la classification des volumes commerciaux, d'où l'importance de la documentation du traitement en aval.\n\nÀ retenir : les règles côté salle de bains portent sur la présence et l'entretien des contenants ; les règles côté déchets, sur l'après-collecte. Un programme conforme répond aux deux, et le registre de service est la preuve de chacun.\n\nCe que les inspecteurs regardent vraiment\n\nLes inspections de salles de bains sont visuelles et rapides. L'inspecteur vérifie que les contenants existent dans chaque cabine, sont couverts, ne débordent pas, et que la salle montre une routine d'entretien fonctionnelle, en pratique, il regarde l'état, pas la paperasse, jusqu'à ce que quelque chose cloche. Alors la paperasse devient tout : le calendrier, les registres de visite, et la preuve que la défaillance était une exception. Les installations qui produisent un registre daté ferment les constats rapidement ; celles qui ne peuvent pas sont présumées sans routine.\n\nEn inspection, la différence entre un incident et un schéma, c'est le registre. Sans dossier, chaque incident se lit comme le schéma.\n\nBâtir une routine défendable\n\nUne routine défendable a quatre éléments documentés : couverture par cabine (y compris salles accessibles et individuelles), calendrier nommé par salle de bains, registres de visite avec dates et niveaux, et déclaration de traitement en aval du fournisseur. Rien de tout cela n'est coûteux ; tout existe automatiquement dans un contrat de service professionnel. Les installations en difficulté sont presque toujours celles aux arrangements informels : un ajout au contrat de conciergerie sans consignation, ou une pratique au-besoin qui ne laisse rien à montrer quand la question arrive.\n\nPour les portefeuilles multiprovinces, la variance entre régimes compte moins qu'il n'y paraît : bâtissez selon la norme la plus stricte, contenants couverts par cabine sur calendrier consigné, et chaque régime provincial est satisfait par la même routine.\n\nOù s'en vont les règles\n\nLa direction réglementaire se lit plus facilement que le détail : chaque changement récent va dans le même sens. Le mandat fédéral a ajouté fourniture et élimination en 2023 ; la Colombie-Britannique et l'Ontario ont bougé plus tôt sur les écoles ; plusieurs provinces consultent sur les milieux de travail. Rien, dans aucune juridiction canadienne, n'a assoupli une exigence de salle de bains en dix ans. Pour un planificateur, l'implication est pratique, bâtissez selon la norme la plus stricte actuelle, parce qu'elle est la meilleure prévision disponible de la prochaine révision de votre propre juridiction. Les installations qui ont adopté l'élimination couverte par cabine et la fourniture gratuite avant l'exigence ont converti un futur projet de conformité en poste déjà acquis.\n\nLe deuxième signal directionnel est la documentation. Les règles récentes précisent de plus en plus non seulement ce qui doit exister mais ce qui doit être démontrable, entretenu, approvisionné, fonctionnel. Ce choix de mots vise exactement les arrangements informels : une règle qui dit démontrable fait du registre une partie de la norme légale, pas une bonne pratique à côté.\n\nQuestions fréquentes\n\nLes rebuts hygiéniques sont-ils biomédicaux ? +\n\nAux volumes ordinaires de salle de bains, non : ils sont traités comme déchets solides non dangereux dans les municipalités canadiennes. Les milieux de santé avec flux cliniques relèvent d'un régime distinct. Ce qui compte pour les régulateurs : le confinement et l'entretien : des unités couvertes qui ne débordent pas, sur calendrier documenté.\n\nQuels dossiers devrions-nous pouvoir produire ? +\n\nQuatre choses : quelles cabines ont des contenants, le calendrier par salle de bains, les registres datés avec niveaux, et la déclaration de traitement en aval du fournisseur. Un contrat professionnel génère les quatre automatiquement ; les arrangements informels, aucun.\n\nUn cycle adapté à votre trafic\n\nNombre de contenants, fréquence et prix, en un jour ouvrable.\n\nDemander une soumission",
+  "copy_sha256_without_whitespace": "827be2b9d23d1e9c08bd22d6df2b225bc26cfeb077a8e50b97622eaadd946ab6",
+  "copy_codepoints_without_whitespace": 6768
+}

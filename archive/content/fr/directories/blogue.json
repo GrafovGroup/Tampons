@@ -1,0 +1,1720 @@
+{
+  "path": "/fr/blogue",
+  "url": "https://tampons.ca/fr/blogue",
+  "language": "fr-CA",
+  "category": "directories",
+  "source": "archive/original/fr/blogue/index.html",
+  "source_sha256": "189edcc73da2eedaedafcf70ad11e75bddc90aaf7fe4fb6e3f02c137f20a3bdf",
+  "title": "Blogue — notes de terrain en hygiène féminine | Tampons.ca",
+  "description": "Guides pratiques sur l'élimination hygiénique, les distributrices, la conformité et les coûts pour les gestionnaires canadiens.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr/blogue",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog",
+    "fr-CA": "https://tampons.ca/fr/blogue",
+    "x-default": "https://tampons.ca/blog"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Guides pratiques sur l'élimination hygiénique, les distributrices, la conformité et les coûts pour les gestionnaires canadiens."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "Blogue — notes de terrain en hygiène féminine | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Guides pratiques sur l'élimination hygiénique, les distributrices, la conformité et les coûts pour les gestionnaires canadiens."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr/blogue"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Blogue — notes de terrain en hygiène féminine | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Guides pratiques sur l'élimination hygiénique, les distributrices, la conformité et les coûts pour les gestionnaires canadiens."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr/blogue"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "numberOfItems": 21,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "À quelle fréquence vider les contenants hygiéniques ?",
+          "url": "https://tampons.ca/fr/blogue/how-often-should-sanitary-bins-be-serviced"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Le mandat de 2023, expliqué",
+          "url": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Distributrices gratuites ou payantes",
+          "url": "https://tampons.ca/fr/blogue/free-vend-vs-coin-dispensers"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Coût du service au Canada",
+          "url": "https://tampons.ca/fr/blogue/cost-of-sanitary-disposal-service-canada"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Horaires qui évitent les ruptures",
+          "url": "https://tampons.ca/fr/blogue/restocking-schedules-that-prevent-run-outs"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Tailles et emplacement des contenants",
+          "url": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Réglementation de l'élimination des déchets sanitaires",
+          "url": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "L'équité menstruelle au travail : analyse d'affaires",
+          "url": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Mettre en place un programme de produits menstruels",
+          "url": "https://tampons.ca/fr/blogue/how-to-set-up-a-workplace-period-product-program"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Produits menstruels à l'école : l'essentiel pour les administrations",
+          "url": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Hygiène féminine pour gyms et centres sportifs",
+          "url": "https://tampons.ca/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Normes d'hygiène des salles de bains en santé",
+          "url": "https://tampons.ca/fr/blogue/healthcare-facility-washroom-hygiene-standards"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Options durables pour les entreprises",
+          "url": "https://tampons.ca/fr/blogue/sustainable-period-product-options-for-businesses"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "Guide du gestionnaire pour l'approvisionnement multilocataire",
+          "url": "https://tampons.ca/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Comment l'élimination hygiénique protège votre plomberie",
+          "url": "https://tampons.ca/fr/blogue/how-sanitary-disposal-protects-your-plumbing"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Que contient une trousse d'hygiène féminine ?",
+          "url": "https://tampons.ca/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "Changer de fournisseur : la liste de vérification",
+          "url": "https://tampons.ca/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "Réduire les coûts sans couper le service",
+          "url": "https://tampons.ca/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "Coton biologique ou conventionnel : quoi stocker",
+          "url": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "Audits de salles de bains : ce que les inspecteurs vérifient",
+          "url": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "Programmes multisites : le cas du contrat unique",
+          "url": "https://tampons.ca/fr/blogue/multi-site-washroom-programs-one-contract"
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "ItemList"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Notes de terrain pour gestionnaires d'installations",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Ce que nous publions, et pourquoi",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Par où commencer",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Fréquence des mises à jour",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Élimination hygiénique À quelle fréquence vider les contenants hygiéniques ? La plupart des installations adoptent un cycle de 2 à 4 semaines. Voici comment le trafic, le nombre de salles de bains et la saison influencent ce chiffre. Lire →",
+      "href": "/fr/blogue/how-often-should-sanitary-bins-be-serviced",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/how-often-should-sanitary-bins-be-serviced",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Conformité Le mandat de 2023, expliqué Ce que les employeurs sous réglementation fédérale doivent fournir depuis décembre 2023, et ce que cela signifie pour vos salles de bains. Lire →",
+      "href": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Distributrices Distributrices gratuites ou payantes Pourquoi la plupart des milieux de travail passent à la distribution gratuite, et ce que cela change pour le réapprovisionnement. Lire →",
+      "href": "/fr/blogue/free-vend-vs-coin-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/free-vend-vs-coin-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Prix Coût du service au Canada Les variables derrière une soumission : contenants, fréquence, sites et accès, avec des fourchettes réalistes. Lire →",
+      "href": "/fr/blogue/cost-of-sanitary-disposal-service-canada",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/cost-of-sanitary-disposal-service-canada",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Réapprovisionnement Horaires qui évitent les ruptures Un modèle simple pour adapter la fréquence de réapprovisionnement au trafic des salles de bains. Lire →",
+      "href": "/fr/blogue/restocking-schedules-that-prevent-run-outs",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/restocking-schedules-that-prevent-run-outs",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Élimination hygiénique Tailles et emplacement des contenants Dimensions des cabines, classes de capacité et emplacements réels des contenants. Lire →",
+      "href": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Conformité Réglementation de l'élimination des déchets sanitaires Quelles règles régissent réellement les déchets sanitaires, et ce qu'un inspecteur vérifie. Lire →",
+      "href": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Conformité L'équité menstruelle au travail : analyse d'affaires Au-delà de la conformité : ce que la gratuité coûte réellement, et ce qu'elle rapporte. Lire →",
+      "href": "/fr/blogue/menstrual-equity-in-the-workplace",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/menstrual-equity-in-the-workplace",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Conformité Mettre en place un programme de produits menstruels Du premier audit au service courant, en cinq étapes. Lire →",
+      "href": "/fr/blogue/how-to-set-up-a-workplace-period-product-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/how-to-set-up-a-workplace-period-product-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Écoles Produits menstruels à l'école : l'essentiel pour les administrations Gérer un programme scolaire provincial dans des dizaines d'établissements sans que cela devienne un second emploi. Lire →",
+      "href": "/fr/blogue/period-products-for-schools-what-administrators-need",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/period-products-for-schools-what-administrators-need",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Gyms Hygiène féminine pour gyms et centres sportifs Trafic des vestiaires, pointes de janvier, et pourquoi l'emplacement l'emporte sur le nombre d'unités. Lire →",
+      "href": "/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Santé Normes d'hygiène des salles de bains en santé Ce que les environnements cliniques exigent que les autres installations n'exigent pas. Lire →",
+      "href": "/fr/blogue/healthcare-facility-washroom-hygiene-standards",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/healthcare-facility-washroom-hygiene-standards",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Approvisionnement Options durables pour les entreprises Coton biologique, emballage, et ce que les rapports de durabilité attendent réellement de vos salles de bains. Lire →",
+      "href": "/fr/blogue/sustainable-period-product-options-for-businesses",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/sustainable-period-product-options-for-businesses",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Gestion immobilière Guide du gestionnaire pour l'approvisionnement multilocataire Aires communes, locaux, refacturations : qui paie quoi, et comment structurer le tout. Lire →",
+      "href": "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Élimination hygiénique Comment l'élimination hygiénique protège votre plomberie Les mathématiques du refoulement : ce que les produits jetés aux toilettes font réellement aux drains d'un immeuble. Lire →",
+      "href": "/fr/blogue/how-sanitary-disposal-protects-your-plumbing",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/how-sanitary-disposal-protects-your-plumbing",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Approvisionnement Que contient une trousse d'hygiène féminine ? La norme du panier de lavabo : contenu, réapprovisionnement, et où les trousses l'emportent sur les distributrices. Lire →",
+      "href": "/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Approvisionnement Changer de fournisseur : la liste de vérification Fins de contrat, propriété de l'équipement et les questions de transition qui évitent les interruptions. Lire →",
+      "href": "/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Prix Réduire les coûts sans couper le service Où se cachent les vraies économies : ajustement des fréquences, regroupement des tournées et dimensionnement des unités. Lire →",
+      "href": "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Approvisionnement Coton biologique ou conventionnel : quoi stocker Les différences honnêtes, l'écart de coût et un modèle de programme mixte. Lire →",
+      "href": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Conformité Audits de salles de bains : ce que les inspecteurs vérifient Les cinq vérifications qui décident d'un audit, et la trace documentaire derrière elles. Lire →",
+      "href": "/fr/blogue/washroom-audits-what-inspectors-look-for",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/washroom-audits-what-inspectors-look-for",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Approvisionnement Programmes multisites : le cas du contrat unique Pourquoi les portefeuilles consolident l'approvisionnement, et quoi exiger en retour. Lire →",
+      "href": "/fr/blogue/multi-site-washroom-programs-one-contract",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/multi-site-washroom-programs-one-contract",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Blogue"
+        },
+        {
+          "kind": "h1",
+          "text": "Notes de terrain pour gestionnaires d'installations"
+        },
+        {
+          "kind": "p",
+          "text": "Guides pratiques sur l'élimination hygiénique, les distributrices, la conformité et les coûts."
+        },
+        {
+          "kind": "span",
+          "text": "Tout"
+        },
+        {
+          "kind": "span",
+          "text": "Élimination"
+        },
+        {
+          "kind": "span",
+          "text": "Distributrices"
+        },
+        {
+          "kind": "span",
+          "text": "Conformité"
+        },
+        {
+          "kind": "span",
+          "text": "Prix"
+        },
+        {
+          "kind": "span",
+          "text": "Réapprovisionnement"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique À quelle fréquence vider les contenants hygiéniques ? La plupart des installations adoptent un cycle de 2 à 4 semaines. Voici comment le trafic, le nombre de salles de bains et la saison influencent ce chiffre. Lire →",
+          "href": "/fr/blogue/how-often-should-sanitary-bins-be-serviced"
+        },
+        {
+          "kind": "a",
+          "text": "Conformité Le mandat de 2023, expliqué Ce que les employeurs sous réglementation fédérale doivent fournir depuis décembre 2023, et ce que cela signifie pour vos salles de bains. Lire →",
+          "href": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices Distributrices gratuites ou payantes Pourquoi la plupart des milieux de travail passent à la distribution gratuite, et ce que cela change pour le réapprovisionnement. Lire →",
+          "href": "/fr/blogue/free-vend-vs-coin-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Prix Coût du service au Canada Les variables derrière une soumission : contenants, fréquence, sites et accès, avec des fourchettes réalistes. Lire →",
+          "href": "/fr/blogue/cost-of-sanitary-disposal-service-canada"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement Horaires qui évitent les ruptures Un modèle simple pour adapter la fréquence de réapprovisionnement au trafic des salles de bains. Lire →",
+          "href": "/fr/blogue/restocking-schedules-that-prevent-run-outs"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique Tailles et emplacement des contenants Dimensions des cabines, classes de capacité et emplacements réels des contenants. Lire →",
+          "href": "/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Conformité Réglementation de l'élimination des déchets sanitaires Quelles règles régissent réellement les déchets sanitaires, et ce qu'un inspecteur vérifie. Lire →",
+          "href": "/fr/blogue/sanitary-waste-disposal-regulations-canada"
+        },
+        {
+          "kind": "a",
+          "text": "Conformité L'équité menstruelle au travail : analyse d'affaires Au-delà de la conformité : ce que la gratuité coûte réellement, et ce qu'elle rapporte. Lire →",
+          "href": "/fr/blogue/menstrual-equity-in-the-workplace"
+        },
+        {
+          "kind": "a",
+          "text": "Conformité Mettre en place un programme de produits menstruels Du premier audit au service courant, en cinq étapes. Lire →",
+          "href": "/fr/blogue/how-to-set-up-a-workplace-period-product-program"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles Produits menstruels à l'école : l'essentiel pour les administrations Gérer un programme scolaire provincial dans des dizaines d'établissements sans que cela devienne un second emploi. Lire →",
+          "href": "/fr/blogue/period-products-for-schools-what-administrators-need"
+        },
+        {
+          "kind": "a",
+          "text": "Gyms Hygiène féminine pour gyms et centres sportifs Trafic des vestiaires, pointes de janvier, et pourquoi l'emplacement l'emporte sur le nombre d'unités. Lire →",
+          "href": "/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres"
+        },
+        {
+          "kind": "a",
+          "text": "Santé Normes d'hygiène des salles de bains en santé Ce que les environnements cliniques exigent que les autres installations n'exigent pas. Lire →",
+          "href": "/fr/blogue/healthcare-facility-washroom-hygiene-standards"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement Options durables pour les entreprises Coton biologique, emballage, et ce que les rapports de durabilité attendent réellement de vos salles de bains. Lire →",
+          "href": "/fr/blogue/sustainable-period-product-options-for-businesses"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière Guide du gestionnaire pour l'approvisionnement multilocataire Aires communes, locaux, refacturations : qui paie quoi, et comment structurer le tout. Lire →",
+          "href": "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique Comment l'élimination hygiénique protège votre plomberie Les mathématiques du refoulement : ce que les produits jetés aux toilettes font réellement aux drains d'un immeuble. Lire →",
+          "href": "/fr/blogue/how-sanitary-disposal-protects-your-plumbing"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement Que contient une trousse d'hygiène féminine ? La norme du panier de lavabo : contenu, réapprovisionnement, et où les trousses l'emportent sur les distributrices. Lire →",
+          "href": "/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement Changer de fournisseur : la liste de vérification Fins de contrat, propriété de l'équipement et les questions de transition qui évitent les interruptions. Lire →",
+          "href": "/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist"
+        },
+        {
+          "kind": "a",
+          "text": "Prix Réduire les coûts sans couper le service Où se cachent les vraies économies : ajustement des fréquences, regroupement des tournées et dimensionnement des unités. Lire →",
+          "href": "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement Coton biologique ou conventionnel : quoi stocker Les différences honnêtes, l'écart de coût et un modèle de programme mixte. Lire →",
+          "href": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+        },
+        {
+          "kind": "a",
+          "text": "Conformité Audits de salles de bains : ce que les inspecteurs vérifient Les cinq vérifications qui décident d'un audit, et la trace documentaire derrière elles. Lire →",
+          "href": "/fr/blogue/washroom-audits-what-inspectors-look-for"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement Programmes multisites : le cas du contrat unique Pourquoi les portefeuilles consolident l'approvisionnement, et quoi exiger en retour. Lire →",
+          "href": "/fr/blogue/multi-site-washroom-programs-one-contract"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Ce que nous publions, et pourquoi"
+        },
+        {
+          "kind": "p",
+          "text": "Ce sont des notes de terrain issues des opérations de tournée plutôt que des articles généralistes : comment la fréquence se règle réellement sur les données de remplissage, ce qu'une vérification de conformité exige, pourquoi les distributrices à pièces coûtent plus cher que la distribution gratuite, comment le placement des contenants change ce qui finit dans la plomberie. Chaque texte s'adresse à la personne qui doit faire tourner le programme : des chiffres là où ils existent, le schéma qui fonctionne, et le mode d'échec à prévenir. Les textes de conformité résument la réglementation publique et citent la source ; ce sont des informations, pas un avis juridique."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Par où commencer"
+        },
+        {
+          "kind": "p",
+          "text": "Si vous montez un programme depuis zéro, les textes sur la mise en place et les audits sont l'entrée pratique : le comptage des salles qui devient votre nomenclature, le modèle d'exploitation qui survit à un changement de personnel, et la séquence de quatre-vingt-dix jours qui évite l'écart entre la pose et la première recharge. Si vous exploitez déjà un programme et vérifiez son prix, commencez par les textes sur les coûts et la fréquence : ils expliquent comment le nombre de contenants, le cycle et la densité de tournée forment un prix, et pourquoi comparer deux soumissions commence par comparer les couvertures."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Fréquence des mises à jour"
+        },
+        {
+          "kind": "p",
+          "text": "Les textes de conformité sont révisés dès qu'une juridiction bouge, parce que la direction réglementaire au Canada est à sens unique : l'exigence fédérale est arrivée en décembre 2023, plusieurs provinces ont déjà des règles scolaires et d'autres mènent des consultations. Les textes opérationnels changent plus lentement, les taux de remplissage se comportant de la même façon d'une année à l'autre, mais les chiffres sont revalidés sur les données de tournée. Si quelque chose ici contredit ce qu'un régulateur publie aujourd'hui, le régulateur a raison et nous voulons le savoir."
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [],
+  "amounts": [],
+  "quotations": [],
+  "images": [],
+  "switches": {
+    "EN": "/blog",
+    "FR": "/fr/blogue"
+  },
+  "section_text": "Blogue\n\nNotes de terrain pour gestionnaires d'installations\n\nGuides pratiques sur l'élimination hygiénique, les distributrices, la conformité et les coûts.\n\nTout\n\nÉlimination\n\nDistributrices\n\nConformité\n\nPrix\n\nRéapprovisionnement\n\nÉlimination hygiénique À quelle fréquence vider les contenants hygiéniques ? La plupart des installations adoptent un cycle de 2 à 4 semaines. Voici comment le trafic, le nombre de salles de bains et la saison influencent ce chiffre. Lire →\n\nConformité Le mandat de 2023, expliqué Ce que les employeurs sous réglementation fédérale doivent fournir depuis décembre 2023, et ce que cela signifie pour vos salles de bains. Lire →\n\nDistributrices Distributrices gratuites ou payantes Pourquoi la plupart des milieux de travail passent à la distribution gratuite, et ce que cela change pour le réapprovisionnement. Lire →\n\nPrix Coût du service au Canada Les variables derrière une soumission : contenants, fréquence, sites et accès, avec des fourchettes réalistes. Lire →\n\nRéapprovisionnement Horaires qui évitent les ruptures Un modèle simple pour adapter la fréquence de réapprovisionnement au trafic des salles de bains. Lire →\n\nÉlimination hygiénique Tailles et emplacement des contenants Dimensions des cabines, classes de capacité et emplacements réels des contenants. Lire →\n\nConformité Réglementation de l'élimination des déchets sanitaires Quelles règles régissent réellement les déchets sanitaires, et ce qu'un inspecteur vérifie. Lire →\n\nConformité L'équité menstruelle au travail : analyse d'affaires Au-delà de la conformité : ce que la gratuité coûte réellement, et ce qu'elle rapporte. Lire →\n\nConformité Mettre en place un programme de produits menstruels Du premier audit au service courant, en cinq étapes. Lire →\n\nÉcoles Produits menstruels à l'école : l'essentiel pour les administrations Gérer un programme scolaire provincial dans des dizaines d'établissements sans que cela devienne un second emploi. Lire →\n\nGyms Hygiène féminine pour gyms et centres sportifs Trafic des vestiaires, pointes de janvier, et pourquoi l'emplacement l'emporte sur le nombre d'unités. Lire →\n\nSanté Normes d'hygiène des salles de bains en santé Ce que les environnements cliniques exigent que les autres installations n'exigent pas. Lire →\n\nApprovisionnement Options durables pour les entreprises Coton biologique, emballage, et ce que les rapports de durabilité attendent réellement de vos salles de bains. Lire →\n\nGestion immobilière Guide du gestionnaire pour l'approvisionnement multilocataire Aires communes, locaux, refacturations : qui paie quoi, et comment structurer le tout. Lire →\n\nÉlimination hygiénique Comment l'élimination hygiénique protège votre plomberie Les mathématiques du refoulement : ce que les produits jetés aux toilettes font réellement aux drains d'un immeuble. Lire →\n\nApprovisionnement Que contient une trousse d'hygiène féminine ? La norme du panier de lavabo : contenu, réapprovisionnement, et où les trousses l'emportent sur les distributrices. Lire →\n\nApprovisionnement Changer de fournisseur : la liste de vérification Fins de contrat, propriété de l'équipement et les questions de transition qui évitent les interruptions. Lire →\n\nPrix Réduire les coûts sans couper le service Où se cachent les vraies économies : ajustement des fréquences, regroupement des tournées et dimensionnement des unités. Lire →\n\nApprovisionnement Coton biologique ou conventionnel : quoi stocker Les différences honnêtes, l'écart de coût et un modèle de programme mixte. Lire →\n\nConformité Audits de salles de bains : ce que les inspecteurs vérifient Les cinq vérifications qui décident d'un audit, et la trace documentaire derrière elles. Lire →\n\nApprovisionnement Programmes multisites : le cas du contrat unique Pourquoi les portefeuilles consolident l'approvisionnement, et quoi exiger en retour. Lire →\n\nCe que nous publions, et pourquoi\n\nCe sont des notes de terrain issues des opérations de tournée plutôt que des articles généralistes : comment la fréquence se règle réellement sur les données de remplissage, ce qu'une vérification de conformité exige, pourquoi les distributrices à pièces coûtent plus cher que la distribution gratuite, comment le placement des contenants change ce qui finit dans la plomberie. Chaque texte s'adresse à la personne qui doit faire tourner le programme : des chiffres là où ils existent, le schéma qui fonctionne, et le mode d'échec à prévenir. Les textes de conformité résument la réglementation publique et citent la source ; ce sont des informations, pas un avis juridique.\n\nPar où commencer\n\nSi vous montez un programme depuis zéro, les textes sur la mise en place et les audits sont l'entrée pratique : le comptage des salles qui devient votre nomenclature, le modèle d'exploitation qui survit à un changement de personnel, et la séquence de quatre-vingt-dix jours qui évite l'écart entre la pose et la première recharge. Si vous exploitez déjà un programme et vérifiez son prix, commencez par les textes sur les coûts et la fréquence : ils expliquent comment le nombre de contenants, le cycle et la densité de tournée forment un prix, et pourquoi comparer deux soumissions commence par comparer les couvertures.\n\nFréquence des mises à jour\n\nLes textes de conformité sont révisés dès qu'une juridiction bouge, parce que la direction réglementaire au Canada est à sens unique : l'exigence fédérale est arrivée en décembre 2023, plusieurs provinces ont déjà des règles scolaires et d'autres mènent des consultations. Les textes opérationnels changent plus lentement, les taux de remplissage se comportant de la même façon d'une année à l'autre, mais les chiffres sont revalidés sur les données de tournée. Si quelque chose ici contredit ce qu'un régulateur publie aujourd'hui, le régulateur a raison et nous voulons le savoir.",
+  "copy_sha256_without_whitespace": "d3fb1ef4ca8fb658dede81421db537869b5b88af4f5f51712215c39478b45aff",
+  "copy_codepoints_without_whitespace": 6201
+}

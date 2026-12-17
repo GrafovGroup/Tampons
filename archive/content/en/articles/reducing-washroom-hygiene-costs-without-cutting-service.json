@@ -1,0 +1,1538 @@
+{
+  "path": "/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+  "url": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+  "language": "en-CA",
+  "category": "articles",
+  "source": "archive/original/blog/reducing-washroom-hygiene-costs-without-cutting-service/index.html",
+  "source_sha256": "8df603bb7635ec63b4991e53964de0555a9053b0295d82fa85d4ace77abcf7ed",
+  "title": "Reducing washroom hygiene costs without cutting service | Tampons.ca",
+  "description": "Where the real savings hide: frequency tuning, route bundling, and unit sizing.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+    "fr-CA": "https://tampons.ca/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service",
+    "x-default": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Where the real savings hide: frequency tuning, route bundling, and unit sizing."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "brn6pa-_z5qNhbHWkvcS38L9gf2NCRzMOZhxC6Kp7BU"
+    },
+    {
+      "property": "og:title",
+      "content": "Reducing washroom hygiene costs without cutting service | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Where the real savings hide: frequency tuning, route bundling, and unit sizing."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Reducing washroom hygiene costs without cutting service | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Where the real savings hide: frequency tuning, route bundling, and unit sizing."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Independent Canadian B2B supplier of feminine-care products and washroom services for facilities, bulk supply, dispensers, sanitary disposal and scheduled restocking.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Facility feminine-care supply & washroom service",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "Reducing washroom hygiene costs without cutting service",
+      "description": "Where the real savings hide: frequency tuning, route bundling, and unit sizing.",
+      "datePublished": "2025-11-21",
+      "dateModified": "2025-11-21",
+      "inLanguage": "en-CA",
+      "articleSection": "Pricing",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tampons.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://tampons.ca/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Reducing washroom hygiene costs without cutting service",
+          "item": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What single change saves the most?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vendor consolidation, in most portfolios. Disposal, restocking and supply as separate contracts each carry their own route charge to the same washroom. One combined visit collapses three travel charges into one, and the consolidated invoice usually reveals overlap nobody had itemised."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we cut costs without staff noticing a difference?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cut only in structure: visit frequency at genuinely under-used washrooms, route consolidation, case-quantity buying. Every one of those is invisible at the point of use. The changes staff notice, cheaper product, fuller bins, empty dispensers, are exactly the ones that cost more than they save."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Reducing washroom hygiene costs without cutting service",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Key takeaways",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Where the waste actually hides",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "The false economies to refuse",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Run it as an annual review",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "A worked example of the annual review",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Frequently asked",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Tell us how many washrooms. We'll do the rest.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All services",
+      "href": "/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary disposal service",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispensers & installation",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Washroom restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All equipment",
+      "href": "/products",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Disposal bins",
+      "href": "/products/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk products",
+      "href": "/products/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All industries",
+      "href": "/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Offices",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Schools",
+      "href": "/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Healthcare",
+      "href": "/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Property management",
+      "href": "/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto & the GTA",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/service-areas/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/service-areas/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All provinces & territories",
+      "href": "/menstrual-equity-laws",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Quebec",
+      "href": "/menstrual-equity-laws/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "British Columbia",
+      "href": "/menstrual-equity-laws/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All guides",
+      "href": "/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary waste disposal guide",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How the service works",
+      "href": "/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choosing dispensers",
+      "href": "/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Get a quote →",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Sanitary disposal",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispensers",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Workplace program",
+      "href": "/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Laws by province",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Industries",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/service-areas/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How we supply",
+      "href": "/how-we-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-we-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "About",
+      "href": "/about",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/about",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Privacy",
+      "href": "/privacy",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/privacy",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Terms",
+      "href": "/terms",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/terms",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All services",
+          "href": "/services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal service",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers & installation",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Washroom restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Equipment",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All equipment",
+          "href": "/products"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Disposal bins",
+          "href": "/products/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk products",
+          "href": "/products/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Industries",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All industries",
+          "href": "/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Offices",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Schools",
+          "href": "/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Healthcare",
+          "href": "/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Property management",
+          "href": "/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Service areas",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto & the GTA",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/service-areas/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/service-areas/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Compliance",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All provinces & territories",
+          "href": "/menstrual-equity-laws"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec",
+          "href": "/menstrual-equity-laws/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "British Columbia",
+          "href": "/menstrual-equity-laws/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All guides",
+          "href": "/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary waste disposal guide",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "How the service works",
+          "href": "/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choosing dispensers",
+          "href": "/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Pricing"
+        },
+        {
+          "kind": "h1",
+          "text": "Reducing washroom hygiene costs without cutting service"
+        },
+        {
+          "kind": "span",
+          "text": "2025-11-21"
+        },
+        {
+          "kind": "span",
+          "text": "5 min read"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Facility service cart with clipboard, supplies and paper stock in a washroom",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "The wrong way to cut washroom costs is fewer bins or thinner service, both come back as complaints and plumbing bills. The right way is eliminating the spend that wasn't buying anything."
+        },
+        {
+          "kind": "h2",
+          "text": "Key takeaways"
+        },
+        {
+          "kind": "li",
+          "text": "Waste hides in structure, not product: over-visited bins, vendor overlap, retail-bought supply, stale schedules."
+        },
+        {
+          "kind": "li",
+          "text": "Refuse the three false economies: fewer bins, cheapest product, stretched frequency. Each costs more downstream."
+        },
+        {
+          "kind": "li",
+          "text": "An annual hour against real service logs typically finds 5–15% in structure the user never sees."
+        },
+        {
+          "kind": "li",
+          "text": "You cannot optimise what nobody recorded, logs are the prerequisite."
+        },
+        {
+          "kind": "p",
+          "text": "Tune frequency to fill data. The single biggest saving in most incumbent contracts is washrooms serviced weekly that fill monthly. Demand fill-level logs and move every over-serviced room down a band, same standard, less spend."
+        },
+        {
+          "kind": "p",
+          "text": "Bundle everything onto one visit. Separate vendors for bins, dispensers and supply means paying three travel charges for one washroom. One route, one technician, one record costs structurally less."
+        },
+        {
+          "kind": "p",
+          "text": "Upsize units instead of adding visits. Where a room keeps running out, a larger unit is a one-time cost; an extra monthly visit is forever. Capacity is almost always cheaper than frequency."
+        },
+        {
+          "kind": "p",
+          "text": "Pause what the calendar pauses. Term-time schedules for campuses, event-based service for venues, seasonal calendars for tourism, paying full cycle for empty buildings is the quietest leak in a portfolio budget."
+        },
+        {
+          "kind": "h2",
+          "text": "Where the waste actually hides"
+        },
+        {
+          "kind": "p",
+          "text": "Washroom programs rarely overspend on product, product is cheap. They overspend on structure: visits to bins that did not need visiting, three vendors doing what one route does, consumables bought retail through a janitorial middleman, and schedules nobody re-fit after the building's population changed. Cost reviews that start by squeezing product quality attack the one line that shows immediately and saves least. Start with the structure instead."
+        },
+        {
+          "kind": "li",
+          "text": "Frequency audit — pull the last six months of fill data; every washroom logged repeatedly under 30 per cent at service is an over-visited washroom funding nothing."
+        },
+        {
+          "kind": "li",
+          "text": "Vendor consolidation — disposal, dispenser restocking and supply as three contracts means three route charges for one washroom; one combined service visit prices better than the sum."
+        },
+        {
+          "kind": "li",
+          "text": "Case-quantity supply — product through a facility supply agreement beats the same SKUs bought retail by janitorial, usually by a wide margin."
+        },
+        {
+          "kind": "li",
+          "text": "Calendar alignment — schools dark in summer, retail surging in December: any fixed year-round schedule is wrong twice a year by construction."
+        },
+        {
+          "kind": "h2",
+          "text": "The false economies to refuse"
+        },
+        {
+          "kind": "p",
+          "text": "Three cuts reliably cost more than they save. Cutting bins per stall to reduce service points pushes waste into the plumbing, and one blockage erases years of the difference. Cutting to the cheapest product raises usage (more units per event) and quietly damages the program's credibility. Stretching frequency past logged fill levels converts service savings into overflow complaints, which arrive attached to a facilities ticket that costs more to handle than the skipped visit saved."
+        },
+        {
+          "kind": "blockquote",
+          "text": "The cheapest program is not the one that spends least this month. It is the one that never generates a plumbing call, an overflow complaint or a compliance finding."
+        },
+        {
+          "kind": "h2",
+          "text": "Run it as an annual review"
+        },
+        {
+          "kind": "p",
+          "text": "The sustainable version is boring: once a year, pull the service logs, re-fit frequency to the last twelve months of data, re-check vendor overlap, and re-price supply at current volumes. An hour of review against real logs typically finds five to fifteen per cent. And finds it in structure, where removing it changes nothing a user ever sees. The prerequisite is having logs at all, which is one more argument for contracted service over informal arrangements: you cannot optimise what nobody recorded."
+        },
+        {
+          "kind": "h2",
+          "text": "A worked example of the annual review"
+        },
+        {
+          "kind": "p",
+          "text": "A mid-size portfolio, eleven buildings, mixed office and light industrial, ran its first structured review after two years on consolidated service. The logs surfaced four findings in under an hour: two office buildings had washrooms on two-week disposal cycles that had not logged above 45 per cent fill since a major tenant downsized; the industrial sites were being restocked on the office template, missing every shift-change peak while over-serving mid-day; one building was still carrying a legacy standalone supply contract duplicating what the consolidated route already delivered; and product was being bought in mixed case sizes across sites, forfeiting the volume tier the total actually qualified for. The four fixes, two cycles loosened, one schedule re-shaped, one contract terminated, one purchasing consolidation, landed at just under eleven per cent of the program's annual cost, with zero change visible in any washroom."
+        },
+        {
+          "kind": "p",
+          "text": "The pattern generalises: none of those savings required a supplier concession or a service cut, and none were visible without the logs. The review is not a negotiation event; it is a reading exercise on data the program already generates. Book the hour annually and the program self-corrects; skip it for three years and the structure quietly regrows the slack."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Frequently asked"
+        },
+        {
+          "kind": "button",
+          "text": "What single change saves the most? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Vendor consolidation, in most portfolios. Disposal, restocking and supply as separate contracts each carry their own route charge to the same washroom. One combined visit collapses three travel charges into one, and the consolidated invoice usually reveals overlap nobody had itemised."
+        },
+        {
+          "kind": "button",
+          "text": "How do we cut costs without staff noticing a difference? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Cut only in structure: visit frequency at genuinely under-used washrooms, route consolidation, case-quantity buying. Every one of those is invisible at the point of use. The changes staff notice, cheaper product, fuller bins, empty dispensers, are exactly the ones that cost more than they save."
+        },
+        {
+          "kind": "text",
+          "text": "Get a cycle matched to your traffic"
+        },
+        {
+          "kind": "text",
+          "text": "Bin count, frequency and price, within one business day."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Tell us how many washrooms. We'll do the rest."
+        },
+        {
+          "kind": "p",
+          "text": "A structured quote inside two business days. No cart, no commitment. A placement plan and a price."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote →",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Independent Canadian supplier of feminine-care products and washroom service."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Workplace program",
+          "href": "/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Resources"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Laws by province",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Industries",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "text",
+          "text": "Coverage"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/service-areas/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        },
+        {
+          "kind": "text",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "a",
+          "text": "How we supply",
+          "href": "/how-we-supply"
+        },
+        {
+          "kind": "a",
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Privacy",
+          "href": "/privacy"
+        },
+        {
+          "kind": "a",
+          "text": "Terms",
+          "href": "/terms"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "General information only. Not legal advice."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "What single change saves the most?",
+      "answer": "Vendor consolidation, in most portfolios. Disposal, restocking and supply as separate contracts each carry their own route charge to the same washroom. One combined visit collapses three travel charges into one, and the consolidated invoice usually reveals overlap nobody had itemised.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "How do we cut costs without staff noticing a difference?",
+      "answer": "Cut only in structure: visit frequency at genuinely under-used washrooms, route consolidation, case-quantity buying. Every one of those is invisible at the point of use. The changes staff notice, cheaper product, fuller bins, empty dispensers, are exactly the ones that cost more than they save.",
+      "expanded": false
+    }
+  ],
+  "amounts": [],
+  "quotations": [
+    "The cheapest program is not the one that spends least this month. It is the one that never generates a plumbing call, an overflow complaint or a compliance finding."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Facility service cart with clipboard, supplies and paper stock in a washroom",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Reducing washroom hygiene costs without cutting service",
+    "description": "Where the real savings hide: frequency tuning, route bundling, and unit sizing.",
+    "datePublished": "2025-11-21",
+    "dateModified": "2025-11-21",
+    "inLanguage": "en-CA",
+    "articleSection": "Pricing",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+    "FR": "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service"
+  },
+  "section_text": "Blog\n\n/\n\nPricing\n\nReducing washroom hygiene costs without cutting service\n\n2025-11-21\n\n5 min read\n\nThe wrong way to cut washroom costs is fewer bins or thinner service, both come back as complaints and plumbing bills. The right way is eliminating the spend that wasn't buying anything.\n\nKey takeaways\n\nWaste hides in structure, not product: over-visited bins, vendor overlap, retail-bought supply, stale schedules.\n\nRefuse the three false economies: fewer bins, cheapest product, stretched frequency. Each costs more downstream.\n\nAn annual hour against real service logs typically finds 5–15% in structure the user never sees.\n\nYou cannot optimise what nobody recorded, logs are the prerequisite.\n\nTune frequency to fill data. The single biggest saving in most incumbent contracts is washrooms serviced weekly that fill monthly. Demand fill-level logs and move every over-serviced room down a band, same standard, less spend.\n\nBundle everything onto one visit. Separate vendors for bins, dispensers and supply means paying three travel charges for one washroom. One route, one technician, one record costs structurally less.\n\nUpsize units instead of adding visits. Where a room keeps running out, a larger unit is a one-time cost; an extra monthly visit is forever. Capacity is almost always cheaper than frequency.\n\nPause what the calendar pauses. Term-time schedules for campuses, event-based service for venues, seasonal calendars for tourism, paying full cycle for empty buildings is the quietest leak in a portfolio budget.\n\nWhere the waste actually hides\n\nWashroom programs rarely overspend on product, product is cheap. They overspend on structure: visits to bins that did not need visiting, three vendors doing what one route does, consumables bought retail through a janitorial middleman, and schedules nobody re-fit after the building's population changed. Cost reviews that start by squeezing product quality attack the one line that shows immediately and saves least. Start with the structure instead.\n\nFrequency audit — pull the last six months of fill data; every washroom logged repeatedly under 30 per cent at service is an over-visited washroom funding nothing.\n\nVendor consolidation — disposal, dispenser restocking and supply as three contracts means three route charges for one washroom; one combined service visit prices better than the sum.\n\nCase-quantity supply — product through a facility supply agreement beats the same SKUs bought retail by janitorial, usually by a wide margin.\n\nCalendar alignment — schools dark in summer, retail surging in December: any fixed year-round schedule is wrong twice a year by construction.\n\nThe false economies to refuse\n\nThree cuts reliably cost more than they save. Cutting bins per stall to reduce service points pushes waste into the plumbing, and one blockage erases years of the difference. Cutting to the cheapest product raises usage (more units per event) and quietly damages the program's credibility. Stretching frequency past logged fill levels converts service savings into overflow complaints, which arrive attached to a facilities ticket that costs more to handle than the skipped visit saved.\n\nThe cheapest program is not the one that spends least this month. It is the one that never generates a plumbing call, an overflow complaint or a compliance finding.\n\nRun it as an annual review\n\nThe sustainable version is boring: once a year, pull the service logs, re-fit frequency to the last twelve months of data, re-check vendor overlap, and re-price supply at current volumes. An hour of review against real logs typically finds five to fifteen per cent. And finds it in structure, where removing it changes nothing a user ever sees. The prerequisite is having logs at all, which is one more argument for contracted service over informal arrangements: you cannot optimise what nobody recorded.\n\nA worked example of the annual review\n\nA mid-size portfolio, eleven buildings, mixed office and light industrial, ran its first structured review after two years on consolidated service. The logs surfaced four findings in under an hour: two office buildings had washrooms on two-week disposal cycles that had not logged above 45 per cent fill since a major tenant downsized; the industrial sites were being restocked on the office template, missing every shift-change peak while over-serving mid-day; one building was still carrying a legacy standalone supply contract duplicating what the consolidated route already delivered; and product was being bought in mixed case sizes across sites, forfeiting the volume tier the total actually qualified for. The four fixes, two cycles loosened, one schedule re-shaped, one contract terminated, one purchasing consolidation, landed at just under eleven per cent of the program's annual cost, with zero change visible in any washroom.\n\nThe pattern generalises: none of those savings required a supplier concession or a service cut, and none were visible without the logs. The review is not a negotiation event; it is a reading exercise on data the program already generates. Book the hour annually and the program self-corrects; skip it for three years and the structure quietly regrows the slack.\n\nFrequently asked\n\nWhat single change saves the most? +\n\nVendor consolidation, in most portfolios. Disposal, restocking and supply as separate contracts each carry their own route charge to the same washroom. One combined visit collapses three travel charges into one, and the consolidated invoice usually reveals overlap nobody had itemised.\n\nHow do we cut costs without staff noticing a difference? +\n\nCut only in structure: visit frequency at genuinely under-used washrooms, route consolidation, case-quantity buying. Every one of those is invisible at the point of use. The changes staff notice, cheaper product, fuller bins, empty dispensers, are exactly the ones that cost more than they save.\n\nGet a cycle matched to your traffic\n\nBin count, frequency and price, within one business day.\n\nGet a quote",
+  "copy_sha256_without_whitespace": "eeded6d8b42a4fea2fe0ab98805d30e4326adf06d4e17c8b9f9bb8da6f7ce044",
+  "copy_codepoints_without_whitespace": 6084
+}

@@ -1,0 +1,1515 @@
+{
+  "path": "/fr/zones-desservies/barrie",
+  "url": "https://tampons.ca/fr/zones-desservies/barrie",
+  "language": "fr-CA",
+  "category": "cities",
+  "source": "archive/original/fr/zones-desservies/barrie/index.html",
+  "source_sha256": "fd61d534d802d0f8deaf3fcf96958ddbf768a0e2a7a6f8ff4c2afd5a67de3c69",
+  "title": "Service de salles de bains — Barrie | Tampons.ca",
+  "description": "Les tournées couvrent le centre-ville et le corridor Bayfield : la ville de banlieue en forte croissance du centre de l'Ontario.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr/zones-desservies/barrie",
+  "alternates": {
+    "en-CA": "https://tampons.ca/service-areas/barrie",
+    "fr-CA": "https://tampons.ca/fr/zones-desservies/barrie",
+    "x-default": "https://tampons.ca/service-areas/barrie"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Les tournées couvrent le centre-ville et le corridor Bayfield : la ville de banlieue en forte croissance du centre de l'Ontario."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "Service de salles de bains — Barrie | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Les tournées couvrent le centre-ville et le corridor Bayfield : la ville de banlieue en forte croissance du centre de l'Ontario."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr/zones-desservies/barrie"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Service de salles de bains — Barrie | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Les tournées couvrent le centre-ville et le corridor Bayfield : la ville de banlieue en forte croissance du centre de l'Ontario."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr/zones-desservies/barrie"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/service-areas/barrie"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/zones-desservies/barrie"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/service-areas/barrie"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tampons.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Zones desservies",
+          "item": "https://tampons.ca/fr/service-areas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Barrie"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Desservez-vous tout le secteur de Barrie ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Nos journées de tournée couvrent le centre de Barrie et les zones d'emploi environnantes, et la plupart des adresses se trouvent entre des arrêts existants plutôt qu'au bout d'un trajet dédié — c'est ce qui garde le tarif compétitif. Les sites en périphérie sont desservis sur la même tournée quand ils s'inscrivent dans la journée; sinon nous passons à un approvisionnement planifié coordonné avec votre transport, pour que le réapprovisionnement arrive à une date prévisible plutôt qu'au passage d'un camion. Un portefeuille réparti sur plusieurs villes reste sur un seul contrat, avec des registres par site et une facture consolidée."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "À quelle fréquence les contenants sont-ils vidés à Barrie ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La plupart des salles de bains fonctionnent sur un cycle de 2 à 4 semaines. Nous fixons la fréquence par salle de bains, pas par immeuble : une tour à fort achalandage peut passer à 2 semaines pendant qu'un étage plus calme du même portefeuille tient 8 ou 13 semaines. Les deux premiers mois servent de période de mesure — chaque visite consigne le niveau de remplissage, et le calendrier s'ajuste ensuite sur ces données réelles plutôt que sur une estimation de départ. Un remplissage précoce consigné signale automatiquement la salle pour révision, si bien qu'un cycle se resserre avant un deuxième débordement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles règles s'appliquent aux employeurs de ON ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deux régimes coexistent. Les employeurs sous réglementation fédérale — banques, télécoms, transport interprovincial, sociétés d'État — doivent depuis décembre 2023 fournir des produits menstruels gratuits dans chaque cabinet de toilette, avec un contenant couvert dans chaque cabine. Les autres relèvent des règles de ON. Notre page de conformité provinciale détaille les deux et cite les textes sources; en pratique, beaucoup d'employeurs provinciaux adoptent volontairement la norme fédérale, parce que la direction réglementaire est uniforme et qu'une mise à niveau sous échéance coûte plus cher qu'une adoption précoce."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Hygiène féminine et service de salles de bains à Barrie",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Note de service — Barrie",
+      "id": "service-note-barrie"
+    },
+    {
+      "level": 2,
+      "text": "Secteurs clés desservis à Barrie",
+      "id": "key-sectors-we-serve-in-barrie"
+    },
+    {
+      "level": 2,
+      "text": "Quartiers d'affaires sur nos tournées",
+      "id": "business-districts-on-our-routes"
+    },
+    {
+      "level": 2,
+      "text": "Le service à Barrie",
+      "id": "how-service-runs-in-barrie"
+    },
+    {
+      "level": 2,
+      "text": "Service à Barrie : questions fréquentes",
+      "id": "service-in-barrie-common-questions"
+    },
+    {
+      "level": 3,
+      "text": "Desservez-vous tout le secteur de Barrie ?",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "À quelle fréquence les contenants sont-ils vidés à Barrie ?",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Quelles règles s'appliquent aux employeurs de ON ?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/barrie",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/service-areas/barrie",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/barrie",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/zones-desservies/barrie",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/barrie",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Home",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Zones desservies",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Règles — ON →",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/service-areas/barrie"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/zones-desservies/barrie"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Home",
+          "href": "/fr"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "a",
+          "text": "Zones desservies",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Barrie"
+        },
+        {
+          "kind": "h1",
+          "text": "Hygiène féminine et service de salles de bains à Barrie"
+        },
+        {
+          "kind": "p",
+          "text": "L'hygiène féminine en installation à Barrie est fournie et entretenue par Tampons.ca en tournées planifiées, sur des cycles de 2 à 13 semaines réglés par salle de bains. Les tournées couvrent le centre-ville et le corridor Bayfield : la ville de banlieue en forte croissance du centre de l'Ontario."
+        },
+        {
+          "kind": "h2",
+          "text": "Note de service — Barrie",
+          "id": "service-note-barrie"
+        },
+        {
+          "kind": "p",
+          "text": "Les installations de distribution le long de la 400 dominent la demande : les visites sont planifiées hors des fenêtres d'expédition."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Secteurs clés desservis à Barrie",
+          "id": "key-sectors-we-serve-in-barrie"
+        },
+        {
+          "kind": "p",
+          "text": "La demande à Barrie se concentre dans 5 secteurs, chacun avec son profil de trafic et sa cadence. Un étage de bureaux garde un volume stable en semaine et s'installe sur un cycle de quatre semaines ; un hôpital universitaire ou un réseau de cliniques suit des règles de prévention des infections exigeant des unités sans contact et l'échange complet ; un campus se vide l'été et culmine en septembre ; l'hôtellerie suit les réservations plutôt que les heures de bureau. Nous réglons la fréquence par salle de bains plutôt que par immeuble, si bien qu'un seul contrat porte plusieurs de ces profils sans les moyenner :"
+        },
+        {
+          "kind": "span",
+          "text": "Distribution et logistique"
+        },
+        {
+          "kind": "span",
+          "text": "Santé (RVH)"
+        },
+        {
+          "kind": "span",
+          "text": "Parcs de bureaux"
+        },
+        {
+          "kind": "span",
+          "text": "Campus du Collège Georgian"
+        },
+        {
+          "kind": "span",
+          "text": "Centres récréatifs"
+        },
+        {
+          "kind": "h2",
+          "text": "Quartiers d'affaires sur nos tournées",
+          "id": "business-districts-on-our-routes"
+        },
+        {
+          "kind": "p",
+          "text": "Les journées de tournée à Barrie couvrent 5 quartiers : la plupart des adresses se trouvent entre des arrêts existants plutôt qu'au bout d'un trajet dédié. Cette proximité fixe le tarif, un immeuble sur une journée existante portant une fraction du coût de déplacement d'un appel isolé. Les règles d'accès comptent autant que la distance : une tour qui n'autorise le service que par le quai tôt le matin et un site de banlieue à accès direct sont deux problèmes d'horaire différents, même à deux kilomètres l'un de l'autre :"
+        },
+        {
+          "kind": "span",
+          "text": "Downtown"
+        },
+        {
+          "kind": "span",
+          "text": "Bayfield corridor"
+        },
+        {
+          "kind": "span",
+          "text": "South end — Park Place"
+        },
+        {
+          "kind": "span",
+          "text": "Georgian Drive"
+        },
+        {
+          "kind": "span",
+          "text": "400 employment lands"
+        },
+        {
+          "kind": "h2",
+          "text": "Le service à Barrie",
+          "id": "how-service-runs-in-barrie"
+        },
+        {
+          "kind": "p",
+          "text": "Barrie illustre la croissance du corridor 400 : logistique et santé en expansion au nord de la RGT, avec une demande de bureaux qui culmine en milieu de semaine."
+        },
+        {
+          "kind": "p",
+          "text": "Barrie sert deux populations qui se chevauchent à peine : la ville à l'année, hôpital régional, Collège Georgian, l'économie de services d'une base de navetteurs en forte croissance, et la vague saisonnière que le pays des chalets et les pentes de ski poussent à travers. Les employeurs de l'autoroute 400 donnent la couche industrielle. La demande suit les deux calendriers à la fois, et les comptes en difficulté sont ceux servis sur un calendrier à profil unique. Barrie est aussi le point de départ de nos tournées Simcoe-Muskoka : centres de villégiature et sites institutionnels ruraux suivent des calendriers ancrés à la densité de la ville."
+        },
+        {
+          "kind": "a",
+          "text": "Règles — ON →",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Fourgonnette de service blanche en tournée au centre-ville, tours en arrière-plan",
+          "src": "/images/slot-city-route.webp"
+        },
+        {
+          "kind": "text",
+          "text": "Tournée du Centre de l'Ontario"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Service à Barrie : questions fréquentes",
+          "id": "service-in-barrie-common-questions"
+        },
+        {
+          "kind": "h3",
+          "text": "Desservez-vous tout le secteur de Barrie ?"
+        },
+        {
+          "kind": "p",
+          "text": "Oui. Nos journées de tournée couvrent le centre de Barrie et les zones d'emploi environnantes, et la plupart des adresses se trouvent entre des arrêts existants plutôt qu'au bout d'un trajet dédié — c'est ce qui garde le tarif compétitif. Les sites en périphérie sont desservis sur la même tournée quand ils s'inscrivent dans la journée; sinon nous passons à un approvisionnement planifié coordonné avec votre transport, pour que le réapprovisionnement arrive à une date prévisible plutôt qu'au passage d'un camion. Un portefeuille réparti sur plusieurs villes reste sur un seul contrat, avec des registres par site et une facture consolidée."
+        },
+        {
+          "kind": "h3",
+          "text": "À quelle fréquence les contenants sont-ils vidés à Barrie ?"
+        },
+        {
+          "kind": "p",
+          "text": "La plupart des salles de bains fonctionnent sur un cycle de 2 à 4 semaines. Nous fixons la fréquence par salle de bains, pas par immeuble : une tour à fort achalandage peut passer à 2 semaines pendant qu'un étage plus calme du même portefeuille tient 8 ou 13 semaines. Les deux premiers mois servent de période de mesure — chaque visite consigne le niveau de remplissage, et le calendrier s'ajuste ensuite sur ces données réelles plutôt que sur une estimation de départ. Un remplissage précoce consigné signale automatiquement la salle pour révision, si bien qu'un cycle se resserre avant un deuxième débordement."
+        },
+        {
+          "kind": "h3",
+          "text": "Quelles règles s'appliquent aux employeurs de ON ?"
+        },
+        {
+          "kind": "p",
+          "text": "Deux régimes coexistent. Les employeurs sous réglementation fédérale — banques, télécoms, transport interprovincial, sociétés d'État — doivent depuis décembre 2023 fournir des produits menstruels gratuits dans chaque cabinet de toilette, avec un contenant couvert dans chaque cabine. Les autres relèvent des règles de ON. Notre page de conformité provinciale détaille les deux et cite les textes sources; en pratique, beaucoup d'employeurs provinciaux adoptent volontairement la norme fédérale, parce que la direction réglementaire est uniforme et qu'une mise à niveau sous échéance coûte plus cher qu'une adoption précoce."
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "inline",
+      "question": "Desservez-vous tout le secteur de Barrie ?",
+      "answer": "Oui. Nos journées de tournée couvrent le centre de Barrie et les zones d'emploi environnantes, et la plupart des adresses se trouvent entre des arrêts existants plutôt qu'au bout d'un trajet dédié — c'est ce qui garde le tarif compétitif. Les sites en périphérie sont desservis sur la même tournée quand ils s'inscrivent dans la journée; sinon nous passons à un approvisionnement planifié coordonné avec votre transport, pour que le réapprovisionnement arrive à une date prévisible plutôt qu'au passage d'un camion. Un portefeuille réparti sur plusieurs villes reste sur un seul contrat, avec des registres par site et une facture consolidée."
+    },
+    {
+      "format": "inline",
+      "question": "À quelle fréquence les contenants sont-ils vidés à Barrie ?",
+      "answer": "La plupart des salles de bains fonctionnent sur un cycle de 2 à 4 semaines. Nous fixons la fréquence par salle de bains, pas par immeuble : une tour à fort achalandage peut passer à 2 semaines pendant qu'un étage plus calme du même portefeuille tient 8 ou 13 semaines. Les deux premiers mois servent de période de mesure — chaque visite consigne le niveau de remplissage, et le calendrier s'ajuste ensuite sur ces données réelles plutôt que sur une estimation de départ. Un remplissage précoce consigné signale automatiquement la salle pour révision, si bien qu'un cycle se resserre avant un deuxième débordement."
+    },
+    {
+      "format": "inline",
+      "question": "Quelles règles s'appliquent aux employeurs de ON ?",
+      "answer": "Deux régimes coexistent. Les employeurs sous réglementation fédérale — banques, télécoms, transport interprovincial, sociétés d'État — doivent depuis décembre 2023 fournir des produits menstruels gratuits dans chaque cabinet de toilette, avec un contenant couvert dans chaque cabine. Les autres relèvent des règles de ON. Notre page de conformité provinciale détaille les deux et cite les textes sources; en pratique, beaucoup d'employeurs provinciaux adoptent volontairement la norme fédérale, parce que la direction réglementaire est uniforme et qu'une mise à niveau sous échéance coûte plus cher qu'une adoption précoce."
+    }
+  ],
+  "amounts": [],
+  "quotations": [],
+  "images": [
+    {
+      "src": "/images/slot-city-route.webp",
+      "alt": "Fourgonnette de service blanche en tournée au centre-ville, tours en arrière-plan",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%"
+    }
+  ],
+  "local": {
+    "province_code": "ON",
+    "jurisdiction": "/fr/lois-equite-menstruelle/ontario",
+    "note": "Les installations de distribution le long de la 400 dominent la demande : les visites sont planifiées hors des fenêtres d'expédition.",
+    "sectors": [
+      "Distribution et logistique",
+      "Santé (RVH)",
+      "Parcs de bureaux",
+      "Campus du Collège Georgian",
+      "Centres récréatifs"
+    ],
+    "districts": [
+      "Downtown",
+      "Bayfield corridor",
+      "South end — Park Place",
+      "Georgian Drive",
+      "400 employment lands"
+    ]
+  },
+  "switches": {
+    "EN": "/service-areas/barrie",
+    "FR": "/fr/zones-desservies/barrie"
+  },
+  "section_text": "Home\n\n/\n\nZones desservies\n\n/\n\nBarrie\n\nHygiène féminine et service de salles de bains à Barrie\n\nL'hygiène féminine en installation à Barrie est fournie et entretenue par Tampons.ca en tournées planifiées, sur des cycles de 2 à 13 semaines réglés par salle de bains. Les tournées couvrent le centre-ville et le corridor Bayfield : la ville de banlieue en forte croissance du centre de l'Ontario.\n\nNote de service — Barrie\n\nLes installations de distribution le long de la 400 dominent la demande : les visites sont planifiées hors des fenêtres d'expédition.\n\nSecteurs clés desservis à Barrie\n\nLa demande à Barrie se concentre dans 5 secteurs, chacun avec son profil de trafic et sa cadence. Un étage de bureaux garde un volume stable en semaine et s'installe sur un cycle de quatre semaines ; un hôpital universitaire ou un réseau de cliniques suit des règles de prévention des infections exigeant des unités sans contact et l'échange complet ; un campus se vide l'été et culmine en septembre ; l'hôtellerie suit les réservations plutôt que les heures de bureau. Nous réglons la fréquence par salle de bains plutôt que par immeuble, si bien qu'un seul contrat porte plusieurs de ces profils sans les moyenner :\n\nDistribution et logistique\n\nSanté (RVH)\n\nParcs de bureaux\n\nCampus du Collège Georgian\n\nCentres récréatifs\n\nQuartiers d'affaires sur nos tournées\n\nLes journées de tournée à Barrie couvrent 5 quartiers : la plupart des adresses se trouvent entre des arrêts existants plutôt qu'au bout d'un trajet dédié. Cette proximité fixe le tarif, un immeuble sur une journée existante portant une fraction du coût de déplacement d'un appel isolé. Les règles d'accès comptent autant que la distance : une tour qui n'autorise le service que par le quai tôt le matin et un site de banlieue à accès direct sont deux problèmes d'horaire différents, même à deux kilomètres l'un de l'autre :\n\nDowntown\n\nBayfield corridor\n\nSouth end — Park Place\n\nGeorgian Drive\n\n400 employment lands\n\nLe service à Barrie\n\nBarrie illustre la croissance du corridor 400 : logistique et santé en expansion au nord de la RGT, avec une demande de bureaux qui culmine en milieu de semaine.\n\nBarrie sert deux populations qui se chevauchent à peine : la ville à l'année, hôpital régional, Collège Georgian, l'économie de services d'une base de navetteurs en forte croissance, et la vague saisonnière que le pays des chalets et les pentes de ski poussent à travers. Les employeurs de l'autoroute 400 donnent la couche industrielle. La demande suit les deux calendriers à la fois, et les comptes en difficulté sont ceux servis sur un calendrier à profil unique. Barrie est aussi le point de départ de nos tournées Simcoe-Muskoka : centres de villégiature et sites institutionnels ruraux suivent des calendriers ancrés à la densité de la ville.\n\nRègles — ON →\n\nTournée du Centre de l'Ontario\n\nService à Barrie : questions fréquentes\n\nDesservez-vous tout le secteur de Barrie ?\n\nOui. Nos journées de tournée couvrent le centre de Barrie et les zones d'emploi environnantes, et la plupart des adresses se trouvent entre des arrêts existants plutôt qu'au bout d'un trajet dédié — c'est ce qui garde le tarif compétitif. Les sites en périphérie sont desservis sur la même tournée quand ils s'inscrivent dans la journée; sinon nous passons à un approvisionnement planifié coordonné avec votre transport, pour que le réapprovisionnement arrive à une date prévisible plutôt qu'au passage d'un camion. Un portefeuille réparti sur plusieurs villes reste sur un seul contrat, avec des registres par site et une facture consolidée.\n\nÀ quelle fréquence les contenants sont-ils vidés à Barrie ?\n\nLa plupart des salles de bains fonctionnent sur un cycle de 2 à 4 semaines. Nous fixons la fréquence par salle de bains, pas par immeuble : une tour à fort achalandage peut passer à 2 semaines pendant qu'un étage plus calme du même portefeuille tient 8 ou 13 semaines. Les deux premiers mois servent de période de mesure — chaque visite consigne le niveau de remplissage, et le calendrier s'ajuste ensuite sur ces données réelles plutôt que sur une estimation de départ. Un remplissage précoce consigné signale automatiquement la salle pour révision, si bien qu'un cycle se resserre avant un deuxième débordement.\n\nQuelles règles s'appliquent aux employeurs de ON ?\n\nDeux régimes coexistent. Les employeurs sous réglementation fédérale — banques, télécoms, transport interprovincial, sociétés d'État — doivent depuis décembre 2023 fournir des produits menstruels gratuits dans chaque cabinet de toilette, avec un contenant couvert dans chaque cabine. Les autres relèvent des règles de ON. Notre page de conformité provinciale détaille les deux et cite les textes sources; en pratique, beaucoup d'employeurs provinciaux adoptent volontairement la norme fédérale, parce que la direction réglementaire est uniforme et qu'une mise à niveau sous échéance coûte plus cher qu'une adoption précoce.",
+  "copy_sha256_without_whitespace": "0ecdb1c8199ac72abea15131b3174183c774c28664d518410091bce1893b586c",
+  "copy_codepoints_without_whitespace": 5398
+}

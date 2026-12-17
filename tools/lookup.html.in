@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Tampons.ca · Search the preserved pages</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2eb;color:#112f37;font:16px/1.55 system-ui,sans-serif}
+header{color:#eaf2f1;background:#0c2229}main,header>div{width:min(1060px,92%);margin:auto;padding:1.6rem 0}
+header p{margin:.5rem 0 0;color:#c8dedf}h1,h2,p{margin:0}h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.15;letter-spacing:-.045em}
+h2{font-size:1.2rem;line-height:1.3;margin:.3rem 0 .5rem}a{color:#125b69;text-underline-offset:.18em}a:hover{color:#842c24}
+label{display:grid;gap:.3rem;font-weight:600;min-width:0}input,select,button{border:1px solid #91a6aa;border-radius:.45em;font:inherit;color:inherit;min-height:2.75rem;padding:.5rem .75rem;background:white;min-width:0}
+button{background:#0c3942;border-color:#0c3942;color:white;cursor:pointer}button:hover{background:#266775}
+input:focus-visible,select:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #a2510d;outline-offset:3px}
+#filters{display:grid;grid-template-columns:minmax(13em,3fr) 1fr 1.3fr auto;gap:1rem;align-items:end}
+#shared{min-height:auto;inline-size:1rem;block-size:1rem}.option{display:flex;align-items:center;font-weight:400;font-size:.95rem;margin-top:.75rem}
+#summary{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 .2rem}
+#results article{border-top:1px solid #b4c4c4;padding:1.1rem 0;overflow-wrap:anywhere}
+#results nav,#summary nav{display:flex;gap:1rem;flex-wrap:wrap;font-size:.92em}#results nav{margin-top:.6rem}
+small{font-size:.9rem;color:#50696f}.context{color:#495f63;margin-top:.65rem;font-size:.94rem}mark{color:inherit;background:#f7de96}
+@media(max-width:740px){#filters{grid-template-columns:1fr 1fr;gap:.65rem}#filters label:first-child,#filters button{grid-column:1/-1}main,header>div{padding:1.2rem 0}}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Tampons.ca archive</h1>
+<p>Search the English and French pages saved on 17 December 2026. Open JSON or Markdown directly from this folder. Preview links use the local site on port 8787.</p>
+</div></header>
+<main>
+<div id="filters">
+<label>Words or page path<input id="term" type="search" placeholder="Try ‘dispensers’, ‘Québec’ or ‘/services’" autocomplete="off"></label>
+<label>Language<select id="language"><option value="">Both</option><option value="en">English</option><option value="fr">Français</option></select></label>
+<label>Page type<select id="category"><option value="">All types</option></select></label>
+<button id="reset">Clear filters</button>
+</div>
+<label class="option"><input type="checkbox" id="shared"> Include repeated menus, banners and footers</label>
+<div id="summary"><strong id="count" role="status"></strong><nav><a href="pages.csv">Page inventory</a><a href="language-pairs.csv">Language pairs</a><a href="faq.csv">FAQs</a><a href="tables.csv">Tables</a></nav></div>
+<div id="results"></div>
+<noscript>Use the page inventory above to browse this archive without JavaScript.</noscript>
+</main>
+<script type="application/json" id="pages">/*ARCHIVE_DATA*/</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const pages=JSON.parse($("pages").textContent);
+const normalize=text=>text.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/’/g,"'");
+const byPath=new Map(pages.map(p=>[p.path,p]));
+const businessFile=p=>"../../archive/content/"+p.file;
+const indexed=pages.map(p=>({...p,common:normalize(p.shared),find:normalize([p.path,p.title,p.description,p.h1,p.alt,p.copy].join(" "))}));
+for(const name of [...new Set(pages.map(p=>p.category))].sort()){
+  $("category").append(new Option(name.charAt(0).toUpperCase()+name.slice(1),name));
+}
+function add(container,tag,text){
+  const el=document.createElement(tag);
+  if(text!==undefined) el.textContent=text;
+  container.append(el);
+  return el;
+}
+function link(container,label,url){
+  const a=add(container,"a",label);
+  a.href=url;
+  return a;
+}
+function render(){
+  const query=normalize($("term").value.trim());
+  const words=query.split(/\s+/).filter(Boolean);
+  const found=indexed.filter(p=>
+    (!$("category").value||p.category===$("category").value)&&
+    (!$("language").value||p.language===$("language").value)&&
+    words.every(w=>p.find.includes(w)||($("shared").checked&&p.common.includes(w))));
+  $("count").textContent=found.length+" of "+pages.length+" pages";
+  const list=document.createDocumentFragment();
+  for(const p of found){
+    const row=add(list,"article");
+    add(row,"small",[p.language.toUpperCase(),p.category,p.path].join("  ·  "));
+    const heading=add(row,"h2",p.title);
+    heading.lang=p.language;
+    add(row,"p",p.description).lang=p.language;
+    if(words.length){
+      const raw=$("shared").checked?p.copy+" "+p.shared:p.copy;
+      const copy=normalize(raw);
+      const hit=[query,...words].find(s=>copy.includes(s));
+      if(hit){
+        const pos=copy.indexOf(hit);
+        const fragment=add(row,"p");
+        fragment.className="context";
+        fragment.lang=p.language;
+        fragment.append((pos>76?"…":"")+raw.slice(Math.max(0,pos-76),pos));
+        add(fragment,"mark",raw.slice(pos,pos+hit.length));
+        fragment.append(raw.slice(pos+hit.length,pos+hit.length+106)+(pos+hit.length+106<raw.length?"…":""));
+      }
+    }
+    const nav=add(row,"nav");
+    link(nav,"JSON",businessFile(p)+".json");
+    link(nav,"Markdown",businessFile(p)+".md");
+    const translation=byPath.get(p.translation);
+    if(translation) link(nav,"Read in "+(p.language==="en"?"French":"English"),businessFile(translation)+".md");
+    link(nav,"Local preview","http://127.0.0.1:8787"+p.path);
+  }
+  if(!found.length) add(list,"p","No matches. Try fewer words or clear the filters.");
+  $("results").replaceChildren(list);
+}
+$("filters").addEventListener("input",render);
+$("shared").addEventListener("input",render);
+$("reset").addEventListener("click",()=>{
+  $("shared").checked=false;
+  for(const id of ["term","category","language"]) $(id).value="";
+  render();
+  $("term").focus();
+});
+render();
+</script>
+</body>
+</html>

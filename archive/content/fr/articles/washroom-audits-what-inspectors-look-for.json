@@ -1,0 +1,1538 @@
+{
+  "path": "/fr/blogue/washroom-audits-what-inspectors-look-for",
+  "url": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for",
+  "language": "fr-CA",
+  "category": "articles",
+  "source": "archive/original/fr/blogue/washroom-audits-what-inspectors-look-for/index.html",
+  "source_sha256": "108ccc6ff108f30b66c96a2c18749ea26dd70dfcf9d08fb070b42dc60fc283b5",
+  "title": "Audits de salles de bains : ce que les inspecteurs vérifient | Tampons.ca",
+  "description": "Les cinq vérifications qui décident d'un audit, et la trace documentaire derrière elles.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/washroom-audits-what-inspectors-look-for",
+    "fr-CA": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for",
+    "x-default": "https://tampons.ca/blog/washroom-audits-what-inspectors-look-for"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Les cinq vérifications qui décident d'un audit, et la trace documentaire derrière elles."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "Audits de salles de bains : ce que les inspecteurs vérifient | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Les cinq vérifications qui décident d'un audit, et la trace documentaire derrière elles."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Audits de salles de bains : ce que les inspecteurs vérifient | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Les cinq vérifications qui décident d'un audit, et la trace documentaire derrière elles."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/washroom-audits-what-inspectors-look-for"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/washroom-audits-what-inspectors-look-for"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "Audits de salles de bains : ce que les inspecteurs vérifient",
+      "description": "Les cinq vérifications qui décident d'un audit, et la trace documentaire derrière elles.",
+      "datePublished": "2025-10-24",
+      "dateModified": "2025-10-24",
+      "inLanguage": "fr-CA",
+      "articleSection": "Conformité",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://tampons.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blogue",
+          "item": "https://tampons.ca/fr/blogue"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Audits de salles de bains : ce que les inspecteurs vérifient",
+          "item": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qu'est-ce qui déclenche une inspection de salles de bains ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trois voies : visites SST ou de santé publique planifiées, visites sur plainte (signalement d'employé ou de locataire), et inspections intégrées à des événements plus larges, agrément, permis, assurance. Les visites sur plainte arrivent avec le moins de préavis et le plus de focus, d'où l'importance de la routine permanente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les inspecteurs vérifient-ils vraiment les produits menstruels ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dans les milieux fédéraux, oui : la fourniture est une exigence du Code et figure sur les listes d'inspection. Les inspecteurs provinciaux notent de plus en plus l'absence même sans mandat, surtout dans les écoles et édifices publics, parce que les régimes convergent."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Audits de salles de bains : ce que les inspecteurs vérifient",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Points clés",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Le parcours réel de l'inspecteur dans une salle de bains",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Réussir sur papier, échouer en pratique, et l'inverse",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Faire son propre audit avant qu'un autre le fasse",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Après la visite : lire et répondre à un rapport",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Questions fréquentes",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/washroom-audits-what-inspectors-look-for",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/washroom-audits-what-inspectors-look-for",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/washroom-audits-what-inspectors-look-for",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/washroom-audits-what-inspectors-look-for",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/washroom-audits-what-inspectors-look-for",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/washroom-audits-what-inspectors-look-for"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/washroom-audits-what-inspectors-look-for"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Conformité"
+        },
+        {
+          "kind": "h1",
+          "text": "Audits de salles de bains : ce que les inspecteurs vérifient"
+        },
+        {
+          "kind": "span",
+          "text": "2025-10-24"
+        },
+        {
+          "kind": "span",
+          "text": "Lecture de 6 min"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Inspection du travail, audit interne ou comité de locataires : les revues de salles de bains convergent vers les cinq mêmes vérifications. Réussies sur papier, elles se réussissent sur place."
+        },
+        {
+          "kind": "h2",
+          "text": "Points clés"
+        },
+        {
+          "kind": "li",
+          "text": "Les inspecteurs suivent le même parcours : fournitures → appareils → déchets → état ; les deux derniers décident."
+        },
+        {
+          "kind": "li",
+          "text": "La routine bat l'instantané : les nettoyages du jour sont escomptés, les registres productibles sont crus."
+        },
+        {
+          "kind": "li",
+          "text": "Un registre convertit l'incident en exception ; sans lui, chaque incident se lit comme le schéma."
+        },
+        {
+          "kind": "li",
+          "text": "Audit interne trimestriel : chaque cabine, et constats bouclés par notes de correction datées."
+        },
+        {
+          "kind": "p",
+          "text": "1. Les produits sont-ils offerts, gratuits, dans chaque salle de bain ? Y compris les salles pour hommes et universelles dans les lieux fédéraux. Une distributrice vide compte comme absente."
+        },
+        {
+          "kind": "p",
+          "text": "2. Y a-t-il un contenant couvert par cabine ? Le contenant partagé au coin est l'échec le plus cité."
+        },
+        {
+          "kind": "p",
+          "text": "3. Les unités sont-elles propres et fonctionnelles ? Mécanismes coincés et débordements au moment de l'inspection parlent plus fort que toute politique."
+        },
+        {
+          "kind": "p",
+          "text": "4. Existe-t-il un calendrier de service ? Un service ponctuel se lit comme une absence de service."
+        },
+        {
+          "kind": "p",
+          "text": "5. Pouvez-vous produire les registres ? Des journaux datés, par salle de bain, signés par le technicien répondent rétroactivement à toutes les questions précédentes."
+        },
+        {
+          "kind": "h2",
+          "text": "Le parcours réel de l'inspecteur dans une salle de bains"
+        },
+        {
+          "kind": "p",
+          "text": "Inspecteurs SST provinciaux, agents de santé publique et vérificateurs internes convergent vers une marche presque identique : fournitures d'abord (savon, essuie-mains, papier, et de plus en plus produits menstruels où requis), appareils ensuite (fonction, fuites, eau chaude), déchets troisièmement (contenants présents, couverts, sans débordement), état enfin (planchers, odeur, preuve d'une cadence d'entretien). Le passage visuel prend des minutes par salle. Ce qui sépare une note d'un constat tient presque toujours aux troisième et quatrième points : la gestion des déchets et les signes visibles de routine, ceux qui ne se corrigent pas une heure avant la visite."
+        },
+        {
+          "kind": "li",
+          "text": "Fournitures présentes et stockées — un distributeur de savon vide est la note la plus rapide."
+        },
+        {
+          "kind": "li",
+          "text": "Élimination hygiénique couverte dans les cabines — présence, fonction du couvercle et remplissage ; les débordements durcissent le ton de tout le reste."
+        },
+        {
+          "kind": "li",
+          "text": "Preuve de cadence — un calendrier affiché ou productible, des étiquettes de service, des registres datés. La routine, pas l'instantané."
+        },
+        {
+          "kind": "li",
+          "text": "Fourniture de produits menstruels — sur les inspections fédérales c'est désormais une ligne de liste, et les régimes provinciaux suivent."
+        },
+        {
+          "kind": "h2",
+          "text": "Réussir sur papier, échouer en pratique, et l'inverse"
+        },
+        {
+          "kind": "p",
+          "text": "Une salle peut être impeccable le jour de l'inspection et générer un constat si aucune routine n'est démontrable ; les inspecteurs reconnaissent les nettoyages du jour même et les escomptent. L'inverse est vrai et plus utile : une salle prise à une mauvaise heure, avec un registre productible montrant le calendrier et l'exception, se ferme généralement en note. Le registre convertit l'incident en exception. C'est la logique derrière chaque habitude documentaire de ce métier : l'inspection juge des schémas, et le papier prouve le schéma."
+        },
+        {
+          "kind": "blockquote",
+          "text": "L'inspecteur escompte ce qui a visiblement été fait pour lui et croit ce qui a visiblement été fait par routine. L'étiquette de service sur le contenant pèse plus que l'éclat du miroir."
+        },
+        {
+          "kind": "h2",
+          "text": "Faire son propre audit avant qu'un autre le fasse"
+        },
+        {
+          "kind": "p",
+          "text": "La version interne prend une heure par trimestre avec une liste d'une page reflétant la marche de l'inspecteur. Deux ajouts méritent leur place : vérifier chaque cabine (les audits externes échantillonnent ; l'interne ne devrait pas : la cabine manquée est toujours celle échantillonnée plus tard), et boucler les constats avec une note de correction datée, parce qu'une piste interne montrant des problèmes trouvés et corrigés est la posture la plus forte face à la visite externe éventuelle."
+        },
+        {
+          "kind": "h2",
+          "text": "Après la visite : lire et répondre à un rapport"
+        },
+        {
+          "kind": "p",
+          "text": "Les résultats d'inspection arrivent dans un vocabulaire à connaître. Une note ou observation consigne une chose vue, n'attend pas de réponse, et compte surtout comme référence pour la prochaine visite. Un constat ou ordre porte une échéance et attend une preuve de correction, et la qualité de la réponse donne le ton de la relation plus que le constat lui-même. Le schéma de réponse qui ferme les dossiers : corriger l'instance, montrer le changement de routine qui prévient la récidive, joindre la documentation. Un constat de débordement répondu par la photo d'un contenant vidé invite une re-visite ; le même constat répondu par un calendrier révisé et la confirmation de tournée modifiée du fournisseur se ferme, parce qu'il répond à la vraie question de l'inspecteur : pas est-ce corrigé, mais est-ce que ça restera corrigé."
+        },
+        {
+          "kind": "p",
+          "text": "Les constats répétés méritent une crainte particulière. Un premier constat est un événement ; le même deux fois est un schéma au dossier de l'inspecteur, et les schémas escaladent, en fréquence de suivi, en ton, et dans certains régimes en exposition aux sanctions. C'est l'argument pratique pour corriger au niveau de la routine même quand la correction d'instance suffirait à l'échéance : le but n'est pas de fermer le dossier de cette visite mais de déterminer ce que la prochaine trouve."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "kind": "button",
+          "text": "Qu'est-ce qui déclenche une inspection de salles de bains ? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Trois voies : visites SST ou de santé publique planifiées, visites sur plainte (signalement d'employé ou de locataire), et inspections intégrées à des événements plus larges, agrément, permis, assurance. Les visites sur plainte arrivent avec le moins de préavis et le plus de focus, d'où l'importance de la routine permanente."
+        },
+        {
+          "kind": "button",
+          "text": "Les inspecteurs vérifient-ils vraiment les produits menstruels ? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Dans les milieux fédéraux, oui : la fourniture est une exigence du Code et figure sur les listes d'inspection. Les inspecteurs provinciaux notent de plus en plus l'absence même sans mandat, surtout dans les écoles et édifices publics, parce que les régimes convergent."
+        },
+        {
+          "kind": "text",
+          "text": "Un cycle adapté à votre trafic"
+        },
+        {
+          "kind": "text",
+          "text": "Nombre de contenants, fréquence et prix, en un jour ouvrable."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "Qu'est-ce qui déclenche une inspection de salles de bains ?",
+      "answer": "Trois voies : visites SST ou de santé publique planifiées, visites sur plainte (signalement d'employé ou de locataire), et inspections intégrées à des événements plus larges, agrément, permis, assurance. Les visites sur plainte arrivent avec le moins de préavis et le plus de focus, d'où l'importance de la routine permanente.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "Les inspecteurs vérifient-ils vraiment les produits menstruels ?",
+      "answer": "Dans les milieux fédéraux, oui : la fourniture est une exigence du Code et figure sur les listes d'inspection. Les inspecteurs provinciaux notent de plus en plus l'absence même sans mandat, surtout dans les écoles et édifices publics, parce que les régimes convergent.",
+      "expanded": false
+    }
+  ],
+  "amounts": [],
+  "quotations": [
+    "L'inspecteur escompte ce qui a visiblement été fait pour lui et croit ce qui a visiblement été fait par routine. L'étiquette de service sur le contenant pèse plus que l'éclat du miroir."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Audits de salles de bains : ce que les inspecteurs vérifient",
+    "description": "Les cinq vérifications qui décident d'un audit, et la trace documentaire derrière elles.",
+    "datePublished": "2025-10-24",
+    "dateModified": "2025-10-24",
+    "inLanguage": "fr-CA",
+    "articleSection": "Conformité",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/washroom-audits-what-inspectors-look-for",
+    "FR": "/fr/blogue/washroom-audits-what-inspectors-look-for"
+  },
+  "section_text": "Blogue\n\n/\n\nConformité\n\nAudits de salles de bains : ce que les inspecteurs vérifient\n\n2025-10-24\n\nLecture de 6 min\n\nInspection du travail, audit interne ou comité de locataires : les revues de salles de bains convergent vers les cinq mêmes vérifications. Réussies sur papier, elles se réussissent sur place.\n\nPoints clés\n\nLes inspecteurs suivent le même parcours : fournitures → appareils → déchets → état ; les deux derniers décident.\n\nLa routine bat l'instantané : les nettoyages du jour sont escomptés, les registres productibles sont crus.\n\nUn registre convertit l'incident en exception ; sans lui, chaque incident se lit comme le schéma.\n\nAudit interne trimestriel : chaque cabine, et constats bouclés par notes de correction datées.\n\n1. Les produits sont-ils offerts, gratuits, dans chaque salle de bain ? Y compris les salles pour hommes et universelles dans les lieux fédéraux. Une distributrice vide compte comme absente.\n\n2. Y a-t-il un contenant couvert par cabine ? Le contenant partagé au coin est l'échec le plus cité.\n\n3. Les unités sont-elles propres et fonctionnelles ? Mécanismes coincés et débordements au moment de l'inspection parlent plus fort que toute politique.\n\n4. Existe-t-il un calendrier de service ? Un service ponctuel se lit comme une absence de service.\n\n5. Pouvez-vous produire les registres ? Des journaux datés, par salle de bain, signés par le technicien répondent rétroactivement à toutes les questions précédentes.\n\nLe parcours réel de l'inspecteur dans une salle de bains\n\nInspecteurs SST provinciaux, agents de santé publique et vérificateurs internes convergent vers une marche presque identique : fournitures d'abord (savon, essuie-mains, papier, et de plus en plus produits menstruels où requis), appareils ensuite (fonction, fuites, eau chaude), déchets troisièmement (contenants présents, couverts, sans débordement), état enfin (planchers, odeur, preuve d'une cadence d'entretien). Le passage visuel prend des minutes par salle. Ce qui sépare une note d'un constat tient presque toujours aux troisième et quatrième points : la gestion des déchets et les signes visibles de routine, ceux qui ne se corrigent pas une heure avant la visite.\n\nFournitures présentes et stockées — un distributeur de savon vide est la note la plus rapide.\n\nÉlimination hygiénique couverte dans les cabines — présence, fonction du couvercle et remplissage ; les débordements durcissent le ton de tout le reste.\n\nPreuve de cadence — un calendrier affiché ou productible, des étiquettes de service, des registres datés. La routine, pas l'instantané.\n\nFourniture de produits menstruels — sur les inspections fédérales c'est désormais une ligne de liste, et les régimes provinciaux suivent.\n\nRéussir sur papier, échouer en pratique, et l'inverse\n\nUne salle peut être impeccable le jour de l'inspection et générer un constat si aucune routine n'est démontrable ; les inspecteurs reconnaissent les nettoyages du jour même et les escomptent. L'inverse est vrai et plus utile : une salle prise à une mauvaise heure, avec un registre productible montrant le calendrier et l'exception, se ferme généralement en note. Le registre convertit l'incident en exception. C'est la logique derrière chaque habitude documentaire de ce métier : l'inspection juge des schémas, et le papier prouve le schéma.\n\nL'inspecteur escompte ce qui a visiblement été fait pour lui et croit ce qui a visiblement été fait par routine. L'étiquette de service sur le contenant pèse plus que l'éclat du miroir.\n\nFaire son propre audit avant qu'un autre le fasse\n\nLa version interne prend une heure par trimestre avec une liste d'une page reflétant la marche de l'inspecteur. Deux ajouts méritent leur place : vérifier chaque cabine (les audits externes échantillonnent ; l'interne ne devrait pas : la cabine manquée est toujours celle échantillonnée plus tard), et boucler les constats avec une note de correction datée, parce qu'une piste interne montrant des problèmes trouvés et corrigés est la posture la plus forte face à la visite externe éventuelle.\n\nAprès la visite : lire et répondre à un rapport\n\nLes résultats d'inspection arrivent dans un vocabulaire à connaître. Une note ou observation consigne une chose vue, n'attend pas de réponse, et compte surtout comme référence pour la prochaine visite. Un constat ou ordre porte une échéance et attend une preuve de correction, et la qualité de la réponse donne le ton de la relation plus que le constat lui-même. Le schéma de réponse qui ferme les dossiers : corriger l'instance, montrer le changement de routine qui prévient la récidive, joindre la documentation. Un constat de débordement répondu par la photo d'un contenant vidé invite une re-visite ; le même constat répondu par un calendrier révisé et la confirmation de tournée modifiée du fournisseur se ferme, parce qu'il répond à la vraie question de l'inspecteur : pas est-ce corrigé, mais est-ce que ça restera corrigé.\n\nLes constats répétés méritent une crainte particulière. Un premier constat est un événement ; le même deux fois est un schéma au dossier de l'inspecteur, et les schémas escaladent, en fréquence de suivi, en ton, et dans certains régimes en exposition aux sanctions. C'est l'argument pratique pour corriger au niveau de la routine même quand la correction d'instance suffirait à l'échéance : le but n'est pas de fermer le dossier de cette visite mais de déterminer ce que la prochaine trouve.\n\nQuestions fréquentes\n\nQu'est-ce qui déclenche une inspection de salles de bains ? +\n\nTrois voies : visites SST ou de santé publique planifiées, visites sur plainte (signalement d'employé ou de locataire), et inspections intégrées à des événements plus larges, agrément, permis, assurance. Les visites sur plainte arrivent avec le moins de préavis et le plus de focus, d'où l'importance de la routine permanente.\n\nLes inspecteurs vérifient-ils vraiment les produits menstruels ? +\n\nDans les milieux fédéraux, oui : la fourniture est une exigence du Code et figure sur les listes d'inspection. Les inspecteurs provinciaux notent de plus en plus l'absence même sans mandat, surtout dans les écoles et édifices publics, parce que les régimes convergent.\n\nUn cycle adapté à votre trafic\n\nNombre de contenants, fréquence et prix, en un jour ouvrable.\n\nDemander une soumission",
+  "copy_sha256_without_whitespace": "8bef7397c7bf2ca20d1853bcbc677569f8f3100a3a116ec07bd30352d502059a",
+  "copy_codepoints_without_whitespace": 6555
+}

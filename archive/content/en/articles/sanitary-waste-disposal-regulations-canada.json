@@ -1,0 +1,1542 @@
+{
+  "path": "/blog/sanitary-waste-disposal-regulations-canada",
+  "url": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada",
+  "language": "en-CA",
+  "category": "articles",
+  "source": "archive/original/blog/sanitary-waste-disposal-regulations-canada/index.html",
+  "source_sha256": "1ed81b44a33e4cdc3c0be43ba1223e387707d573405370ba1b37741aca06e6b9",
+  "title": "Sanitary waste disposal regulations in Canada | Tampons.ca",
+  "description": "Which rules actually govern sanitary waste. And what an inspector looks for.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada",
+    "fr-CA": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada",
+    "x-default": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Which rules actually govern sanitary waste. And what an inspector looks for."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "name": "google-site-verification",
+      "content": "brn6pa-_z5qNhbHWkvcS38L9gf2NCRzMOZhxC6Kp7BU"
+    },
+    {
+      "property": "og:title",
+      "content": "Sanitary waste disposal regulations in Canada | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Which rules actually govern sanitary waste. And what an inspector looks for."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Sanitary waste disposal regulations in Canada | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Which rules actually govern sanitary waste. And what an inspector looks for."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Independent Canadian B2B supplier of feminine-care products and washroom services for facilities, bulk supply, dispensers, sanitary disposal and scheduled restocking.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Facility feminine-care supply & washroom service",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "Sanitary waste disposal regulations in Canada",
+      "description": "Which rules actually govern sanitary waste. And what an inspector looks for.",
+      "datePublished": "2026-05-08",
+      "dateModified": "2026-05-08",
+      "inLanguage": "en-CA",
+      "articleSection": "Compliance",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tampons.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://tampons.ca/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sanitary waste disposal regulations in Canada",
+          "item": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is sanitary waste classified as biohazardous?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In ordinary washroom volumes, no. It is handled as non-hazardous solid waste across Canadian municipalities. Healthcare settings with clinical waste streams are a separate regime. What regulators care about in washrooms is containment and serviceability: covered units that do not overflow, on a documented schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What records should we be able to produce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four things: which stalls have receptacles, the service schedule per washroom, dated visit records with fill levels, and your provider's downstream handling statement. A professional service contract generates all four automatically; informal arrangements generate none of them."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Sanitary waste disposal regulations in Canada",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Key takeaways",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "The three regulatory layers that apply",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "What inspectors actually look at",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Building a defensible routine",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Where the rules are heading",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Frequently asked",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Tell us how many washrooms. We'll do the rest.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/sanitary-waste-disposal-regulations-canada",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All services",
+      "href": "/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary disposal service",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispensers & installation",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Washroom restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All equipment",
+      "href": "/products",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Disposal bins",
+      "href": "/products/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bulk products",
+      "href": "/products/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All industries",
+      "href": "/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Offices",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Schools",
+      "href": "/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Healthcare",
+      "href": "/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Property management",
+      "href": "/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto & the GTA",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/service-areas/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/service-areas/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All provinces & territories",
+      "href": "/menstrual-equity-laws",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Quebec",
+      "href": "/menstrual-equity-laws/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "British Columbia",
+      "href": "/menstrual-equity-laws/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "All guides",
+      "href": "/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Sanitary waste disposal guide",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How the service works",
+      "href": "/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choosing dispensers",
+      "href": "/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/sanitary-waste-disposal-regulations-canada",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/sanitary-waste-disposal-regulations-canada",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Get a quote →",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Sanitary disposal",
+      "href": "/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispensers",
+      "href": "/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Bulk supply",
+      "href": "/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Restocking",
+      "href": "/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Workplace program",
+      "href": "/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Dispenser units",
+      "href": "/products/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/products/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Laws by province",
+      "href": "/menstrual-equity-laws/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/menstrual-equity-laws/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Industries",
+      "href": "/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "All service areas",
+      "href": "/service-areas",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/service-areas/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/service-areas/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/service-areas/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Get a quote",
+      "href": "/get-a-quote",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/get-a-quote",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How it works",
+      "href": "/how-it-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-it-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "How we supply",
+      "href": "/how-we-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/how-we-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "About",
+      "href": "/about",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/about",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Privacy",
+      "href": "/privacy",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/privacy",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Terms",
+      "href": "/terms",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/terms",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All services",
+          "href": "/services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal service",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers & installation",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Washroom restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Equipment",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All equipment",
+          "href": "/products"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Disposal bins",
+          "href": "/products/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk products",
+          "href": "/products/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Industries",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All industries",
+          "href": "/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Offices",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Schools",
+          "href": "/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Healthcare",
+          "href": "/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Property management",
+          "href": "/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Service areas",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto & the GTA",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/service-areas/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/service-areas/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Compliance",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All provinces & territories",
+          "href": "/menstrual-equity-laws"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec",
+          "href": "/menstrual-equity-laws/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "British Columbia",
+          "href": "/menstrual-equity-laws/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "All guides",
+          "href": "/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary waste disposal guide",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "How the service works",
+          "href": "/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choosing dispensers",
+          "href": "/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/sanitary-waste-disposal-regulations-canada"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/sanitary-waste-disposal-regulations-canada"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Compliance"
+        },
+        {
+          "kind": "h1",
+          "text": "Sanitary waste disposal regulations in Canada"
+        },
+        {
+          "kind": "span",
+          "text": "2026-05-08"
+        },
+        {
+          "kind": "span",
+          "text": "7 min read"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Facility service cart with clipboard, supplies and paper stock in a washroom",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Sanitary waste sits at the intersection of three rule sets: workplace washroom requirements, general waste handling, and plumbing protection. None is complicated. But each has a check an inspector can run."
+        },
+        {
+          "kind": "h2",
+          "text": "Key takeaways"
+        },
+        {
+          "kind": "li",
+          "text": "Three layers apply: federal workplace rules, provincial OHS, municipal waste handling, different questions, one routine answers all."
+        },
+        {
+          "kind": "li",
+          "text": "Inspectors check condition first; when something fails, the service log is what closes the finding."
+        },
+        {
+          "kind": "li",
+          "text": "A defensible routine: per-stall coverage, named schedule, dated visit records, downstream handling statement."
+        },
+        {
+          "kind": "li",
+          "text": "Multi-province portfolios: build to the strictest standard once instead of tracking fifty minimums."
+        },
+        {
+          "kind": "p",
+          "text": "Washroom requirements. Federally regulated workplaces must provide covered disposal receptacles in every washroom alongside free menstrual products. Provincial workplace codes express the same idea as a duty to keep sanitary facilities adequately equipped."
+        },
+        {
+          "kind": "p",
+          "text": "Waste handling. Routine sanitary waste from washrooms is handled as general waste in sealed liners. It is not biomedical waste, which is a separate regulated stream for healthcare settings. The practical standard is sealed, lined, covered, and never handled bare."
+        },
+        {
+          "kind": "p",
+          "text": "Plumbing protection. Municipal sewer-use bylaws prohibit flushing products that don't disperse. For a building owner, the enforcement isn't a fine. It's the backup, the restoration bill, and the tenant complaint that follows."
+        },
+        {
+          "kind": "p",
+          "text": "What documentation survives an audit: dated service records per washroom showing the receptacles exist, are serviced on a schedule, and were actually serviced on those dates. That trail answers every one of the three rule sets at once."
+        },
+        {
+          "kind": "h2",
+          "text": "The three regulatory layers that apply"
+        },
+        {
+          "kind": "p",
+          "text": "Sanitary waste in Canada sits under three overlapping frameworks, and confusion between them is where most compliance gaps start:"
+        },
+        {
+          "kind": "li",
+          "text": "Federal workplace rules — the Canada Labour Code amendment requires covered disposal containers in every toilet stall of federally regulated workplaces, serviced so they function. This is a workplace-standards obligation, not a waste-classification one."
+        },
+        {
+          "kind": "li",
+          "text": "Provincial occupational health and safety — every province requires washrooms be kept sanitary; several inspection regimes treat overflowing receptacles as a housekeeping violation with follow-up orders."
+        },
+        {
+          "kind": "li",
+          "text": "Municipal waste handling — sanitary waste from washrooms is generally handled as non-hazardous solid waste, but municipalities differ on collection classification for commercial volumes, which is why disposal partners document their downstream handling."
+        },
+        {
+          "kind": "p",
+          "text": "The practical takeaway: the washroom-facing rules are about presence and serviceability of containers; the waste-facing rules are about what happens after collection. A compliant program answers both, and the service log is the evidence for each."
+        },
+        {
+          "kind": "h2",
+          "text": "What inspectors actually look at"
+        },
+        {
+          "kind": "p",
+          "text": "Washroom inspections are visual and fast. An inspector checks that receptacles exist in each stall, are covered, are not overflowing, and that the washroom shows a functioning maintenance routine. Which in practice means they look at condition, not paperwork, until something fails. When something does fail, the paperwork becomes everything: the service schedule, the visit records, and evidence the failure was an exception rather than the operating norm. Facilities that can produce a dated service log close inspection findings quickly; facilities that cannot are presumed to have no routine."
+        },
+        {
+          "kind": "blockquote",
+          "text": "In an inspection, the difference between an incident and a pattern is a service log. Without records, every incident reads as the pattern."
+        },
+        {
+          "kind": "h2",
+          "text": "Building a defensible routine"
+        },
+        {
+          "kind": "p",
+          "text": "A defensible sanitary-waste routine has four documented elements: per-stall coverage (bin in every stall, including accessible and single-occupancy rooms), a named service schedule per washroom, visit records with dates and fill levels, and a downstream handling statement from the disposal provider. None of these is expensive; all of them exist automatically inside a professional service contract. The facilities that struggle are almost always the ones running informal arrangements. A janitorial add-on with no logging, or an ad-hoc empty-when-noticed practice that leaves nothing to show when a question arrives."
+        },
+        {
+          "kind": "p",
+          "text": "For multi-province portfolios, the variance between provincial regimes matters less than it appears: build to the strictest applicable standard, per-stall covered receptacles on a logged schedule. And every provincial inspection regime is satisfied by the same routine. Managing to fifty separate minimums costs more in tracking than the delta in service."
+        },
+        {
+          "kind": "h2",
+          "text": "Where the rules are heading"
+        },
+        {
+          "kind": "p",
+          "text": "Regulatory direction is easier to read than regulatory detail: every recent change moves the same way. The federal mandate added provision and disposal requirements in 2023; British Columbia and Ontario moved earlier on schools; several provinces have open consultations on workplace provision. Nothing in any Canadian jurisdiction has loosened a washroom requirement in a decade. For a facilities planner the implication is practical, build programs to the strictest current standard, because the strictest current standard is the best available forecast of your own jurisdiction's next revision. Facilities that adopted per-stall covered disposal and free provision before their regulator required it converted a future compliance project into a line item they already had."
+        },
+        {
+          "kind": "p",
+          "text": "The second directional signal is documentation. Newer rules increasingly specify not just what must exist but what must be demonstrable, serviced, stocked, functional. That word choice is aimed at exactly the informal arrangements this article describes: a rule that says demonstrable makes the service log part of the legal standard, not a best practice beside it."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Frequently asked"
+        },
+        {
+          "kind": "button",
+          "text": "Is sanitary waste classified as biohazardous? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "In ordinary washroom volumes, no. It is handled as non-hazardous solid waste across Canadian municipalities. Healthcare settings with clinical waste streams are a separate regime. What regulators care about in washrooms is containment and serviceability: covered units that do not overflow, on a documented schedule."
+        },
+        {
+          "kind": "button",
+          "text": "What records should we be able to produce? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Four things: which stalls have receptacles, the service schedule per washroom, dated visit records with fill levels, and your provider's downstream handling statement. A professional service contract generates all four automatically; informal arrangements generate none of them."
+        },
+        {
+          "kind": "text",
+          "text": "Get a cycle matched to your traffic"
+        },
+        {
+          "kind": "text",
+          "text": "Bin count, frequency and price, within one business day."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Tell us how many washrooms. We'll do the rest."
+        },
+        {
+          "kind": "p",
+          "text": "A structured quote inside two business days. No cart, no commitment. A placement plan and a price."
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote →",
+          "href": "/get-a-quote"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Independent Canadian supplier of feminine-care products and washroom service."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Sanitary disposal",
+          "href": "/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Dispensers",
+          "href": "/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Bulk supply",
+          "href": "/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Restocking",
+          "href": "/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Workplace program",
+          "href": "/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Resources"
+        },
+        {
+          "kind": "a",
+          "text": "Dispenser units",
+          "href": "/products/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Laws by province",
+          "href": "/menstrual-equity-laws/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Industries",
+          "href": "/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blog",
+          "href": "/blog"
+        },
+        {
+          "kind": "text",
+          "text": "Coverage"
+        },
+        {
+          "kind": "a",
+          "text": "All service areas",
+          "href": "/service-areas"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/service-areas/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/service-areas/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Get a quote",
+          "href": "/get-a-quote"
+        },
+        {
+          "kind": "text",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "How it works",
+          "href": "/how-it-works"
+        },
+        {
+          "kind": "a",
+          "text": "How we supply",
+          "href": "/how-we-supply"
+        },
+        {
+          "kind": "a",
+          "text": "About",
+          "href": "/about"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Privacy",
+          "href": "/privacy"
+        },
+        {
+          "kind": "a",
+          "text": "Terms",
+          "href": "/terms"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "General information only. Not legal advice."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "Is sanitary waste classified as biohazardous?",
+      "answer": "In ordinary washroom volumes, no. It is handled as non-hazardous solid waste across Canadian municipalities. Healthcare settings with clinical waste streams are a separate regime. What regulators care about in washrooms is containment and serviceability: covered units that do not overflow, on a documented schedule.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "What records should we be able to produce?",
+      "answer": "Four things: which stalls have receptacles, the service schedule per washroom, dated visit records with fill levels, and your provider's downstream handling statement. A professional service contract generates all four automatically; informal arrangements generate none of them.",
+      "expanded": false
+    }
+  ],
+  "amounts": [],
+  "quotations": [
+    "In an inspection, the difference between an incident and a pattern is a service log. Without records, every incident reads as the pattern."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Facility service cart with clipboard, supplies and paper stock in a washroom",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Sanitary waste disposal regulations in Canada",
+    "description": "Which rules actually govern sanitary waste. And what an inspector looks for.",
+    "datePublished": "2026-05-08",
+    "dateModified": "2026-05-08",
+    "inLanguage": "en-CA",
+    "articleSection": "Compliance",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/sanitary-waste-disposal-regulations-canada",
+    "FR": "/fr/blogue/sanitary-waste-disposal-regulations-canada"
+  },
+  "section_text": "Blog\n\n/\n\nCompliance\n\nSanitary waste disposal regulations in Canada\n\n2026-05-08\n\n7 min read\n\nSanitary waste sits at the intersection of three rule sets: workplace washroom requirements, general waste handling, and plumbing protection. None is complicated. But each has a check an inspector can run.\n\nKey takeaways\n\nThree layers apply: federal workplace rules, provincial OHS, municipal waste handling, different questions, one routine answers all.\n\nInspectors check condition first; when something fails, the service log is what closes the finding.\n\nA defensible routine: per-stall coverage, named schedule, dated visit records, downstream handling statement.\n\nMulti-province portfolios: build to the strictest standard once instead of tracking fifty minimums.\n\nWashroom requirements. Federally regulated workplaces must provide covered disposal receptacles in every washroom alongside free menstrual products. Provincial workplace codes express the same idea as a duty to keep sanitary facilities adequately equipped.\n\nWaste handling. Routine sanitary waste from washrooms is handled as general waste in sealed liners. It is not biomedical waste, which is a separate regulated stream for healthcare settings. The practical standard is sealed, lined, covered, and never handled bare.\n\nPlumbing protection. Municipal sewer-use bylaws prohibit flushing products that don't disperse. For a building owner, the enforcement isn't a fine. It's the backup, the restoration bill, and the tenant complaint that follows.\n\nWhat documentation survives an audit: dated service records per washroom showing the receptacles exist, are serviced on a schedule, and were actually serviced on those dates. That trail answers every one of the three rule sets at once.\n\nThe three regulatory layers that apply\n\nSanitary waste in Canada sits under three overlapping frameworks, and confusion between them is where most compliance gaps start:\n\nFederal workplace rules — the Canada Labour Code amendment requires covered disposal containers in every toilet stall of federally regulated workplaces, serviced so they function. This is a workplace-standards obligation, not a waste-classification one.\n\nProvincial occupational health and safety — every province requires washrooms be kept sanitary; several inspection regimes treat overflowing receptacles as a housekeeping violation with follow-up orders.\n\nMunicipal waste handling — sanitary waste from washrooms is generally handled as non-hazardous solid waste, but municipalities differ on collection classification for commercial volumes, which is why disposal partners document their downstream handling.\n\nThe practical takeaway: the washroom-facing rules are about presence and serviceability of containers; the waste-facing rules are about what happens after collection. A compliant program answers both, and the service log is the evidence for each.\n\nWhat inspectors actually look at\n\nWashroom inspections are visual and fast. An inspector checks that receptacles exist in each stall, are covered, are not overflowing, and that the washroom shows a functioning maintenance routine. Which in practice means they look at condition, not paperwork, until something fails. When something does fail, the paperwork becomes everything: the service schedule, the visit records, and evidence the failure was an exception rather than the operating norm. Facilities that can produce a dated service log close inspection findings quickly; facilities that cannot are presumed to have no routine.\n\nIn an inspection, the difference between an incident and a pattern is a service log. Without records, every incident reads as the pattern.\n\nBuilding a defensible routine\n\nA defensible sanitary-waste routine has four documented elements: per-stall coverage (bin in every stall, including accessible and single-occupancy rooms), a named service schedule per washroom, visit records with dates and fill levels, and a downstream handling statement from the disposal provider. None of these is expensive; all of them exist automatically inside a professional service contract. The facilities that struggle are almost always the ones running informal arrangements. A janitorial add-on with no logging, or an ad-hoc empty-when-noticed practice that leaves nothing to show when a question arrives.\n\nFor multi-province portfolios, the variance between provincial regimes matters less than it appears: build to the strictest applicable standard, per-stall covered receptacles on a logged schedule. And every provincial inspection regime is satisfied by the same routine. Managing to fifty separate minimums costs more in tracking than the delta in service.\n\nWhere the rules are heading\n\nRegulatory direction is easier to read than regulatory detail: every recent change moves the same way. The federal mandate added provision and disposal requirements in 2023; British Columbia and Ontario moved earlier on schools; several provinces have open consultations on workplace provision. Nothing in any Canadian jurisdiction has loosened a washroom requirement in a decade. For a facilities planner the implication is practical, build programs to the strictest current standard, because the strictest current standard is the best available forecast of your own jurisdiction's next revision. Facilities that adopted per-stall covered disposal and free provision before their regulator required it converted a future compliance project into a line item they already had.\n\nThe second directional signal is documentation. Newer rules increasingly specify not just what must exist but what must be demonstrable, serviced, stocked, functional. That word choice is aimed at exactly the informal arrangements this article describes: a rule that says demonstrable makes the service log part of the legal standard, not a best practice beside it.\n\nFrequently asked\n\nIs sanitary waste classified as biohazardous? +\n\nIn ordinary washroom volumes, no. It is handled as non-hazardous solid waste across Canadian municipalities. Healthcare settings with clinical waste streams are a separate regime. What regulators care about in washrooms is containment and serviceability: covered units that do not overflow, on a documented schedule.\n\nWhat records should we be able to produce? +\n\nFour things: which stalls have receptacles, the service schedule per washroom, dated visit records with fill levels, and your provider's downstream handling statement. A professional service contract generates all four automatically; informal arrangements generate none of them.\n\nGet a cycle matched to your traffic\n\nBin count, frequency and price, within one business day.\n\nGet a quote",
+  "copy_sha256_without_whitespace": "06bae8e8ba5cdfd068ccd9fa948a683975cd6406deb4b960861e27668a4c6080",
+  "copy_codepoints_without_whitespace": 6696
+}

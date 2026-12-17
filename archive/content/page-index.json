@@ -1,0 +1,1538 @@
+{
+  "/": {
+    "json": "en/home/index.json",
+    "markdown": "en/home/index.md",
+    "category": "home",
+    "language": "en-CA",
+    "translation": "/fr",
+    "title": "Tampons.ca — B2B feminine-care supply, Canada-wide"
+  },
+  "/about": {
+    "json": "en/company/about.json",
+    "markdown": "en/company/about.md",
+    "category": "company",
+    "language": "en-CA",
+    "translation": "/fr/a-propos",
+    "title": "About | Tampons.ca"
+  },
+  "/blog": {
+    "json": "en/directories/blog.json",
+    "markdown": "en/directories/blog.md",
+    "category": "directories",
+    "language": "en-CA",
+    "translation": "/fr/blogue",
+    "title": "Blog — field notes for facility managers | Tampons.ca"
+  },
+  "/blog/cost-of-sanitary-disposal-service-canada": {
+    "json": "en/articles/cost-of-sanitary-disposal-service-canada.json",
+    "markdown": "en/articles/cost-of-sanitary-disposal-service-canada.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/cost-of-sanitary-disposal-service-canada",
+    "title": "Cost of sanitary disposal service in Canada | Tampons.ca"
+  },
+  "/blog/feminine-hygiene-for-gyms-and-fitness-centres": {
+    "json": "en/articles/feminine-hygiene-for-gyms-and-fitness-centres.json",
+    "markdown": "en/articles/feminine-hygiene-for-gyms-and-fitness-centres.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres",
+    "title": "Feminine hygiene for gyms & fitness centres | Tampons.ca"
+  },
+  "/blog/free-vend-vs-coin-dispensers": {
+    "json": "en/articles/free-vend-vs-coin-dispensers.json",
+    "markdown": "en/articles/free-vend-vs-coin-dispensers.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/free-vend-vs-coin-dispensers",
+    "title": "Free-vend vs. coin dispensers | Tampons.ca"
+  },
+  "/blog/healthcare-facility-washroom-hygiene-standards": {
+    "json": "en/articles/healthcare-facility-washroom-hygiene-standards.json",
+    "markdown": "en/articles/healthcare-facility-washroom-hygiene-standards.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/healthcare-facility-washroom-hygiene-standards",
+    "title": "Healthcare facility washroom hygiene standards | Tampons.ca"
+  },
+  "/blog/how-often-should-sanitary-bins-be-serviced": {
+    "json": "en/articles/how-often-should-sanitary-bins-be-serviced.json",
+    "markdown": "en/articles/how-often-should-sanitary-bins-be-serviced.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/how-often-should-sanitary-bins-be-serviced",
+    "title": "How often should sanitary bins be serviced? | Tampons.ca"
+  },
+  "/blog/how-sanitary-disposal-protects-your-plumbing": {
+    "json": "en/articles/how-sanitary-disposal-protects-your-plumbing.json",
+    "markdown": "en/articles/how-sanitary-disposal-protects-your-plumbing.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/how-sanitary-disposal-protects-your-plumbing",
+    "title": "How sanitary disposal protects your plumbing | Tampons.ca"
+  },
+  "/blog/how-to-set-up-a-workplace-period-product-program": {
+    "json": "en/articles/how-to-set-up-a-workplace-period-product-program.json",
+    "markdown": "en/articles/how-to-set-up-a-workplace-period-product-program.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/how-to-set-up-a-workplace-period-product-program",
+    "title": "How to set up a workplace period product program | Tampons.ca"
+  },
+  "/blog/menstrual-equity-in-the-workplace": {
+    "json": "en/articles/menstrual-equity-in-the-workplace.json",
+    "markdown": "en/articles/menstrual-equity-in-the-workplace.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/menstrual-equity-in-the-workplace",
+    "title": "Menstrual equity in the workplace: a business case | Tampons.ca"
+  },
+  "/blog/multi-site-washroom-programs-one-contract": {
+    "json": "en/articles/multi-site-washroom-programs-one-contract.json",
+    "markdown": "en/articles/multi-site-washroom-programs-one-contract.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/multi-site-washroom-programs-one-contract",
+    "title": "Multi-site washroom programs: the case for one contract | Tampons.ca"
+  },
+  "/blog/organic-cotton-vs-conventional-tampons-for-facilities": {
+    "json": "en/articles/organic-cotton-vs-conventional-tampons-for-facilities.json",
+    "markdown": "en/articles/organic-cotton-vs-conventional-tampons-for-facilities.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+    "title": "Organic cotton vs conventional: what to stock | Tampons.ca"
+  },
+  "/blog/period-products-for-schools-what-administrators-need": {
+    "json": "en/articles/period-products-for-schools-what-administrators-need.json",
+    "markdown": "en/articles/period-products-for-schools-what-administrators-need.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/period-products-for-schools-what-administrators-need",
+    "title": "Period products for schools: what administrators need | Tampons.ca"
+  },
+  "/blog/property-managers-guide-to-multi-tenant-washroom-supply": {
+    "json": "en/articles/property-managers-guide-to-multi-tenant-washroom-supply.json",
+    "markdown": "en/articles/property-managers-guide-to-multi-tenant-washroom-supply.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply",
+    "title": "A property manager's guide to multi-tenant washroom supply | Tampons.ca"
+  },
+  "/blog/reducing-washroom-hygiene-costs-without-cutting-service": {
+    "json": "en/articles/reducing-washroom-hygiene-costs-without-cutting-service.json",
+    "markdown": "en/articles/reducing-washroom-hygiene-costs-without-cutting-service.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service",
+    "title": "Reducing washroom hygiene costs without cutting service | Tampons.ca"
+  },
+  "/blog/restocking-schedules-that-prevent-run-outs": {
+    "json": "en/articles/restocking-schedules-that-prevent-run-outs.json",
+    "markdown": "en/articles/restocking-schedules-that-prevent-run-outs.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/restocking-schedules-that-prevent-run-outs",
+    "title": "Restocking schedules that prevent run-outs | Tampons.ca"
+  },
+  "/blog/sanitary-bin-sizes-and-placement-guide": {
+    "json": "en/articles/sanitary-bin-sizes-and-placement-guide.json",
+    "markdown": "en/articles/sanitary-bin-sizes-and-placement-guide.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+    "title": "Sanitary bin sizes and placement guide | Tampons.ca"
+  },
+  "/blog/sanitary-waste-disposal-regulations-canada": {
+    "json": "en/articles/sanitary-waste-disposal-regulations-canada.json",
+    "markdown": "en/articles/sanitary-waste-disposal-regulations-canada.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+    "title": "Sanitary waste disposal regulations in Canada | Tampons.ca"
+  },
+  "/blog/sustainable-period-product-options-for-businesses": {
+    "json": "en/articles/sustainable-period-product-options-for-businesses.json",
+    "markdown": "en/articles/sustainable-period-product-options-for-businesses.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/sustainable-period-product-options-for-businesses",
+    "title": "Sustainable period product options for businesses | Tampons.ca"
+  },
+  "/blog/switching-feminine-hygiene-suppliers-a-checklist": {
+    "json": "en/articles/switching-feminine-hygiene-suppliers-a-checklist.json",
+    "markdown": "en/articles/switching-feminine-hygiene-suppliers-a-checklist.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist",
+    "title": "Switching feminine hygiene suppliers: a checklist | Tampons.ca"
+  },
+  "/blog/washroom-audits-what-inspectors-look-for": {
+    "json": "en/articles/washroom-audits-what-inspectors-look-for.json",
+    "markdown": "en/articles/washroom-audits-what-inspectors-look-for.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/washroom-audits-what-inspectors-look-for",
+    "title": "Washroom audits: what inspectors actually look for | Tampons.ca"
+  },
+  "/blog/what-goes-in-a-workplace-feminine-hygiene-kit": {
+    "json": "en/articles/what-goes-in-a-workplace-feminine-hygiene-kit.json",
+    "markdown": "en/articles/what-goes-in-a-workplace-feminine-hygiene-kit.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit",
+    "title": "What goes in a workplace feminine hygiene kit? | Tampons.ca"
+  },
+  "/blog/workplace-menstrual-product-mandate-canada-2024": {
+    "json": "en/articles/workplace-menstrual-product-mandate-canada-2024.json",
+    "markdown": "en/articles/workplace-menstrual-product-mandate-canada-2024.md",
+    "category": "articles",
+    "language": "en-CA",
+    "translation": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+    "title": "The 2023 workplace mandate, explained | Tampons.ca"
+  },
+  "/contact": {
+    "json": "en/contact/contact.json",
+    "markdown": "en/contact/contact.md",
+    "category": "contact",
+    "language": "en-CA",
+    "translation": "/fr/contact",
+    "title": "Contact | Tampons.ca"
+  },
+  "/faq": {
+    "json": "en/faq/faq.json",
+    "markdown": "en/faq/faq.md",
+    "category": "faq",
+    "language": "en-CA",
+    "translation": "/fr/faq",
+    "title": "FAQ — service, dispensers & supply answered | Tampons.ca"
+  },
+  "/fr": {
+    "json": "fr/home/index.json",
+    "markdown": "fr/home/index.md",
+    "category": "home",
+    "language": "fr-CA",
+    "translation": "/",
+    "title": "Tampons.ca — Hygiène féminine B2B au Canada"
+  },
+  "/fr/a-propos": {
+    "json": "fr/company/a-propos.json",
+    "markdown": "fr/company/a-propos.md",
+    "category": "company",
+    "language": "fr-CA",
+    "translation": "/about",
+    "title": "À propos | Tampons.ca"
+  },
+  "/fr/blogue": {
+    "json": "fr/directories/blogue.json",
+    "markdown": "fr/directories/blogue.md",
+    "category": "directories",
+    "language": "fr-CA",
+    "translation": "/blog",
+    "title": "Blogue — notes de terrain en hygiène féminine | Tampons.ca"
+  },
+  "/fr/blogue/cost-of-sanitary-disposal-service-canada": {
+    "json": "fr/articles/cost-of-sanitary-disposal-service-canada.json",
+    "markdown": "fr/articles/cost-of-sanitary-disposal-service-canada.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/cost-of-sanitary-disposal-service-canada",
+    "title": "Coût du service au Canada | Tampons.ca"
+  },
+  "/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres": {
+    "json": "fr/articles/feminine-hygiene-for-gyms-and-fitness-centres.json",
+    "markdown": "fr/articles/feminine-hygiene-for-gyms-and-fitness-centres.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/feminine-hygiene-for-gyms-and-fitness-centres",
+    "title": "Hygiène féminine pour gyms et centres sportifs | Tampons.ca"
+  },
+  "/fr/blogue/free-vend-vs-coin-dispensers": {
+    "json": "fr/articles/free-vend-vs-coin-dispensers.json",
+    "markdown": "fr/articles/free-vend-vs-coin-dispensers.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/free-vend-vs-coin-dispensers",
+    "title": "Distributrices gratuites ou payantes | Tampons.ca"
+  },
+  "/fr/blogue/healthcare-facility-washroom-hygiene-standards": {
+    "json": "fr/articles/healthcare-facility-washroom-hygiene-standards.json",
+    "markdown": "fr/articles/healthcare-facility-washroom-hygiene-standards.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/healthcare-facility-washroom-hygiene-standards",
+    "title": "Normes d'hygiène des salles de bains en santé | Tampons.ca"
+  },
+  "/fr/blogue/how-often-should-sanitary-bins-be-serviced": {
+    "json": "fr/articles/how-often-should-sanitary-bins-be-serviced.json",
+    "markdown": "fr/articles/how-often-should-sanitary-bins-be-serviced.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/how-often-should-sanitary-bins-be-serviced",
+    "title": "À quelle fréquence vider les contenants hygiéniques ? | Tampons.ca"
+  },
+  "/fr/blogue/how-sanitary-disposal-protects-your-plumbing": {
+    "json": "fr/articles/how-sanitary-disposal-protects-your-plumbing.json",
+    "markdown": "fr/articles/how-sanitary-disposal-protects-your-plumbing.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/how-sanitary-disposal-protects-your-plumbing",
+    "title": "Comment l'élimination hygiénique protège votre plomberie | Tampons.ca"
+  },
+  "/fr/blogue/how-to-set-up-a-workplace-period-product-program": {
+    "json": "fr/articles/how-to-set-up-a-workplace-period-product-program.json",
+    "markdown": "fr/articles/how-to-set-up-a-workplace-period-product-program.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/how-to-set-up-a-workplace-period-product-program",
+    "title": "Mettre en place un programme de produits menstruels | Tampons.ca"
+  },
+  "/fr/blogue/menstrual-equity-in-the-workplace": {
+    "json": "fr/articles/menstrual-equity-in-the-workplace.json",
+    "markdown": "fr/articles/menstrual-equity-in-the-workplace.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/menstrual-equity-in-the-workplace",
+    "title": "L'équité menstruelle au travail : analyse d'affaires | Tampons.ca"
+  },
+  "/fr/blogue/multi-site-washroom-programs-one-contract": {
+    "json": "fr/articles/multi-site-washroom-programs-one-contract.json",
+    "markdown": "fr/articles/multi-site-washroom-programs-one-contract.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/multi-site-washroom-programs-one-contract",
+    "title": "Programmes multisites : le cas du contrat unique | Tampons.ca"
+  },
+  "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities": {
+    "json": "fr/articles/organic-cotton-vs-conventional-tampons-for-facilities.json",
+    "markdown": "fr/articles/organic-cotton-vs-conventional-tampons-for-facilities.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/organic-cotton-vs-conventional-tampons-for-facilities",
+    "title": "Coton biologique ou conventionnel : quoi stocker | Tampons.ca"
+  },
+  "/fr/blogue/period-products-for-schools-what-administrators-need": {
+    "json": "fr/articles/period-products-for-schools-what-administrators-need.json",
+    "markdown": "fr/articles/period-products-for-schools-what-administrators-need.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/period-products-for-schools-what-administrators-need",
+    "title": "Produits menstruels à l'école : l'essentiel pour les administrations | Tampons.ca"
+  },
+  "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply": {
+    "json": "fr/articles/property-managers-guide-to-multi-tenant-washroom-supply.json",
+    "markdown": "fr/articles/property-managers-guide-to-multi-tenant-washroom-supply.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+    "title": "Guide du gestionnaire pour l'approvisionnement multilocataire | Tampons.ca"
+  },
+  "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service": {
+    "json": "fr/articles/reducing-washroom-hygiene-costs-without-cutting-service.json",
+    "markdown": "fr/articles/reducing-washroom-hygiene-costs-without-cutting-service.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+    "title": "Réduire les coûts sans couper le service | Tampons.ca"
+  },
+  "/fr/blogue/restocking-schedules-that-prevent-run-outs": {
+    "json": "fr/articles/restocking-schedules-that-prevent-run-outs.json",
+    "markdown": "fr/articles/restocking-schedules-that-prevent-run-outs.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/restocking-schedules-that-prevent-run-outs",
+    "title": "Horaires qui évitent les ruptures | Tampons.ca"
+  },
+  "/fr/blogue/sanitary-bin-sizes-and-placement-guide": {
+    "json": "fr/articles/sanitary-bin-sizes-and-placement-guide.json",
+    "markdown": "fr/articles/sanitary-bin-sizes-and-placement-guide.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/sanitary-bin-sizes-and-placement-guide",
+    "title": "Tailles et emplacement des contenants | Tampons.ca"
+  },
+  "/fr/blogue/sanitary-waste-disposal-regulations-canada": {
+    "json": "fr/articles/sanitary-waste-disposal-regulations-canada.json",
+    "markdown": "fr/articles/sanitary-waste-disposal-regulations-canada.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/sanitary-waste-disposal-regulations-canada",
+    "title": "Réglementation de l'élimination des déchets sanitaires | Tampons.ca"
+  },
+  "/fr/blogue/sustainable-period-product-options-for-businesses": {
+    "json": "fr/articles/sustainable-period-product-options-for-businesses.json",
+    "markdown": "fr/articles/sustainable-period-product-options-for-businesses.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/sustainable-period-product-options-for-businesses",
+    "title": "Options durables pour les entreprises | Tampons.ca"
+  },
+  "/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist": {
+    "json": "fr/articles/switching-feminine-hygiene-suppliers-a-checklist.json",
+    "markdown": "fr/articles/switching-feminine-hygiene-suppliers-a-checklist.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/switching-feminine-hygiene-suppliers-a-checklist",
+    "title": "Changer de fournisseur : la liste de vérification | Tampons.ca"
+  },
+  "/fr/blogue/washroom-audits-what-inspectors-look-for": {
+    "json": "fr/articles/washroom-audits-what-inspectors-look-for.json",
+    "markdown": "fr/articles/washroom-audits-what-inspectors-look-for.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/washroom-audits-what-inspectors-look-for",
+    "title": "Audits de salles de bains : ce que les inspecteurs vérifient | Tampons.ca"
+  },
+  "/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit": {
+    "json": "fr/articles/what-goes-in-a-workplace-feminine-hygiene-kit.json",
+    "markdown": "fr/articles/what-goes-in-a-workplace-feminine-hygiene-kit.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/what-goes-in-a-workplace-feminine-hygiene-kit",
+    "title": "Que contient une trousse d'hygiène féminine ? | Tampons.ca"
+  },
+  "/fr/blogue/workplace-menstrual-product-mandate-canada-2024": {
+    "json": "fr/articles/workplace-menstrual-product-mandate-canada-2024.json",
+    "markdown": "fr/articles/workplace-menstrual-product-mandate-canada-2024.md",
+    "category": "articles",
+    "language": "fr-CA",
+    "translation": "/blog/workplace-menstrual-product-mandate-canada-2024",
+    "title": "Le mandat de 2023, expliqué | Tampons.ca"
+  },
+  "/fr/comment-ca-fonctionne": {
+    "json": "fr/company/comment-ca-fonctionne.json",
+    "markdown": "fr/company/comment-ca-fonctionne.md",
+    "category": "company",
+    "language": "fr-CA",
+    "translation": "/how-it-works",
+    "title": "Comment ça fonctionne | Tampons.ca"
+  },
+  "/fr/conditions": {
+    "json": "fr/legal/conditions.json",
+    "markdown": "fr/legal/conditions.md",
+    "category": "legal",
+    "language": "fr-CA",
+    "translation": "/terms",
+    "title": "Conditions d'utilisation | Tampons.ca"
+  },
+  "/fr/confidentialite": {
+    "json": "fr/legal/confidentialite.json",
+    "markdown": "fr/legal/confidentialite.md",
+    "category": "legal",
+    "language": "fr-CA",
+    "translation": "/privacy",
+    "title": "Politique de confidentialité | Tampons.ca"
+  },
+  "/fr/contact": {
+    "json": "fr/contact/contact.json",
+    "markdown": "fr/contact/contact.md",
+    "category": "contact",
+    "language": "fr-CA",
+    "translation": "/contact",
+    "title": "Contact | Tampons.ca"
+  },
+  "/fr/demander-une-soumission": {
+    "json": "fr/quote/demander-une-soumission.json",
+    "markdown": "fr/quote/demander-une-soumission.md",
+    "category": "quote",
+    "language": "fr-CA",
+    "translation": "/get-a-quote",
+    "title": "Demander une soumission — hygiène féminine | Tampons.ca"
+  },
+  "/fr/faq": {
+    "json": "fr/faq/faq.json",
+    "markdown": "fr/faq/faq.md",
+    "category": "faq",
+    "language": "fr-CA",
+    "translation": "/faq",
+    "title": "FAQ — service, distributrices et contrats | Tampons.ca"
+  },
+  "/fr/guides": {
+    "json": "fr/directories/guides.json",
+    "markdown": "fr/directories/guides.md",
+    "category": "directories",
+    "language": "fr-CA",
+    "translation": "/guides",
+    "title": "Guides | Tampons.ca"
+  },
+  "/fr/guides/choosing-feminine-hygiene-dispensers": {
+    "json": "fr/guides/choosing-feminine-hygiene-dispensers.json",
+    "markdown": "fr/guides/choosing-feminine-hygiene-dispensers.md",
+    "category": "guides",
+    "language": "fr-CA",
+    "translation": "/guides/choosing-feminine-hygiene-dispensers",
+    "title": "Choisir une distributrice d'hygiène féminine | Tampons.ca"
+  },
+  "/fr/guides/how-sanitary-disposal-service-works": {
+    "json": "fr/guides/how-sanitary-disposal-service-works.json",
+    "markdown": "fr/guides/how-sanitary-disposal-service-works.md",
+    "category": "guides",
+    "language": "fr-CA",
+    "translation": "/guides/how-sanitary-disposal-service-works",
+    "title": "Le fonctionnement du service d'élimination… | Tampons.ca"
+  },
+  "/fr/guides/sanitary-waste-disposal-guide": {
+    "json": "fr/guides/sanitary-waste-disposal-guide.json",
+    "markdown": "fr/guides/sanitary-waste-disposal-guide.md",
+    "category": "guides",
+    "language": "fr-CA",
+    "translation": "/guides/sanitary-waste-disposal-guide",
+    "title": "Le guide de l'élimination des déchets… | Tampons.ca"
+  },
+  "/fr/industries": {
+    "json": "fr/directories/industries.json",
+    "markdown": "fr/directories/industries.md",
+    "category": "directories",
+    "language": "fr-CA",
+    "translation": "/industries",
+    "title": "Secteurs | Tampons.ca"
+  },
+  "/fr/industries/government-institutional": {
+    "json": "fr/industries/government-institutional.json",
+    "markdown": "fr/industries/government-institutional.md",
+    "category": "industries",
+    "language": "fr-CA",
+    "translation": "/industries/government-institutional",
+    "title": "Secteur public et institutionnel | Tampons.ca"
+  },
+  "/fr/industries/gyms-fitness": {
+    "json": "fr/industries/gyms-fitness.json",
+    "markdown": "fr/industries/gyms-fitness.md",
+    "category": "industries",
+    "language": "fr-CA",
+    "translation": "/industries/gyms-fitness",
+    "title": "Gyms et centres de conditionnement | Tampons.ca"
+  },
+  "/fr/industries/healthcare": {
+    "json": "fr/industries/healthcare.json",
+    "markdown": "fr/industries/healthcare.md",
+    "category": "industries",
+    "language": "fr-CA",
+    "translation": "/industries/healthcare",
+    "title": "Santé et cliniques — hygiène féminine | Tampons.ca"
+  },
+  "/fr/industries/hospitality": {
+    "json": "fr/industries/hospitality.json",
+    "markdown": "fr/industries/hospitality.md",
+    "category": "industries",
+    "language": "fr-CA",
+    "translation": "/industries/hospitality",
+    "title": "Hôtels et hôtellerie — hygiène féminine | Tampons.ca"
+  },
+  "/fr/industries/offices": {
+    "json": "fr/industries/offices.json",
+    "markdown": "fr/industries/offices.md",
+    "category": "industries",
+    "language": "fr-CA",
+    "translation": "/industries/offices",
+    "title": "Bureaux — hygiène féminine | Tampons.ca"
+  },
+  "/fr/industries/property-management": {
+    "json": "fr/industries/property-management.json",
+    "markdown": "fr/industries/property-management.md",
+    "category": "industries",
+    "language": "fr-CA",
+    "translation": "/industries/property-management",
+    "title": "Gestion immobilière — hygiène féminine | Tampons.ca"
+  },
+  "/fr/industries/schools": {
+    "json": "fr/industries/schools.json",
+    "markdown": "fr/industries/schools.md",
+    "category": "industries",
+    "language": "fr-CA",
+    "translation": "/industries/schools",
+    "title": "Écoles (primaire-secondaire) — hygiène féminine | Tampons.ca"
+  },
+  "/fr/industries/universities-colleges": {
+    "json": "fr/industries/universities-colleges.json",
+    "markdown": "fr/industries/universities-colleges.md",
+    "category": "industries",
+    "language": "fr-CA",
+    "translation": "/industries/universities-colleges",
+    "title": "Universités et collèges — hygiène féminine | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle": {
+    "json": "fr/directories/lois-equite-menstruelle.json",
+    "markdown": "fr/directories/lois-equite-menstruelle.md",
+    "category": "directories",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws",
+    "title": "Lois sur l'équité menstruelle par province | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/alberta": {
+    "json": "fr/jurisdictions/alberta.json",
+    "markdown": "fr/jurisdictions/alberta.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/alberta",
+    "title": "Produits menstruels — Alberta | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/british-columbia": {
+    "json": "fr/jurisdictions/british-columbia.json",
+    "markdown": "fr/jurisdictions/british-columbia.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/british-columbia",
+    "title": "Produits menstruels — Colombie-Britannique | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/manitoba": {
+    "json": "fr/jurisdictions/manitoba.json",
+    "markdown": "fr/jurisdictions/manitoba.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/manitoba",
+    "title": "Produits menstruels — Manitoba | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/new-brunswick": {
+    "json": "fr/jurisdictions/new-brunswick.json",
+    "markdown": "fr/jurisdictions/new-brunswick.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/new-brunswick",
+    "title": "Produits menstruels — Nouveau-Brunswick | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/newfoundland-labrador": {
+    "json": "fr/jurisdictions/newfoundland-labrador.json",
+    "markdown": "fr/jurisdictions/newfoundland-labrador.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/newfoundland-labrador",
+    "title": "Produits menstruels — Terre-Neuve-et-Labrador | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/northwest-territories": {
+    "json": "fr/jurisdictions/northwest-territories.json",
+    "markdown": "fr/jurisdictions/northwest-territories.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/northwest-territories",
+    "title": "Produits menstruels — Territoires du Nord-Ouest | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/nova-scotia": {
+    "json": "fr/jurisdictions/nova-scotia.json",
+    "markdown": "fr/jurisdictions/nova-scotia.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/nova-scotia",
+    "title": "Produits menstruels — Nouvelle-Écosse | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/nunavut": {
+    "json": "fr/jurisdictions/nunavut.json",
+    "markdown": "fr/jurisdictions/nunavut.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/nunavut",
+    "title": "Produits menstruels — Nunavut | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/ontario": {
+    "json": "fr/jurisdictions/ontario.json",
+    "markdown": "fr/jurisdictions/ontario.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/ontario",
+    "title": "Produits menstruels — Ontario | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/prince-edward-island": {
+    "json": "fr/jurisdictions/prince-edward-island.json",
+    "markdown": "fr/jurisdictions/prince-edward-island.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/prince-edward-island",
+    "title": "Produits menstruels — Île-du-Prince-Édouard | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/quebec": {
+    "json": "fr/jurisdictions/quebec.json",
+    "markdown": "fr/jurisdictions/quebec.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/quebec",
+    "title": "Produits menstruels — Québec | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/saskatchewan": {
+    "json": "fr/jurisdictions/saskatchewan.json",
+    "markdown": "fr/jurisdictions/saskatchewan.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/saskatchewan",
+    "title": "Produits menstruels — Saskatchewan | Tampons.ca"
+  },
+  "/fr/lois-equite-menstruelle/yukon": {
+    "json": "fr/jurisdictions/yukon.json",
+    "markdown": "fr/jurisdictions/yukon.md",
+    "category": "jurisdictions",
+    "language": "fr-CA",
+    "translation": "/menstrual-equity-laws/yukon",
+    "title": "Produits menstruels — Yukon | Tampons.ca"
+  },
+  "/fr/notre-approvisionnement": {
+    "json": "fr/company/notre-approvisionnement.json",
+    "markdown": "fr/company/notre-approvisionnement.md",
+    "category": "company",
+    "language": "fr-CA",
+    "translation": "/how-we-supply",
+    "title": "Notre approvisionnement | Tampons.ca"
+  },
+  "/fr/produits": {
+    "json": "fr/directories/produits.json",
+    "markdown": "fr/directories/produits.md",
+    "category": "directories",
+    "language": "fr-CA",
+    "translation": "/products",
+    "title": "Équipement et produits | Tampons.ca"
+  },
+  "/fr/produits/dispenser-units": {
+    "json": "fr/products/dispenser-units.json",
+    "markdown": "fr/products/dispenser-units.md",
+    "category": "products",
+    "language": "fr-CA",
+    "translation": "/products/dispenser-units",
+    "title": "Unités de distribution | Tampons.ca"
+  },
+  "/fr/produits/disposal-bins": {
+    "json": "fr/products/disposal-bins.json",
+    "markdown": "fr/products/disposal-bins.md",
+    "category": "products",
+    "language": "fr-CA",
+    "translation": "/products/disposal-bins",
+    "title": "Contenants d'élimination | Tampons.ca"
+  },
+  "/fr/produits/organic-cotton": {
+    "json": "fr/products/organic-cotton.json",
+    "markdown": "fr/products/organic-cotton.md",
+    "category": "products",
+    "language": "fr-CA",
+    "translation": "/products/organic-cotton",
+    "title": "Produits en coton biologique | Tampons.ca"
+  },
+  "/fr/produits/pads-liners": {
+    "json": "fr/products/pads-liners.json",
+    "markdown": "fr/products/pads-liners.md",
+    "category": "products",
+    "language": "fr-CA",
+    "translation": "/products/pads-liners",
+    "title": "Serviettes et protège-dessous | Tampons.ca"
+  },
+  "/fr/produits/tampons": {
+    "json": "fr/products/tampons.json",
+    "markdown": "fr/products/tampons.md",
+    "category": "products",
+    "language": "fr-CA",
+    "translation": "/products/tampons",
+    "title": "Tampons en vrac | Tampons.ca"
+  },
+  "/fr/services": {
+    "json": "fr/directories/services.json",
+    "markdown": "fr/directories/services.md",
+    "category": "directories",
+    "language": "fr-CA",
+    "translation": "/services",
+    "title": "Services | Tampons.ca"
+  },
+  "/fr/services/bulk-feminine-hygiene-supply": {
+    "json": "fr/services/bulk-feminine-hygiene-supply.json",
+    "markdown": "fr/services/bulk-feminine-hygiene-supply.md",
+    "category": "services",
+    "language": "fr-CA",
+    "translation": "/services/bulk-feminine-hygiene-supply",
+    "title": "Approvisionnement en vrac | Tampons.ca"
+  },
+  "/fr/services/feminine-hygiene-dispensers": {
+    "json": "fr/services/feminine-hygiene-dispensers.json",
+    "markdown": "fr/services/feminine-hygiene-dispensers.md",
+    "category": "services",
+    "language": "fr-CA",
+    "translation": "/services/feminine-hygiene-dispensers",
+    "title": "Distributrices d'hygiène féminine | Tampons.ca"
+  },
+  "/fr/services/sanitary-disposal-service": {
+    "json": "fr/services/sanitary-disposal-service.json",
+    "markdown": "fr/services/sanitary-disposal-service.md",
+    "category": "services",
+    "language": "fr-CA",
+    "translation": "/services/sanitary-disposal-service",
+    "title": "Service d'élimination hygiénique | Tampons.ca"
+  },
+  "/fr/services/washroom-restocking": {
+    "json": "fr/services/washroom-restocking.json",
+    "markdown": "fr/services/washroom-restocking.md",
+    "category": "services",
+    "language": "fr-CA",
+    "translation": "/services/washroom-restocking",
+    "title": "Réapprovisionnement des salles de bains | Tampons.ca"
+  },
+  "/fr/services/workplace-menstrual-program": {
+    "json": "fr/services/workplace-menstrual-program.json",
+    "markdown": "fr/services/workplace-menstrual-program.md",
+    "category": "services",
+    "language": "fr-CA",
+    "translation": "/services/workplace-menstrual-program",
+    "title": "Programme menstruel en milieu de travail | Tampons.ca"
+  },
+  "/fr/zones-desservies": {
+    "json": "fr/directories/zones-desservies.json",
+    "markdown": "fr/directories/zones-desservies.md",
+    "category": "directories",
+    "language": "fr-CA",
+    "translation": "/service-areas",
+    "title": "Zones desservies — 25 régions métropolitaines | Tampons.ca"
+  },
+  "/fr/zones-desservies/barrie": {
+    "json": "fr/cities/barrie.json",
+    "markdown": "fr/cities/barrie.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/barrie",
+    "title": "Service de salles de bains — Barrie | Tampons.ca"
+  },
+  "/fr/zones-desservies/calgary": {
+    "json": "fr/cities/calgary.json",
+    "markdown": "fr/cities/calgary.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/calgary",
+    "title": "Service de salles de bains — Calgary | Tampons.ca"
+  },
+  "/fr/zones-desservies/edmonton": {
+    "json": "fr/cities/edmonton.json",
+    "markdown": "fr/cities/edmonton.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/edmonton",
+    "title": "Service de salles de bains — Edmonton | Tampons.ca"
+  },
+  "/fr/zones-desservies/guelph": {
+    "json": "fr/cities/guelph.json",
+    "markdown": "fr/cities/guelph.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/guelph",
+    "title": "Service de salles de bains — Guelph | Tampons.ca"
+  },
+  "/fr/zones-desservies/halifax": {
+    "json": "fr/cities/halifax.json",
+    "markdown": "fr/cities/halifax.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/halifax",
+    "title": "Service de salles de bains — Halifax | Tampons.ca"
+  },
+  "/fr/zones-desservies/hamilton": {
+    "json": "fr/cities/hamilton.json",
+    "markdown": "fr/cities/hamilton.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/hamilton",
+    "title": "Service de salles de bains — Hamilton | Tampons.ca"
+  },
+  "/fr/zones-desservies/kelowna": {
+    "json": "fr/cities/kelowna.json",
+    "markdown": "fr/cities/kelowna.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/kelowna",
+    "title": "Service de salles de bains — Kelowna | Tampons.ca"
+  },
+  "/fr/zones-desservies/kingston": {
+    "json": "fr/cities/kingston.json",
+    "markdown": "fr/cities/kingston.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/kingston",
+    "title": "Service de salles de bains — Kingston | Tampons.ca"
+  },
+  "/fr/zones-desservies/kitchener-waterloo": {
+    "json": "fr/cities/kitchener-waterloo.json",
+    "markdown": "fr/cities/kitchener-waterloo.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/kitchener-waterloo",
+    "title": "Service de salles de bains — Kitchener-Waterloo | Tampons.ca"
+  },
+  "/fr/zones-desservies/london": {
+    "json": "fr/cities/london.json",
+    "markdown": "fr/cities/london.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/london",
+    "title": "Service de salles de bains — London | Tampons.ca"
+  },
+  "/fr/zones-desservies/montreal": {
+    "json": "fr/cities/montreal.json",
+    "markdown": "fr/cities/montreal.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/montreal",
+    "title": "Service de salles de bains — Montréal | Tampons.ca"
+  },
+  "/fr/zones-desservies/oshawa": {
+    "json": "fr/cities/oshawa.json",
+    "markdown": "fr/cities/oshawa.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/oshawa",
+    "title": "Service de salles de bains — Oshawa | Tampons.ca"
+  },
+  "/fr/zones-desservies/ottawa": {
+    "json": "fr/cities/ottawa.json",
+    "markdown": "fr/cities/ottawa.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/ottawa",
+    "title": "Service de salles de bains — Ottawa | Tampons.ca"
+  },
+  "/fr/zones-desservies/quebec-city": {
+    "json": "fr/cities/quebec-city.json",
+    "markdown": "fr/cities/quebec-city.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/quebec-city",
+    "title": "Service de salles de bains — Ville de Québec | Tampons.ca"
+  },
+  "/fr/zones-desservies/regina": {
+    "json": "fr/cities/regina.json",
+    "markdown": "fr/cities/regina.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/regina",
+    "title": "Service de salles de bains — Regina | Tampons.ca"
+  },
+  "/fr/zones-desservies/saskatoon": {
+    "json": "fr/cities/saskatoon.json",
+    "markdown": "fr/cities/saskatoon.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/saskatoon",
+    "title": "Service de salles de bains — Saskatoon | Tampons.ca"
+  },
+  "/fr/zones-desservies/sherbrooke": {
+    "json": "fr/cities/sherbrooke.json",
+    "markdown": "fr/cities/sherbrooke.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/sherbrooke",
+    "title": "Service de salles de bains — Sherbrooke | Tampons.ca"
+  },
+  "/fr/zones-desservies/st-catharines-niagara": {
+    "json": "fr/cities/st-catharines-niagara.json",
+    "markdown": "fr/cities/st-catharines-niagara.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/st-catharines-niagara",
+    "title": "Service de salles de bains — St. Catharines-Niagara | Tampons.ca"
+  },
+  "/fr/zones-desservies/st-johns": {
+    "json": "fr/cities/st-johns.json",
+    "markdown": "fr/cities/st-johns.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/st-johns",
+    "title": "Service de salles de bains — St. John's | Tampons.ca"
+  },
+  "/fr/zones-desservies/toronto": {
+    "json": "fr/cities/toronto.json",
+    "markdown": "fr/cities/toronto.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/toronto",
+    "title": "Service de salles de bains — Toronto | Tampons.ca"
+  },
+  "/fr/zones-desservies/trois-rivieres": {
+    "json": "fr/cities/trois-rivieres.json",
+    "markdown": "fr/cities/trois-rivieres.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/trois-rivieres",
+    "title": "Service de salles de bains — Trois-Rivières | Tampons.ca"
+  },
+  "/fr/zones-desservies/vancouver": {
+    "json": "fr/cities/vancouver.json",
+    "markdown": "fr/cities/vancouver.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/vancouver",
+    "title": "Service de salles de bains — Vancouver | Tampons.ca"
+  },
+  "/fr/zones-desservies/victoria": {
+    "json": "fr/cities/victoria.json",
+    "markdown": "fr/cities/victoria.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/victoria",
+    "title": "Service de salles de bains — Victoria | Tampons.ca"
+  },
+  "/fr/zones-desservies/windsor": {
+    "json": "fr/cities/windsor.json",
+    "markdown": "fr/cities/windsor.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/windsor",
+    "title": "Service de salles de bains — Windsor | Tampons.ca"
+  },
+  "/fr/zones-desservies/winnipeg": {
+    "json": "fr/cities/winnipeg.json",
+    "markdown": "fr/cities/winnipeg.md",
+    "category": "cities",
+    "language": "fr-CA",
+    "translation": "/service-areas/winnipeg",
+    "title": "Service de salles de bains — Winnipeg | Tampons.ca"
+  },
+  "/get-a-quote": {
+    "json": "en/quote/get-a-quote.json",
+    "markdown": "en/quote/get-a-quote.md",
+    "category": "quote",
+    "language": "en-CA",
+    "translation": "/fr/demander-une-soumission",
+    "title": "Get a quote — feminine-care supply & washroom service | Tampons.ca"
+  },
+  "/guides": {
+    "json": "en/directories/guides.json",
+    "markdown": "en/directories/guides.md",
+    "category": "directories",
+    "language": "en-CA",
+    "translation": "/fr/guides",
+    "title": "Guides | Tampons.ca"
+  },
+  "/guides/choosing-feminine-hygiene-dispensers": {
+    "json": "en/guides/choosing-feminine-hygiene-dispensers.json",
+    "markdown": "en/guides/choosing-feminine-hygiene-dispensers.md",
+    "category": "guides",
+    "language": "en-CA",
+    "translation": "/fr/guides/choosing-feminine-hygiene-dispensers",
+    "title": "Choosing feminine hygiene dispensers | Tampons.ca"
+  },
+  "/guides/how-sanitary-disposal-service-works": {
+    "json": "en/guides/how-sanitary-disposal-service-works.json",
+    "markdown": "en/guides/how-sanitary-disposal-service-works.md",
+    "category": "guides",
+    "language": "en-CA",
+    "translation": "/fr/guides/how-sanitary-disposal-service-works",
+    "title": "How sanitary disposal service works | Tampons.ca"
+  },
+  "/guides/sanitary-waste-disposal-guide": {
+    "json": "en/guides/sanitary-waste-disposal-guide.json",
+    "markdown": "en/guides/sanitary-waste-disposal-guide.md",
+    "category": "guides",
+    "language": "en-CA",
+    "translation": "/fr/guides/sanitary-waste-disposal-guide",
+    "title": "The sanitary waste disposal guide | Tampons.ca"
+  },
+  "/how-it-works": {
+    "json": "en/company/how-it-works.json",
+    "markdown": "en/company/how-it-works.md",
+    "category": "company",
+    "language": "en-CA",
+    "translation": "/fr/comment-ca-fonctionne",
+    "title": "How it works | Tampons.ca"
+  },
+  "/how-we-supply": {
+    "json": "en/company/how-we-supply.json",
+    "markdown": "en/company/how-we-supply.md",
+    "category": "company",
+    "language": "en-CA",
+    "translation": "/fr/notre-approvisionnement",
+    "title": "How we supply | Tampons.ca"
+  },
+  "/industries": {
+    "json": "en/directories/industries.json",
+    "markdown": "en/directories/industries.md",
+    "category": "directories",
+    "language": "en-CA",
+    "translation": "/fr/industries",
+    "title": "Industries | Tampons.ca"
+  },
+  "/industries/government-institutional": {
+    "json": "en/industries/government-institutional.json",
+    "markdown": "en/industries/government-institutional.md",
+    "category": "industries",
+    "language": "en-CA",
+    "translation": "/fr/industries/government-institutional",
+    "title": "Feminine care — Government & Institutional | Tampons.ca"
+  },
+  "/industries/gyms-fitness": {
+    "json": "en/industries/gyms-fitness.json",
+    "markdown": "en/industries/gyms-fitness.md",
+    "category": "industries",
+    "language": "en-CA",
+    "translation": "/fr/industries/gyms-fitness",
+    "title": "Feminine care — Gyms & Fitness | Tampons.ca"
+  },
+  "/industries/healthcare": {
+    "json": "en/industries/healthcare.json",
+    "markdown": "en/industries/healthcare.md",
+    "category": "industries",
+    "language": "en-CA",
+    "translation": "/fr/industries/healthcare",
+    "title": "Feminine care — Healthcare & Clinics | Tampons.ca"
+  },
+  "/industries/hospitality": {
+    "json": "en/industries/hospitality.json",
+    "markdown": "en/industries/hospitality.md",
+    "category": "industries",
+    "language": "en-CA",
+    "translation": "/fr/industries/hospitality",
+    "title": "Feminine care — Hotels & Hospitality | Tampons.ca"
+  },
+  "/industries/offices": {
+    "json": "en/industries/offices.json",
+    "markdown": "en/industries/offices.md",
+    "category": "industries",
+    "language": "en-CA",
+    "translation": "/fr/industries/offices",
+    "title": "Feminine care — Offices | Tampons.ca"
+  },
+  "/industries/property-management": {
+    "json": "en/industries/property-management.json",
+    "markdown": "en/industries/property-management.md",
+    "category": "industries",
+    "language": "en-CA",
+    "translation": "/fr/industries/property-management",
+    "title": "Feminine care — Property Management | Tampons.ca"
+  },
+  "/industries/schools": {
+    "json": "en/industries/schools.json",
+    "markdown": "en/industries/schools.md",
+    "category": "industries",
+    "language": "en-CA",
+    "translation": "/fr/industries/schools",
+    "title": "Feminine care — Schools (K-12) | Tampons.ca"
+  },
+  "/industries/universities-colleges": {
+    "json": "en/industries/universities-colleges.json",
+    "markdown": "en/industries/universities-colleges.md",
+    "category": "industries",
+    "language": "en-CA",
+    "translation": "/fr/industries/universities-colleges",
+    "title": "Feminine care — Universities & Colleges | Tampons.ca"
+  },
+  "/menstrual-equity-laws": {
+    "json": "en/directories/menstrual-equity-laws.json",
+    "markdown": "en/directories/menstrual-equity-laws.md",
+    "category": "directories",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle",
+    "title": "Menstrual equity laws by province | Tampons.ca"
+  },
+  "/menstrual-equity-laws/alberta": {
+    "json": "en/jurisdictions/alberta.json",
+    "markdown": "en/jurisdictions/alberta.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/alberta",
+    "title": "Menstrual product rules — Alberta | Tampons.ca"
+  },
+  "/menstrual-equity-laws/british-columbia": {
+    "json": "en/jurisdictions/british-columbia.json",
+    "markdown": "en/jurisdictions/british-columbia.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/british-columbia",
+    "title": "Menstrual product rules — British Columbia | Tampons.ca"
+  },
+  "/menstrual-equity-laws/manitoba": {
+    "json": "en/jurisdictions/manitoba.json",
+    "markdown": "en/jurisdictions/manitoba.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/manitoba",
+    "title": "Menstrual product rules — Manitoba | Tampons.ca"
+  },
+  "/menstrual-equity-laws/new-brunswick": {
+    "json": "en/jurisdictions/new-brunswick.json",
+    "markdown": "en/jurisdictions/new-brunswick.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/new-brunswick",
+    "title": "Menstrual product rules — New Brunswick | Tampons.ca"
+  },
+  "/menstrual-equity-laws/newfoundland-labrador": {
+    "json": "en/jurisdictions/newfoundland-labrador.json",
+    "markdown": "en/jurisdictions/newfoundland-labrador.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/newfoundland-labrador",
+    "title": "Menstrual product rules — Newfoundland and Labrador | Tampons.ca"
+  },
+  "/menstrual-equity-laws/northwest-territories": {
+    "json": "en/jurisdictions/northwest-territories.json",
+    "markdown": "en/jurisdictions/northwest-territories.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/northwest-territories",
+    "title": "Menstrual product rules — Northwest Territories | Tampons.ca"
+  },
+  "/menstrual-equity-laws/nova-scotia": {
+    "json": "en/jurisdictions/nova-scotia.json",
+    "markdown": "en/jurisdictions/nova-scotia.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/nova-scotia",
+    "title": "Menstrual product rules — Nova Scotia | Tampons.ca"
+  },
+  "/menstrual-equity-laws/nunavut": {
+    "json": "en/jurisdictions/nunavut.json",
+    "markdown": "en/jurisdictions/nunavut.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/nunavut",
+    "title": "Menstrual product rules — Nunavut | Tampons.ca"
+  },
+  "/menstrual-equity-laws/ontario": {
+    "json": "en/jurisdictions/ontario.json",
+    "markdown": "en/jurisdictions/ontario.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/ontario",
+    "title": "Menstrual product rules — Ontario | Tampons.ca"
+  },
+  "/menstrual-equity-laws/prince-edward-island": {
+    "json": "en/jurisdictions/prince-edward-island.json",
+    "markdown": "en/jurisdictions/prince-edward-island.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/prince-edward-island",
+    "title": "Menstrual product rules — Prince Edward Island | Tampons.ca"
+  },
+  "/menstrual-equity-laws/quebec": {
+    "json": "en/jurisdictions/quebec.json",
+    "markdown": "en/jurisdictions/quebec.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/quebec",
+    "title": "Menstrual product rules — Quebec | Tampons.ca"
+  },
+  "/menstrual-equity-laws/saskatchewan": {
+    "json": "en/jurisdictions/saskatchewan.json",
+    "markdown": "en/jurisdictions/saskatchewan.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/saskatchewan",
+    "title": "Menstrual product rules — Saskatchewan | Tampons.ca"
+  },
+  "/menstrual-equity-laws/yukon": {
+    "json": "en/jurisdictions/yukon.json",
+    "markdown": "en/jurisdictions/yukon.md",
+    "category": "jurisdictions",
+    "language": "en-CA",
+    "translation": "/fr/lois-equite-menstruelle/yukon",
+    "title": "Menstrual product rules — Yukon | Tampons.ca"
+  },
+  "/privacy": {
+    "json": "en/legal/privacy.json",
+    "markdown": "en/legal/privacy.md",
+    "category": "legal",
+    "language": "en-CA",
+    "translation": "/fr/confidentialite",
+    "title": "Privacy policy | Tampons.ca"
+  },
+  "/products": {
+    "json": "en/directories/products.json",
+    "markdown": "en/directories/products.md",
+    "category": "directories",
+    "language": "en-CA",
+    "translation": "/fr/produits",
+    "title": "Equipment & products | Tampons.ca"
+  },
+  "/products/dispenser-units": {
+    "json": "en/products/dispenser-units.json",
+    "markdown": "en/products/dispenser-units.md",
+    "category": "products",
+    "language": "en-CA",
+    "translation": "/fr/produits/dispenser-units",
+    "title": "Dispenser units — facility equipment | Tampons.ca"
+  },
+  "/products/disposal-bins": {
+    "json": "en/products/disposal-bins.json",
+    "markdown": "en/products/disposal-bins.md",
+    "category": "products",
+    "language": "en-CA",
+    "translation": "/fr/produits/disposal-bins",
+    "title": "Disposal bins — facility equipment | Tampons.ca"
+  },
+  "/products/organic-cotton": {
+    "json": "en/products/organic-cotton.json",
+    "markdown": "en/products/organic-cotton.md",
+    "category": "products",
+    "language": "en-CA",
+    "translation": "/fr/produits/organic-cotton",
+    "title": "Organic cotton products — facility equipment | Tampons.ca"
+  },
+  "/products/pads-liners": {
+    "json": "en/products/pads-liners.json",
+    "markdown": "en/products/pads-liners.md",
+    "category": "products",
+    "language": "en-CA",
+    "translation": "/fr/produits/pads-liners",
+    "title": "Pads & liners — facility equipment | Tampons.ca"
+  },
+  "/products/tampons": {
+    "json": "en/products/tampons.json",
+    "markdown": "en/products/tampons.md",
+    "category": "products",
+    "language": "en-CA",
+    "translation": "/fr/produits/tampons",
+    "title": "Bulk tampons — facility equipment | Tampons.ca"
+  },
+  "/service-areas": {
+    "json": "en/directories/service-areas.json",
+    "markdown": "en/directories/service-areas.md",
+    "category": "directories",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies",
+    "title": "Service areas — route service in 25 Canadian metros | Tampons.ca"
+  },
+  "/service-areas/barrie": {
+    "json": "en/cities/barrie.json",
+    "markdown": "en/cities/barrie.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/barrie",
+    "title": "Washroom service in Barrie | Tampons.ca"
+  },
+  "/service-areas/calgary": {
+    "json": "en/cities/calgary.json",
+    "markdown": "en/cities/calgary.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/calgary",
+    "title": "Washroom service in Calgary | Tampons.ca"
+  },
+  "/service-areas/edmonton": {
+    "json": "en/cities/edmonton.json",
+    "markdown": "en/cities/edmonton.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/edmonton",
+    "title": "Washroom service in Edmonton | Tampons.ca"
+  },
+  "/service-areas/guelph": {
+    "json": "en/cities/guelph.json",
+    "markdown": "en/cities/guelph.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/guelph",
+    "title": "Washroom service in Guelph | Tampons.ca"
+  },
+  "/service-areas/halifax": {
+    "json": "en/cities/halifax.json",
+    "markdown": "en/cities/halifax.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/halifax",
+    "title": "Washroom service in Halifax | Tampons.ca"
+  },
+  "/service-areas/hamilton": {
+    "json": "en/cities/hamilton.json",
+    "markdown": "en/cities/hamilton.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/hamilton",
+    "title": "Washroom service in Hamilton | Tampons.ca"
+  },
+  "/service-areas/kelowna": {
+    "json": "en/cities/kelowna.json",
+    "markdown": "en/cities/kelowna.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/kelowna",
+    "title": "Washroom service in Kelowna | Tampons.ca"
+  },
+  "/service-areas/kingston": {
+    "json": "en/cities/kingston.json",
+    "markdown": "en/cities/kingston.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/kingston",
+    "title": "Washroom service in Kingston | Tampons.ca"
+  },
+  "/service-areas/kitchener-waterloo": {
+    "json": "en/cities/kitchener-waterloo.json",
+    "markdown": "en/cities/kitchener-waterloo.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/kitchener-waterloo",
+    "title": "Washroom service in Kitchener-Waterloo | Tampons.ca"
+  },
+  "/service-areas/london": {
+    "json": "en/cities/london.json",
+    "markdown": "en/cities/london.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/london",
+    "title": "Washroom service in London | Tampons.ca"
+  },
+  "/service-areas/montreal": {
+    "json": "en/cities/montreal.json",
+    "markdown": "en/cities/montreal.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/montreal",
+    "title": "Washroom service in Montreal | Tampons.ca"
+  },
+  "/service-areas/oshawa": {
+    "json": "en/cities/oshawa.json",
+    "markdown": "en/cities/oshawa.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/oshawa",
+    "title": "Washroom service in Oshawa | Tampons.ca"
+  },
+  "/service-areas/ottawa": {
+    "json": "en/cities/ottawa.json",
+    "markdown": "en/cities/ottawa.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/ottawa",
+    "title": "Washroom service in Ottawa | Tampons.ca"
+  },
+  "/service-areas/quebec-city": {
+    "json": "en/cities/quebec-city.json",
+    "markdown": "en/cities/quebec-city.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/quebec-city",
+    "title": "Washroom service in Quebec City | Tampons.ca"
+  },
+  "/service-areas/regina": {
+    "json": "en/cities/regina.json",
+    "markdown": "en/cities/regina.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/regina",
+    "title": "Washroom service in Regina | Tampons.ca"
+  },
+  "/service-areas/saskatoon": {
+    "json": "en/cities/saskatoon.json",
+    "markdown": "en/cities/saskatoon.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/saskatoon",
+    "title": "Washroom service in Saskatoon | Tampons.ca"
+  },
+  "/service-areas/sherbrooke": {
+    "json": "en/cities/sherbrooke.json",
+    "markdown": "en/cities/sherbrooke.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/sherbrooke",
+    "title": "Washroom service in Sherbrooke | Tampons.ca"
+  },
+  "/service-areas/st-catharines-niagara": {
+    "json": "en/cities/st-catharines-niagara.json",
+    "markdown": "en/cities/st-catharines-niagara.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/st-catharines-niagara",
+    "title": "Washroom service in St. Catharines-Niagara | Tampons.ca"
+  },
+  "/service-areas/st-johns": {
+    "json": "en/cities/st-johns.json",
+    "markdown": "en/cities/st-johns.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/st-johns",
+    "title": "Washroom service in St. John's | Tampons.ca"
+  },
+  "/service-areas/toronto": {
+    "json": "en/cities/toronto.json",
+    "markdown": "en/cities/toronto.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/toronto",
+    "title": "Washroom service in Toronto | Tampons.ca"
+  },
+  "/service-areas/trois-rivieres": {
+    "json": "en/cities/trois-rivieres.json",
+    "markdown": "en/cities/trois-rivieres.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/trois-rivieres",
+    "title": "Washroom service in Trois-Rivières | Tampons.ca"
+  },
+  "/service-areas/vancouver": {
+    "json": "en/cities/vancouver.json",
+    "markdown": "en/cities/vancouver.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/vancouver",
+    "title": "Washroom service in Vancouver | Tampons.ca"
+  },
+  "/service-areas/victoria": {
+    "json": "en/cities/victoria.json",
+    "markdown": "en/cities/victoria.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/victoria",
+    "title": "Washroom service in Victoria | Tampons.ca"
+  },
+  "/service-areas/windsor": {
+    "json": "en/cities/windsor.json",
+    "markdown": "en/cities/windsor.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/windsor",
+    "title": "Washroom service in Windsor | Tampons.ca"
+  },
+  "/service-areas/winnipeg": {
+    "json": "en/cities/winnipeg.json",
+    "markdown": "en/cities/winnipeg.md",
+    "category": "cities",
+    "language": "en-CA",
+    "translation": "/fr/zones-desservies/winnipeg",
+    "title": "Washroom service in Winnipeg | Tampons.ca"
+  },
+  "/services": {
+    "json": "en/directories/services.json",
+    "markdown": "en/directories/services.md",
+    "category": "directories",
+    "language": "en-CA",
+    "translation": "/fr/services",
+    "title": "Services | Tampons.ca"
+  },
+  "/services/bulk-feminine-hygiene-supply": {
+    "json": "en/services/bulk-feminine-hygiene-supply.json",
+    "markdown": "en/services/bulk-feminine-hygiene-supply.md",
+    "category": "services",
+    "language": "en-CA",
+    "translation": "/fr/services/bulk-feminine-hygiene-supply",
+    "title": "Bulk feminine hygiene supply | Tampons.ca"
+  },
+  "/services/feminine-hygiene-dispensers": {
+    "json": "en/services/feminine-hygiene-dispensers.json",
+    "markdown": "en/services/feminine-hygiene-dispensers.md",
+    "category": "services",
+    "language": "en-CA",
+    "translation": "/fr/services/feminine-hygiene-dispensers",
+    "title": "Feminine hygiene dispensers | Tampons.ca"
+  },
+  "/services/sanitary-disposal-service": {
+    "json": "en/services/sanitary-disposal-service.json",
+    "markdown": "en/services/sanitary-disposal-service.md",
+    "category": "services",
+    "language": "en-CA",
+    "translation": "/fr/services/sanitary-disposal-service",
+    "title": "Sanitary disposal service | Tampons.ca"
+  },
+  "/services/washroom-restocking": {
+    "json": "en/services/washroom-restocking.json",
+    "markdown": "en/services/washroom-restocking.md",
+    "category": "services",
+    "language": "en-CA",
+    "translation": "/fr/services/washroom-restocking",
+    "title": "Washroom restocking | Tampons.ca"
+  },
+  "/services/workplace-menstrual-program": {
+    "json": "en/services/workplace-menstrual-program.json",
+    "markdown": "en/services/workplace-menstrual-program.md",
+    "category": "services",
+    "language": "en-CA",
+    "translation": "/fr/services/workplace-menstrual-program",
+    "title": "Workplace menstrual program | Tampons.ca"
+  },
+  "/terms": {
+    "json": "en/legal/terms.json",
+    "markdown": "en/legal/terms.md",
+    "category": "legal",
+    "language": "en-CA",
+    "translation": "/fr/conditions",
+    "title": "Terms of service | Tampons.ca"
+  }
+}

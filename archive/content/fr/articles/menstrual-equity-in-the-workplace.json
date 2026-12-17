@@ -1,0 +1,1551 @@
+{
+  "path": "/fr/blogue/menstrual-equity-in-the-workplace",
+  "url": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace",
+  "language": "fr-CA",
+  "category": "articles",
+  "source": "archive/original/fr/blogue/menstrual-equity-in-the-workplace/index.html",
+  "source_sha256": "e0419317e20787fc7aee608c428e97fa0a0cb1e23e62e8c31db586a0764a8e1c",
+  "title": "L'équité menstruelle au travail : analyse d'affaires | Tampons.ca",
+  "description": "Au-delà de la conformité : ce que la gratuité coûte réellement, et ce qu'elle rapporte.",
+  "robots": "index, follow",
+  "canonical": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace",
+  "alternates": {
+    "en-CA": "https://tampons.ca/blog/menstrual-equity-in-the-workplace",
+    "fr-CA": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace",
+    "x-default": "https://tampons.ca/blog/menstrual-equity-in-the-workplace"
+  },
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "next-size-adjust",
+      "content": ""
+    },
+    {
+      "name": "description",
+      "content": "Au-delà de la conformité : ce que la gratuité coûte réellement, et ce qu'elle rapporte."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "googlebot",
+      "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+    },
+    {
+      "property": "og:title",
+      "content": "L'équité menstruelle au travail : analyse d'affaires | Tampons.ca"
+    },
+    {
+      "property": "og:description",
+      "content": "Au-delà de la conformité : ce que la gratuité coûte réellement, et ce qu'elle rapporte."
+    },
+    {
+      "property": "og:url",
+      "content": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Tampons.ca"
+    },
+    {
+      "property": "og:locale",
+      "content": "fr_CA"
+    },
+    {
+      "property": "og:image",
+      "content": "https://tampons.ca/og.png"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "L'équité menstruelle au travail : analyse d'affaires | Tampons.ca"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Au-delà de la conformité : ce que la gratuité coûte réellement, et ce qu'elle rapporte."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://tampons.ca/og.png"
+    }
+  ],
+  "link_tags": [
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/051742360c26797e-s.p.102b7f24.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "preload",
+      "href": "/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2",
+      "as": "font",
+      "crossorigin": "",
+      "type": "font/woff2"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "/_next/static/chunks/49dc78357289ed7b.css",
+      "data-precedence": "next"
+    },
+    {
+      "rel": "preload",
+      "as": "script",
+      "fetchpriority": "low",
+      "href": "/_next/static/chunks/87a97232998abe09.js"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "en-CA",
+      "href": "https://tampons.ca/blog/menstrual-equity-in-the-workplace"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "fr-CA",
+      "href": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace"
+    },
+    {
+      "rel": "alternate",
+      "hreflang": "x-default",
+      "href": "https://tampons.ca/blog/menstrual-equity-in-the-workplace"
+    },
+    {
+      "rel": "icon",
+      "href": "/favicon.ico",
+      "sizes": "any"
+    },
+    {
+      "rel": "icon",
+      "href": "/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "/apple-touch-icon.png"
+    }
+  ],
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca",
+      "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "knowsLanguage": [
+        "en-CA",
+        "fr-CA"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Approvisionnement et service d'hygiène féminine pour installations",
+      "provider": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Facility managers, property managers, procurement"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "BlogPosting",
+        "Article"
+      ],
+      "headline": "L'équité menstruelle au travail : analyse d'affaires",
+      "description": "Au-delà de la conformité : ce que la gratuité coûte réellement, et ce qu'elle rapporte.",
+      "datePublished": "2026-04-24",
+      "dateModified": "2026-04-24",
+      "inLanguage": "fr-CA",
+      "articleSection": "Conformité",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Tampons.ca",
+        "url": "https://tampons.ca"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://tampons.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blogue",
+          "item": "https://tampons.ca/fr/blogue"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "L'équité menstruelle au travail : analyse d'affaires",
+          "item": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment justifier le poste budgétaire à la direction ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Présentez l'arithmétique : le produit coûte 1 à 3 $ par employé par année, sous presque tout autre avantage, tout en touchant l'expérience quotidienne de la moitié de l'effectif. Ajoutez la direction réglementaire : le fédéral l'exige déjà, les provinces suivent, et l'adoption précoce coûte moins qu'une mise à niveau sous échéance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il des produits dans les salles de bains des hommes aussi ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La norme fédérale répond : chaque cabinet, peu importe l'indication sur la porte. Les employés trans et non binaires utilisent toutes les salles de l'immeuble, et les salles individuelles servent tout le monde. La couverture par salle, sans hypothèse sur qui y entre, est à la fois la lecture conforme et la plus simple à exploiter."
+          }
+        }
+      ]
+    }
+  ],
+  "schema_types": [
+    "Organization",
+    "Service",
+    "BlogPosting",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "L'équité menstruelle au travail : analyse d'affaires",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Points clés",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "L'argumentaire d'affaires, sans exagération",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Ce qu'un programme crédible comprend",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Déployer sans maladresse",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Ce que montrent les données de vrais programmes",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Questions fréquentes",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Dites-nous combien de salles de bains. On s'occupe du reste.",
+      "id": ""
+    }
+  ],
+  "anchors": [
+    {
+      "region": "outside",
+      "text": "Skip to content",
+      "href": "#main",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/menstrual-equity-in-the-workplace",
+      "query": "",
+      "fragment": "main"
+    },
+    {
+      "region": "header",
+      "text": "Tampons.ca",
+      "href": "/fr",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les services",
+      "href": "/fr/services",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Distributrices et installation",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tout l'équipement",
+      "href": "/fr/produits",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Unités distributrices",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Contenants d'élimination",
+      "href": "/fr/produits/disposal-bins",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/disposal-bins",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Produits en vrac",
+      "href": "/fr/produits/tampons",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/tampons",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les secteurs",
+      "href": "/fr/industries",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Bureaux",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Écoles",
+      "href": "/fr/industries/schools",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/schools",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Santé",
+      "href": "/fr/industries/healthcare",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/healthcare",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Gestion immobilière",
+      "href": "/fr/industries/property-management",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/property-management",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Toronto et la RGT",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ottawa",
+      "href": "/fr/zones-desservies/ottawa",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/ottawa",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Vancouver",
+      "href": "/fr/zones-desservies/vancouver",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/vancouver",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Provinces et territoires",
+      "href": "/fr/lois-equite-menstruelle",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Ontario",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Québec",
+      "href": "/fr/lois-equite-menstruelle/quebec",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/quebec",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Colombie-Britannique",
+      "href": "/fr/lois-equite-menstruelle/british-columbia",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/british-columbia",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Tous les guides",
+      "href": "/fr/guides",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Guide d'élimination hygiénique",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Fonctionnement du service",
+      "href": "/fr/guides/how-sanitary-disposal-service-works",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/how-sanitary-disposal-service-works",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Choisir une distributrice",
+      "href": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/choosing-feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "EN",
+      "href": "/blog/menstrual-equity-in-the-workplace",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/blog/menstrual-equity-in-the-workplace",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "FR",
+      "href": "/fr/blogue/menstrual-equity-in-the-workplace",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue/menstrual-equity-in-the-workplace",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "header",
+      "text": "Soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "main",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "outside",
+      "text": "Demander une soumission →",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Élimination hygiénique",
+      "href": "/fr/services/sanitary-disposal-service",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/sanitary-disposal-service",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Distributrices",
+      "href": "/fr/services/feminine-hygiene-dispensers",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/feminine-hygiene-dispensers",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Approvisionnement en vrac",
+      "href": "/fr/services/bulk-feminine-hygiene-supply",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/bulk-feminine-hygiene-supply",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Réapprovisionnement",
+      "href": "/fr/services/washroom-restocking",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/washroom-restocking",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Programme en milieu de travail",
+      "href": "/fr/services/workplace-menstrual-program",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/services/workplace-menstrual-program",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Unités de distribution",
+      "href": "/fr/produits/dispenser-units",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/produits/dispenser-units",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Guides",
+      "href": "/fr/guides/sanitary-waste-disposal-guide",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/guides/sanitary-waste-disposal-guide",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Lois par province",
+      "href": "/fr/lois-equite-menstruelle/ontario",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/lois-equite-menstruelle/ontario",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Secteurs",
+      "href": "/fr/industries/offices",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/industries/offices",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Blogue",
+      "href": "/fr/blogue",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/blogue",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toutes les zones",
+      "href": "/fr/zones-desservies",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Toronto",
+      "href": "/fr/zones-desservies/toronto",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/toronto",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Montréal",
+      "href": "/fr/zones-desservies/montreal",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/zones-desservies/montreal",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Demander une soumission",
+      "href": "/fr/demander-une-soumission",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/demander-une-soumission",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Comment ça fonctionne",
+      "href": "/fr/comment-ca-fonctionne",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/comment-ca-fonctionne",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Notre approvisionnement",
+      "href": "/fr/notre-approvisionnement",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/notre-approvisionnement",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "À propos",
+      "href": "/fr/a-propos",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/a-propos",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "FAQ",
+      "href": "/fr/faq",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/faq",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Contact",
+      "href": "/fr/contact",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/contact",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Confidentialité",
+      "href": "/fr/confidentialite",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/confidentialite",
+      "query": "",
+      "fragment": ""
+    },
+    {
+      "region": "footer",
+      "text": "Conditions",
+      "href": "/fr/conditions",
+      "aria_label": "",
+      "internal": true,
+      "destination": "/fr/conditions",
+      "query": "",
+      "fragment": ""
+    }
+  ],
+  "regions": [
+    {
+      "kind": "a",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content",
+          "href": "#main"
+        }
+      ]
+    },
+    {
+      "kind": "loader",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "span",
+          "text": "Canada · EN / FR"
+        },
+        {
+          "kind": "text",
+          "text": "Supplied."
+        },
+        {
+          "kind": "span",
+          "text": "Feminine-care supply & washroom service"
+        },
+        {
+          "kind": "span",
+          "text": "000"
+        }
+      ]
+    },
+    {
+      "kind": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Tampons.ca",
+          "href": "/fr"
+        },
+        {
+          "kind": "button",
+          "text": "Services",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les services",
+          "href": "/fr/services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices et installation",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "button",
+          "text": "Équipement",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tout l'équipement",
+          "href": "/fr/produits"
+        },
+        {
+          "kind": "a",
+          "text": "Unités distributrices",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Contenants d'élimination",
+          "href": "/fr/produits/disposal-bins"
+        },
+        {
+          "kind": "a",
+          "text": "Produits en vrac",
+          "href": "/fr/produits/tampons"
+        },
+        {
+          "kind": "button",
+          "text": "Secteurs",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les secteurs",
+          "href": "/fr/industries"
+        },
+        {
+          "kind": "a",
+          "text": "Bureaux",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Écoles",
+          "href": "/fr/industries/schools"
+        },
+        {
+          "kind": "a",
+          "text": "Santé",
+          "href": "/fr/industries/healthcare"
+        },
+        {
+          "kind": "a",
+          "text": "Gestion immobilière",
+          "href": "/fr/industries/property-management"
+        },
+        {
+          "kind": "button",
+          "text": "Zones desservies",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto et la RGT",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa",
+          "href": "/fr/zones-desservies/ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver",
+          "href": "/fr/zones-desservies/vancouver"
+        },
+        {
+          "kind": "button",
+          "text": "Conformité",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Provinces et territoires",
+          "href": "/fr/lois-equite-menstruelle"
+        },
+        {
+          "kind": "a",
+          "text": "Ontario",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Québec",
+          "href": "/fr/lois-equite-menstruelle/quebec"
+        },
+        {
+          "kind": "a",
+          "text": "Colombie-Britannique",
+          "href": "/fr/lois-equite-menstruelle/british-columbia"
+        },
+        {
+          "kind": "button",
+          "text": "Guides",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "Tous les guides",
+          "href": "/fr/guides"
+        },
+        {
+          "kind": "a",
+          "text": "Guide d'élimination hygiénique",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Fonctionnement du service",
+          "href": "/fr/guides/how-sanitary-disposal-service-works"
+        },
+        {
+          "kind": "a",
+          "text": "Choisir une distributrice",
+          "href": "/fr/guides/choosing-feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "button",
+          "text": "",
+          "aria-label": "Menu",
+          "type": "button"
+        },
+        {
+          "kind": "a",
+          "text": "EN",
+          "href": "/blog/menstrual-equity-in-the-workplace"
+        },
+        {
+          "kind": "a",
+          "text": "FR",
+          "href": "/fr/blogue/menstrual-equity-in-the-workplace"
+        },
+        {
+          "kind": "a",
+          "text": "Soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "span",
+          "text": "/"
+        },
+        {
+          "kind": "span",
+          "text": "Conformité"
+        },
+        {
+          "kind": "h1",
+          "text": "L'équité menstruelle au travail : analyse d'affaires"
+        },
+        {
+          "kind": "span",
+          "text": "2026-04-24"
+        },
+        {
+          "kind": "span",
+          "text": "Lecture de 6 min"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "img",
+          "text": "",
+          "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+          "src": "/images/editorial/blog-hero.webp"
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Au-delà du langage politique, le dossier en milieu de travail est une question de coûts et bénéfices. Le coût est faible et mesurable. Le bénéfice, plus grand que la plupart des gestionnaires ne l'anticipent."
+        },
+        {
+          "kind": "h2",
+          "text": "Points clés"
+        },
+        {
+          "kind": "li",
+          "text": "Coût direct : 1 à 3 $ par employé par année ; aucun poste aussi petit ne touche la moitié de l'effectif chaque jour."
+        },
+        {
+          "kind": "li",
+          "text": "Programme crédible : chaque salle de bains, réapprovisionnement fiable, élimination couverte, gratuité, responsable nommé."
+        },
+        {
+          "kind": "li",
+          "text": "Lancez discrètement : la distributrice pleine est le message ; une distributrice vide défait toute annonce."
+        },
+        {
+          "kind": "li",
+          "text": "Mesurez la disponibilité par volumes de recharge ; les données individuelles ne devraient pas exister."
+        },
+        {
+          "kind": "p",
+          "text": "Le coût. Par employé, la gratuité représente quelques dizaines de dollars par an, produits, distributrices amorties et service. Pour un bureau de 200 personnes, c'est moins que le budget café."
+        },
+        {
+          "kind": "p",
+          "text": "Le bénéfice. Les employés sondés rapportent régulièrement avoir manqué du travail faute d'accès aux produits. La gratuité élimine un facteur d'absence, une distraction et une indignité discrète."
+        },
+        {
+          "kind": "p",
+          "text": "L'effet de signal est réel. Comme les salles accessibles il y a une génération, la gratuité devient une attente de base. Être précoce coûte peu ; être visiblement en retard coûte la réputation."
+        },
+        {
+          "kind": "p",
+          "text": "Le point de départ pratique : un audit des salles de bains, compter les salles, noter les unités existantes, chiffrer l'écart. La plupart des organisations découvrent qu'une seule visite d'installation les sépare de la pleine gratuité."
+        },
+        {
+          "kind": "h2",
+          "text": "L'argumentaire d'affaires, sans exagération"
+        },
+        {
+          "kind": "p",
+          "text": "Les programmes d'équité menstruelle se présentent en langage de valeurs, et les valeurs sont réelles, mais l'argument opérationnel tient seul. Le coût direct : un à trois dollars par employé par année en produits. En face : moins de départs en mi-journée (une employée prise au dépourvu perd une heure en pharmacie, ou l'après-midi), la suppression d'une distraction documentée, et un signal visible sur qui le milieu de travail est conçu, qui ressort dans les conversations de rétention. Aucun poste budgétaire aussi petit ne touche l'expérience quotidienne de la moitié de l'effectif."
+        },
+        {
+          "kind": "p",
+          "text": "Il y a aussi un coût plus discret payé aujourd'hui par les milieux sans programme : l'économie informelle des tiroirs de bureau et des demandes aux collègues, qui fonctionne jusqu'à sa défaillance, exactement quand quelqu'un est le plus nouveau et le moins à l'aise de demander. Une distributrice supprime la demande."
+        },
+        {
+          "kind": "h2",
+          "text": "Ce qu'un programme crédible comprend"
+        },
+        {
+          "kind": "li",
+          "text": "Des produits dans chaque salle de bains — y compris non genrées et accessibles, pas seulement les salles à cabines des femmes."
+        },
+        {
+          "kind": "li",
+          "text": "Un réapprovisionnement fiable — une distributrice vide détruit la confiance plus vite qu'aucune distributrice ; le calendrier compte plus que le lancement."
+        },
+        {
+          "kind": "li",
+          "text": "Une élimination couverte dans chaque cabine — la fourniture sans élimination est un demi-programme, et la moitié qui se voit."
+        },
+        {
+          "kind": "li",
+          "text": "Aucun coût au point d'usage — la récupération de coûts réintroduit la barrière que le programme devait supprimer."
+        },
+        {
+          "kind": "li",
+          "text": "Un responsable nommé — les programmes sans propriétaire se dégradent en deux trimestres ; une équipe d'installations avec contrat de service les maintient automatiquement."
+        },
+        {
+          "kind": "h2",
+          "text": "Déployer sans maladresse"
+        },
+        {
+          "kind": "p",
+          "text": "Le mode d'échec n'est pas la résistance, c'est la surannonce suivie de sous-livraison. Les programmes qui durent se lancent discrètement : les unités apparaissent dans chaque salle de bains, approvisionnées et fonctionnelles, avec une ligne dans la prochaine mise à jour des installations. Pas de campagne, pas d'affichage expliquant la menstruation à un effectif qui la connaît. Le message d'une distributrice pleine n'a pas besoin d'amplification, et le message d'une distributrice vide ne se rattrape pas par le courriel de lancement."
+        },
+        {
+          "kind": "blockquote",
+          "text": "Le programme, c'est la distributrice approvisionnée, pas l'annonce. Livrez la première et sautez la cérémonie."
+        },
+        {
+          "kind": "p",
+          "text": "La mesure suit la même logique discrète : suivez les volumes de recharge par salle de bains, pas les usagers : la métrique de succès est la disponibilité, et le registre de service la contient déjà. Les données individuelles d'usage ne devraient pas exister, et un programme qui tente d'en recueillir a mal compris son propre objectif."
+        },
+        {
+          "kind": "h2",
+          "text": "Ce que montrent les données de vrais programmes"
+        },
+        {
+          "kind": "p",
+          "text": "Les organisations qui publient les résultats de programmes de fourniture rapportent un ensemble constant de constats. Le coût du produit atteint ou reste sous l'estimation : la fourchette d'un à trois dollars tient dans les populations de bureau, et l'effet d'accumulation redouté ne se matérialise pas passé le premier mois. L'usage se stabilise vite et suit l'occupation, rendant la ligne budgétaire prévisible comme peu d'avantages le sont. Et les mesures douces bougent : les sondages internes avant-après montrent des progrès sur ce milieu est conçu pour les gens comme moi : une mesure corrélée à la rétention que presque rien d'aussi peu cher ne touche."
+        },
+        {
+          "kind": "p",
+          "text": "La comparaison qui convainc les finances est avec les agréments déjà financés sans question. Le service de café coûte des multiples de la fourniture menstruelle par employé par année. La fête des Fêtes aussi. Aucun des deux n'est contesté sur le coût par personne servie, et aucun ne répond à un besoin qui, non comblé, renvoie une employée à la maison pour l'après-midi. Cadré contre le budget d'agréments existant plutôt que comme une catégorie neuve, le programme cesse d'être une décision et devient un oubli qu'on corrige."
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Questions fréquentes"
+        },
+        {
+          "kind": "button",
+          "text": "Comment justifier le poste budgétaire à la direction ? +",
+          "id": "faq-question-1",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "Présentez l'arithmétique : le produit coûte 1 à 3 $ par employé par année, sous presque tout autre avantage, tout en touchant l'expérience quotidienne de la moitié de l'effectif. Ajoutez la direction réglementaire : le fédéral l'exige déjà, les provinces suivent, et l'adoption précoce coûte moins qu'une mise à niveau sous échéance."
+        },
+        {
+          "kind": "button",
+          "text": "Faut-il des produits dans les salles de bains des hommes aussi ? +",
+          "id": "faq-question-2",
+          "type": "button"
+        },
+        {
+          "kind": "p",
+          "text": "La norme fédérale répond : chaque cabinet, peu importe l'indication sur la porte. Les employés trans et non binaires utilisent toutes les salles de l'immeuble, et les salles individuelles servent tout le monde. La couverture par salle, sans hypothèse sur qui y entre, est à la fois la lecture conforme et la plus simple à exploiter."
+        },
+        {
+          "kind": "text",
+          "text": "Un cycle adapté à votre trafic"
+        },
+        {
+          "kind": "text",
+          "text": "Nombre de contenants, fréquence et prix, en un jour ouvrable."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "cta",
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Dites-nous combien de salles de bains. On s'occupe du reste."
+        },
+        {
+          "kind": "p",
+          "text": "Une soumission structurée en moins de deux jours ouvrables. Aucun engagement, aucune boutique en ligne, juste un plan et un prix."
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission →",
+          "href": "/fr/demander-une-soumission"
+        }
+      ]
+    },
+    {
+      "kind": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Tampons.ca"
+        },
+        {
+          "kind": "p",
+          "text": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains."
+        },
+        {
+          "kind": "text",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Élimination hygiénique",
+          "href": "/fr/services/sanitary-disposal-service"
+        },
+        {
+          "kind": "a",
+          "text": "Distributrices",
+          "href": "/fr/services/feminine-hygiene-dispensers"
+        },
+        {
+          "kind": "a",
+          "text": "Approvisionnement en vrac",
+          "href": "/fr/services/bulk-feminine-hygiene-supply"
+        },
+        {
+          "kind": "a",
+          "text": "Réapprovisionnement",
+          "href": "/fr/services/washroom-restocking"
+        },
+        {
+          "kind": "a",
+          "text": "Programme en milieu de travail",
+          "href": "/fr/services/workplace-menstrual-program"
+        },
+        {
+          "kind": "text",
+          "text": "Ressources"
+        },
+        {
+          "kind": "a",
+          "text": "Unités de distribution",
+          "href": "/fr/produits/dispenser-units"
+        },
+        {
+          "kind": "a",
+          "text": "Guides",
+          "href": "/fr/guides/sanitary-waste-disposal-guide"
+        },
+        {
+          "kind": "a",
+          "text": "Lois par province",
+          "href": "/fr/lois-equite-menstruelle/ontario"
+        },
+        {
+          "kind": "a",
+          "text": "Secteurs",
+          "href": "/fr/industries/offices"
+        },
+        {
+          "kind": "a",
+          "text": "Blogue",
+          "href": "/fr/blogue"
+        },
+        {
+          "kind": "text",
+          "text": "Couverture"
+        },
+        {
+          "kind": "a",
+          "text": "Toutes les zones",
+          "href": "/fr/zones-desservies"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto",
+          "href": "/fr/zones-desservies/toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Montréal",
+          "href": "/fr/zones-desservies/montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Demander une soumission",
+          "href": "/fr/demander-une-soumission"
+        },
+        {
+          "kind": "text",
+          "text": "Entreprise"
+        },
+        {
+          "kind": "a",
+          "text": "Comment ça fonctionne",
+          "href": "/fr/comment-ca-fonctionne"
+        },
+        {
+          "kind": "a",
+          "text": "Notre approvisionnement",
+          "href": "/fr/notre-approvisionnement"
+        },
+        {
+          "kind": "a",
+          "text": "À propos",
+          "href": "/fr/a-propos"
+        },
+        {
+          "kind": "a",
+          "text": "FAQ",
+          "href": "/fr/faq"
+        },
+        {
+          "kind": "a",
+          "text": "Contact",
+          "href": "/fr/contact"
+        },
+        {
+          "kind": "a",
+          "text": "Confidentialité",
+          "href": "/fr/confidentialite"
+        },
+        {
+          "kind": "a",
+          "text": "Conditions",
+          "href": "/fr/conditions"
+        },
+        {
+          "kind": "span",
+          "text": "© 2026 Tampons.ca — Canada"
+        },
+        {
+          "kind": "span",
+          "text": "Contenu informatif seulement, ne constitue pas un avis juridique."
+        },
+        {
+          "kind": "span",
+          "text": "EN / FR"
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "faqs": [
+    {
+      "format": "accordion",
+      "question": "Comment justifier le poste budgétaire à la direction ?",
+      "answer": "Présentez l'arithmétique : le produit coûte 1 à 3 $ par employé par année, sous presque tout autre avantage, tout en touchant l'expérience quotidienne de la moitié de l'effectif. Ajoutez la direction réglementaire : le fédéral l'exige déjà, les provinces suivent, et l'adoption précoce coûte moins qu'une mise à niveau sous échéance.",
+      "expanded": false
+    },
+    {
+      "format": "accordion",
+      "question": "Faut-il des produits dans les salles de bains des hommes aussi ?",
+      "answer": "La norme fédérale répond : chaque cabinet, peu importe l'indication sur la porte. Les employés trans et non binaires utilisent toutes les salles de l'immeuble, et les salles individuelles servent tout le monde. La couverture par salle, sans hypothèse sur qui y entre, est à la fois la lecture conforme et la plus simple à exploiter.",
+      "expanded": false
+    }
+  ],
+  "amounts": [
+    {
+      "heading": "Points clés",
+      "text": "Coût direct : 1 à 3 $ par employé par année ; aucun poste aussi petit ne touche la moitié de l'effectif chaque jour."
+    },
+    {
+      "heading": "Questions fréquentes",
+      "text": "Présentez l'arithmétique : le produit coûte 1 à 3 $ par employé par année, sous presque tout autre avantage, tout en touchant l'expérience quotidienne de la moitié de l'effectif. Ajoutez la direction réglementaire : le fédéral l'exige déjà, les provinces suivent, et l'adoption précoce coûte moins qu'une mise à niveau sous échéance."
+    }
+  ],
+  "quotations": [
+    "Le programme, c'est la distributrice approvisionnée, pas l'annonce. Livrez la première et sautez la cérémonie."
+  ],
+  "images": [
+    {
+      "src": "/images/editorial/blog-hero.webp",
+      "alt": "Chariot de service avec planchette, fournitures et papier dans une salle de bains",
+      "width": "1600",
+      "height": "894",
+      "loading": "lazy",
+      "decoding": "async",
+      "style": "position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+    }
+  ],
+  "article": {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "L'équité menstruelle au travail : analyse d'affaires",
+    "description": "Au-delà de la conformité : ce que la gratuité coûte réellement, et ce qu'elle rapporte.",
+    "datePublished": "2026-04-24",
+    "dateModified": "2026-04-24",
+    "inLanguage": "fr-CA",
+    "articleSection": "Conformité",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  "switches": {
+    "EN": "/blog/menstrual-equity-in-the-workplace",
+    "FR": "/fr/blogue/menstrual-equity-in-the-workplace"
+  },
+  "section_text": "Blogue\n\n/\n\nConformité\n\nL'équité menstruelle au travail : analyse d'affaires\n\n2026-04-24\n\nLecture de 6 min\n\nAu-delà du langage politique, le dossier en milieu de travail est une question de coûts et bénéfices. Le coût est faible et mesurable. Le bénéfice, plus grand que la plupart des gestionnaires ne l'anticipent.\n\nPoints clés\n\nCoût direct : 1 à 3 $ par employé par année ; aucun poste aussi petit ne touche la moitié de l'effectif chaque jour.\n\nProgramme crédible : chaque salle de bains, réapprovisionnement fiable, élimination couverte, gratuité, responsable nommé.\n\nLancez discrètement : la distributrice pleine est le message ; une distributrice vide défait toute annonce.\n\nMesurez la disponibilité par volumes de recharge ; les données individuelles ne devraient pas exister.\n\nLe coût. Par employé, la gratuité représente quelques dizaines de dollars par an, produits, distributrices amorties et service. Pour un bureau de 200 personnes, c'est moins que le budget café.\n\nLe bénéfice. Les employés sondés rapportent régulièrement avoir manqué du travail faute d'accès aux produits. La gratuité élimine un facteur d'absence, une distraction et une indignité discrète.\n\nL'effet de signal est réel. Comme les salles accessibles il y a une génération, la gratuité devient une attente de base. Être précoce coûte peu ; être visiblement en retard coûte la réputation.\n\nLe point de départ pratique : un audit des salles de bains, compter les salles, noter les unités existantes, chiffrer l'écart. La plupart des organisations découvrent qu'une seule visite d'installation les sépare de la pleine gratuité.\n\nL'argumentaire d'affaires, sans exagération\n\nLes programmes d'équité menstruelle se présentent en langage de valeurs, et les valeurs sont réelles, mais l'argument opérationnel tient seul. Le coût direct : un à trois dollars par employé par année en produits. En face : moins de départs en mi-journée (une employée prise au dépourvu perd une heure en pharmacie, ou l'après-midi), la suppression d'une distraction documentée, et un signal visible sur qui le milieu de travail est conçu, qui ressort dans les conversations de rétention. Aucun poste budgétaire aussi petit ne touche l'expérience quotidienne de la moitié de l'effectif.\n\nIl y a aussi un coût plus discret payé aujourd'hui par les milieux sans programme : l'économie informelle des tiroirs de bureau et des demandes aux collègues, qui fonctionne jusqu'à sa défaillance, exactement quand quelqu'un est le plus nouveau et le moins à l'aise de demander. Une distributrice supprime la demande.\n\nCe qu'un programme crédible comprend\n\nDes produits dans chaque salle de bains — y compris non genrées et accessibles, pas seulement les salles à cabines des femmes.\n\nUn réapprovisionnement fiable — une distributrice vide détruit la confiance plus vite qu'aucune distributrice ; le calendrier compte plus que le lancement.\n\nUne élimination couverte dans chaque cabine — la fourniture sans élimination est un demi-programme, et la moitié qui se voit.\n\nAucun coût au point d'usage — la récupération de coûts réintroduit la barrière que le programme devait supprimer.\n\nUn responsable nommé — les programmes sans propriétaire se dégradent en deux trimestres ; une équipe d'installations avec contrat de service les maintient automatiquement.\n\nDéployer sans maladresse\n\nLe mode d'échec n'est pas la résistance, c'est la surannonce suivie de sous-livraison. Les programmes qui durent se lancent discrètement : les unités apparaissent dans chaque salle de bains, approvisionnées et fonctionnelles, avec une ligne dans la prochaine mise à jour des installations. Pas de campagne, pas d'affichage expliquant la menstruation à un effectif qui la connaît. Le message d'une distributrice pleine n'a pas besoin d'amplification, et le message d'une distributrice vide ne se rattrape pas par le courriel de lancement.\n\nLe programme, c'est la distributrice approvisionnée, pas l'annonce. Livrez la première et sautez la cérémonie.\n\nLa mesure suit la même logique discrète : suivez les volumes de recharge par salle de bains, pas les usagers : la métrique de succès est la disponibilité, et le registre de service la contient déjà. Les données individuelles d'usage ne devraient pas exister, et un programme qui tente d'en recueillir a mal compris son propre objectif.\n\nCe que montrent les données de vrais programmes\n\nLes organisations qui publient les résultats de programmes de fourniture rapportent un ensemble constant de constats. Le coût du produit atteint ou reste sous l'estimation : la fourchette d'un à trois dollars tient dans les populations de bureau, et l'effet d'accumulation redouté ne se matérialise pas passé le premier mois. L'usage se stabilise vite et suit l'occupation, rendant la ligne budgétaire prévisible comme peu d'avantages le sont. Et les mesures douces bougent : les sondages internes avant-après montrent des progrès sur ce milieu est conçu pour les gens comme moi : une mesure corrélée à la rétention que presque rien d'aussi peu cher ne touche.\n\nLa comparaison qui convainc les finances est avec les agréments déjà financés sans question. Le service de café coûte des multiples de la fourniture menstruelle par employé par année. La fête des Fêtes aussi. Aucun des deux n'est contesté sur le coût par personne servie, et aucun ne répond à un besoin qui, non comblé, renvoie une employée à la maison pour l'après-midi. Cadré contre le budget d'agréments existant plutôt que comme une catégorie neuve, le programme cesse d'être une décision et devient un oubli qu'on corrige.\n\nQuestions fréquentes\n\nComment justifier le poste budgétaire à la direction ? +\n\nPrésentez l'arithmétique : le produit coûte 1 à 3 $ par employé par année, sous presque tout autre avantage, tout en touchant l'expérience quotidienne de la moitié de l'effectif. Ajoutez la direction réglementaire : le fédéral l'exige déjà, les provinces suivent, et l'adoption précoce coûte moins qu'une mise à niveau sous échéance.\n\nFaut-il des produits dans les salles de bains des hommes aussi ? +\n\nLa norme fédérale répond : chaque cabinet, peu importe l'indication sur la porte. Les employés trans et non binaires utilisent toutes les salles de l'immeuble, et les salles individuelles servent tout le monde. La couverture par salle, sans hypothèse sur qui y entre, est à la fois la lecture conforme et la plus simple à exploiter.\n\nUn cycle adapté à votre trafic\n\nNombre de contenants, fréquence et prix, en un jour ouvrable.\n\nDemander une soumission",
+  "copy_sha256_without_whitespace": "da7df023e34302ea3886bf064d150d5f0dfbc093132d0c10a9c2afd015adef4d",
+  "copy_codepoints_without_whitespace": 6729
+}
