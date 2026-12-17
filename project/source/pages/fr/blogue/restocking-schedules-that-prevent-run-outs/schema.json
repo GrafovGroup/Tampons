@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Horaires qui évitent les ruptures",
+    "description": "Un modèle simple pour adapter la fréquence de réapprovisionnement au trafic des salles de bains.",
+    "datePublished": "2026-06-06",
+    "dateModified": "2026-06-06",
+    "inLanguage": "fr-CA",
+    "articleSection": "Réapprovisionnement",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/restocking-schedules-that-prevent-run-outs"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Horaires qui évitent les ruptures",
+        "item": "https://tampons.ca/fr/blogue/restocking-schedules-that-prevent-run-outs"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "À quelle vitesse une rupture peut-elle être corrigée entre les visites ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sur une tournée urbaine dense, un remplissage hors calendrier arrive généralement en un ou deux jours ouvrables. La meilleure réponse reste la prévention : une rupture consignée resserre automatiquement la cadence de cette salle d'un cran, pour que le même écart ne se rouvre pas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il des capteurs pour suivre les niveaux ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non. Les niveaux consignés à chaque visite produisent un schéma fiable par salle de bains en quatre visites. Les capteurs ajoutent des coûts et un entretien ; un registre discipliné donne la même qualité de calendrier pour presque toute taille d'immeuble."
+        }
+      }
+    ]
+  }
+]

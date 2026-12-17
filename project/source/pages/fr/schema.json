@@ -1,0 +1,48 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qui doit fournir des produits menstruels au Canada ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Depuis décembre 2023, les employeurs sous réglementation fédérale doivent fournir des produits menstruels gratuits dans chaque salle de bain, ainsi qu'un contenant couvert. Les lieux de travail sous réglementation provinciale suivent les règles de leur province."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "À quelle fréquence faut-il faire le service des contenants ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La plupart des salles de bains fonctionnent sur un cycle de 4 semaines. Les sites à fort achalandage passent à 2 semaines, les sites plus calmes à 8 ou 13 semaines."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous les distributrices ou seulement les produits ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les deux. Nous fournissons et installons les distributrices, ou nous approvisionnons les unités déjà en place."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pouvez-vous desservir plusieurs sites sous un même compte ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Un contrat, une facturation consolidée, et des registres de service par site, de deux immeubles à un portefeuille national."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment une soumission est-elle calculée ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Selon le nombre de salles de bains, la fréquence de service, le nombre de contenants et de distributrices, la gamme de produits et l'emplacement."
+        }
+      }
+    ]
+  }
+]

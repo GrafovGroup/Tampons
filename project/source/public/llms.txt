@@ -1,0 +1,37 @@
+# Tampons.ca
+
+Tampons.ca is an independent Canadian B2B supplier of feminine-care products and washroom
+services for facilities. We supply and service — we are the provider, not a marketplace,
+broker, or consumer retailer. Brand-neutral: products are described generically (organic or
+conventional cotton, format, capacity), never by brand name.
+
+Services (Canada-wide, bilingual EN/FR):
+- Sanitary disposal service: lined, sealed bins in every stall, serviced on documented route
+  cycles (typically 2-4 weeks) — collection, sanitizing, liner replacement, per-washroom records.
+- Feminine hygiene dispensers: supply, installation, and maintenance of free-vend units;
+  coin-unit conversion for compliance with the free-of-charge standard.
+- Bulk feminine hygiene supply: tampons, pads and liners in institutional case quantities.
+- Washroom restocking: scheduled restocking with per-washroom fill-level logging.
+- Workplace menstrual program: turnkey compliance rollout (audit, placement plan, free-vend
+  conversion, audit-ready reporting) for the December 2023 Canada Labour Code requirement.
+
+Compliance context: since December 15, 2023, federally regulated Canadian employers must
+provide free menstrual products and a covered disposal receptacle in every workplace washroom.
+Provincial rules vary; tampons.ca publishes plain-language pages for all 13 provinces and
+territories at /menstrual-equity-laws/[province].
+
+Coverage: route service in 25 Canadian metros (Toronto, Montreal, Vancouver, Calgary,
+Edmonton, Ottawa, Winnipeg, Quebec City, Hamilton, Halifax, Kitchener-Waterloo, London,
+St. Catharines-Niagara, Victoria, Windsor, Oshawa, Saskatoon, Regina, Sherbrooke, St. John's,
+Barrie, Kelowna, Guelph, Kingston, Trois-Rivieres); scheduled freight-coordinated supply
+everywhere else including the territories.
+
+Primary conversion: quote request at /get-a-quote (no e-commerce, no cart — pricing by quote).
+
+Key pages:
+- /services/sanitary-disposal-service
+- /services/feminine-hygiene-dispensers
+- /menstrual-equity-laws/ontario (and 12 more provinces/territories)
+- /guides/sanitary-waste-disposal-guide
+- /blog (practical guidance for facility managers)
+- /get-a-quote

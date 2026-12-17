@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Distributrices gratuites ou payantes",
+    "description": "Pourquoi la plupart des milieux de travail passent à la distribution gratuite, et ce que cela change pour le réapprovisionnement.",
+    "datePublished": "2026-07-04",
+    "dateModified": "2026-07-04",
+    "inLanguage": "fr-CA",
+    "articleSection": "Distributrices",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/free-vend-vs-coin-dispensers"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Distributrices gratuites ou payantes",
+        "item": "https://tampons.ca/fr/blogue/free-vend-vs-coin-dispensers"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Nos distributrices à pièces peuvent-elles être converties plutôt que remplacées ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Habituellement, oui. Les unités des grands fabricants commerciaux acceptent des trousses de conversion qui remplacent le mécanisme à pièces en conservant le boîtier, la serrure et la fixation. Les unités plus anciennes sans trousse disponible sont remplacées par une unité standard à deux colonnes dans la même empreinte murale : le changement prend généralement moins d'une heure par salle de bains."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le produit gratuit part-il en grande quantité ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les données des sites convertis disent que non. L'usage augmente deux à trois semaines, le temps que la fiabilité s'installe, puis se stabilise légèrement au-dessus du niveau antérieur. Le mécanisme à distribution unitaire, un calendrier consigné et un produit de qualité gardent l'usage autorégulé, l'accumulation répond à un approvisionnement peu fiable, pas à la gratuité."
+        }
+      }
+    ]
+  }
+]

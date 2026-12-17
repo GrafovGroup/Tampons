@@ -1,0 +1,36 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Tampons.ca",
+    "url": "https://tampons.ca",
+    "description": "Fournisseur canadien indépendant de produits d'hygiène féminine et de services de salles de bains pour installations, approvisionnement en vrac, distributrices, élimination hygiénique et réapprovisionnement planifié.",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "knowsLanguage": [
+      "en-CA",
+      "fr-CA"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Approvisionnement et service d'hygiène féminine pour installations",
+    "provider": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "serviceType": "Feminine hygiene supply and washroom hygiene service (B2B, facilities)",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "audience": {
+      "@type": "BusinessAudience",
+      "name": "Facility managers, property managers, procurement"
+    }
+  }
+]

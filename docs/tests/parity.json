@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "local_references": 2252,
+    "schema": 724,
+    "pages": 192,
+    "internal_links": 11449,
+    "fragments": 218,
+    "external_links": 58,
+    "unchanged_files": 38,
+    "http_200": 241,
+    "host_rule_matches": 18,
+    "http_404": 27,
+    "http_308": 192
+  },
+  "errors": []
+}

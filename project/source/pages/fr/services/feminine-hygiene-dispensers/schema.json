@@ -1,0 +1,54 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Distributrices d'hygiène féminine"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Installez-vous sur la tuile ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, carrelage, gypse, béton et maçonnerie sont tous des montages standard, chacun avec les bons ancrages, et le carrelage est la surface la plus courante des salles commerciales. L'installateur perce dans les joints quand c'est possible, utilise des mèches adaptées et des ancrages dimensionnés au poids chargé de l'unité, et scelle les percements pour bloquer l'humidité derrière le mur. Là où percer est interdit, désignations patrimoniales, règles de certains propriétaires, cloisons vitrées : nous spécifions des unités autoportantes ou suspendues à la cloison, et la contrainte est notée au dossier du site."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Peut-on convertir nos unités à monnaie ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La plupart des unités commerciales des grands fabricants acceptent des trousses de conversion : le mécanisme à pièces sort, un mécanisme gratuit entre, et le boîtier, la serrure et la fixation restent. Le changement prend moins d'une heure par unité et la salle continue de fonctionner. Les unités trop vieilles ou sans trousse sont remplacées par une unité standard à deux colonnes dans la même empreinte. Pour les employeurs fédéraux, cette conversion n'est pas optionnelle : la distribution payante ne satisfait pas l'exigence de gratuité, et nous séquençons pour que tout l'immeuble bascule en une visite."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qui remplit les distributrices ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Notre technicien de tournée, lors de la même visite consignée qui entretient vos contenants : un camion, un calendrier, un registre. Chaque visite vérifie les deux colonnes, remplit à pleine capacité, teste le mécanisme et consigne le niveau de départ pour que le calendrier apprenne votre consommation réelle. Si votre équipe d'entretien préfère faire les appoints entre les visites, nous fournissons les caisses à la même livraison et le technicien vérifie quand même niveaux et mécanisme à chaque cycle. Dans tous les cas, une distributrice vide entre les visites est traitée comme une défaillance de service de notre côté."
+        }
+      }
+    ]
+  }
+]

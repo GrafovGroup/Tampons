@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "How sanitary disposal protects your plumbing",
+    "description": "The backup math: what flushed products actually do to a building's drains.",
+    "datePublished": "2026-01-16",
+    "dateModified": "2026-01-16",
+    "inLanguage": "en-CA",
+    "articleSection": "Sanitary disposal",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/how-sanitary-disposal-protects-your-plumbing"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How sanitary disposal protects your plumbing",
+        "item": "https://tampons.ca/blog/how-sanitary-disposal-protects-your-plumbing"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Our building already has bins, why do we still get blockages?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Check two things: coverage and fill state. Bins missing from some stalls push those users to the toilet, and bins that reach capacity before service do the same for everyone. Most \\\"we have bins but still flush\\\" buildings have a frequency problem wearing a hardware costume."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do signs asking people not to flush work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Signage without an alternative moves nothing. A user with no reachable, non-overflowing bin has exactly one option regardless of the sign. Signage plus per-stall, never-full bins works, and at that point the sign is mostly decoration. Build the alternative first."
+        }
+      }
+    ]
+  }
+]

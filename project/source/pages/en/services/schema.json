@@ -1,0 +1,78 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 5,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Sanitary disposal service",
+        "url": "https://tampons.ca/services/sanitary-disposal-service"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Feminine hygiene dispensers",
+        "url": "https://tampons.ca/services/feminine-hygiene-dispensers"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Bulk feminine hygiene supply",
+        "url": "https://tampons.ca/services/bulk-feminine-hygiene-supply"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Washroom restocking",
+        "url": "https://tampons.ca/services/washroom-restocking"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Workplace menstrual program",
+        "url": "https://tampons.ca/services/workplace-menstrual-program"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can services be combined under one contract?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — that is the normal shape. Disposal, dispenser care and restocking share one route visit, one invoice and one service log, which prices below the sum of separate vendors because the truck roll is shared. Services can be added or dropped by schedule amendment at the standing rate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How fast can service start after a quote?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For sites on an existing route: install and first service typically within two weeks of a signed agreement. The site walk happens first, the placement plan follows within days, and the schedule starts the same week as installation."
+        }
+      }
+    ]
+  }
+]

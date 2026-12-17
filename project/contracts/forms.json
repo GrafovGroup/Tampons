@@ -1,0 +1,508 @@
+[
+  {
+    "url": "https://tampons.ca/",
+    "form": "hero-quick-quote",
+    "lang": "en",
+    "original_client_chunk": "/_next/static/chunks/dd0002ad3a0d61ad.js",
+    "noValidate": false,
+    "submit_label": "Get my price",
+    "controls": [
+      {
+        "tag": "select",
+        "name": "type",
+        "label": "Facility type",
+        "required": true,
+        "choices": [
+          {
+            "label": "Office building",
+            "value": "office"
+          },
+          {
+            "label": "School or university",
+            "value": "school"
+          },
+          {
+            "label": "Healthcare",
+            "value": "healthcare"
+          },
+          {
+            "label": "Hotel or hospitality",
+            "value": "hospitality"
+          },
+          {
+            "label": "Gym or fitness",
+            "value": "fitness"
+          },
+          {
+            "label": "Property management portfolio",
+            "value": "property"
+          },
+          {
+            "label": "Something else",
+            "value": "other"
+          }
+        ],
+        "default": "office"
+      },
+      {
+        "tag": "input",
+        "name": "washrooms",
+        "type": "number",
+        "min": "1",
+        "placeholder": "12",
+        "label": "Washrooms",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "sites",
+        "type": "number",
+        "min": "1",
+        "placeholder": "1",
+        "label": "Sites",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "email",
+        "type": "email",
+        "placeholder": "jordan@company.ca",
+        "label": "Work email",
+        "required": true
+      }
+    ]
+  },
+  {
+    "url": "https://tampons.ca/contact",
+    "form": "contact",
+    "lang": "en",
+    "original_client_chunk": "/_next/static/chunks/9af88a708365c4ff.js",
+    "noValidate": true,
+    "submit_label": "Send message →",
+    "controls": [
+      {
+        "tag": "input",
+        "name": "name",
+        "type": "text",
+        "placeholder": "Full name",
+        "label": "Name",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "email",
+        "type": "email",
+        "placeholder": "name@company.ca",
+        "label": "Email",
+        "required": true
+      },
+      {
+        "tag": "textarea",
+        "name": "message",
+        "rows": "4",
+        "placeholder": "Existing account, route question, invoicing, or anything else.",
+        "label": "Message",
+        "required": true
+      }
+    ]
+  },
+  {
+    "url": "https://tampons.ca/fr",
+    "form": "hero-quick-quote",
+    "lang": "fr",
+    "original_client_chunk": "/_next/static/chunks/dd0002ad3a0d61ad.js",
+    "noValidate": false,
+    "submit_label": "Obtenir mon prix",
+    "controls": [
+      {
+        "tag": "select",
+        "name": "type",
+        "label": "Type d'installation",
+        "required": true,
+        "choices": [
+          {
+            "label": "Immeuble de bureaux",
+            "value": "office"
+          },
+          {
+            "label": "École ou université",
+            "value": "school"
+          },
+          {
+            "label": "Santé",
+            "value": "healthcare"
+          },
+          {
+            "label": "Hôtel ou hôtellerie",
+            "value": "hospitality"
+          },
+          {
+            "label": "Gym ou centre de conditionnement",
+            "value": "fitness"
+          },
+          {
+            "label": "Portefeuille de gestion immobilière",
+            "value": "property"
+          },
+          {
+            "label": "Autre chose",
+            "value": "other"
+          }
+        ],
+        "default": "office"
+      },
+      {
+        "tag": "input",
+        "name": "washrooms",
+        "type": "number",
+        "min": "1",
+        "placeholder": "12",
+        "label": "Salles de bains",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "sites",
+        "type": "number",
+        "min": "1",
+        "placeholder": "1",
+        "label": "Sites",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "email",
+        "type": "email",
+        "placeholder": "camille@entreprise.ca",
+        "label": "Courriel de travail",
+        "required": true
+      }
+    ]
+  },
+  {
+    "url": "https://tampons.ca/fr/contact",
+    "form": "contact",
+    "lang": "fr",
+    "original_client_chunk": "/_next/static/chunks/9af88a708365c4ff.js",
+    "noValidate": true,
+    "submit_label": "Envoyer le message",
+    "controls": [
+      {
+        "tag": "input",
+        "name": "name",
+        "type": "text",
+        "placeholder": "Nom complet",
+        "label": "Nom",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "email",
+        "type": "email",
+        "placeholder": "nom@entreprise.ca",
+        "label": "Courriel",
+        "required": true
+      },
+      {
+        "tag": "textarea",
+        "name": "message",
+        "rows": "4",
+        "placeholder": "Compte existant, question de tournée, facturation, ou autre.",
+        "label": "Message",
+        "required": true
+      }
+    ]
+  },
+  {
+    "url": "https://tampons.ca/fr/demander-une-soumission",
+    "form": "full-quote",
+    "lang": "fr",
+    "original_client_chunk": "/_next/static/chunks/61d4b70b2520f0ba.js",
+    "noValidate": false,
+    "submit_label": "Envoyer la demande",
+    "controls": [
+      {
+        "tag": "select",
+        "name": "facilityType",
+        "label": "Type d'installation",
+        "required": true,
+        "choices": [
+          {
+            "label": "Immeuble de bureaux",
+            "value": "Immeuble de bureaux"
+          },
+          {
+            "label": "École / conseil scolaire",
+            "value": "École / conseil scolaire"
+          },
+          {
+            "label": "Université ou collège",
+            "value": "Université ou collège"
+          },
+          {
+            "label": "Gym ou centre de conditionnement",
+            "value": "Gym ou centre de conditionnement"
+          },
+          {
+            "label": "Établissement de santé",
+            "value": "Établissement de santé"
+          },
+          {
+            "label": "Hôtel ou lieu d'événements",
+            "value": "Hôtel ou lieu d'événements"
+          },
+          {
+            "label": "Immeuble à locataires multiples",
+            "value": "Immeuble à locataires multiples"
+          },
+          {
+            "label": "Gouvernement / institutionnel",
+            "value": "Gouvernement / institutionnel"
+          }
+        ],
+        "default": "Immeuble de bureaux"
+      },
+      {
+        "tag": "input",
+        "name": "washrooms",
+        "type": "number",
+        "min": "1",
+        "placeholder": "p. ex. 24",
+        "label": "Nombre de salles de bains",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "sites",
+        "type": "number",
+        "min": "1",
+        "placeholder": "p. ex. 3",
+        "label": "Nombre de sites",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "cityProvince",
+        "type": "text",
+        "placeholder": "Montréal, QC",
+        "label": "Ville et province",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "services",
+        "type": "checkbox",
+        "value": "Sanitary disposal",
+        "label": "Élimination hygiénique",
+        "required": false,
+        "checked": true
+      },
+      {
+        "tag": "input",
+        "name": "services",
+        "type": "checkbox",
+        "value": "Dispensers",
+        "label": "Distributrices",
+        "required": false,
+        "checked": false
+      },
+      {
+        "tag": "input",
+        "name": "services",
+        "type": "checkbox",
+        "value": "Bulk supply",
+        "label": "Approvisionnement en vrac",
+        "required": false,
+        "checked": false
+      },
+      {
+        "tag": "input",
+        "name": "services",
+        "type": "checkbox",
+        "value": "Restocking",
+        "label": "Réapprovisionnement",
+        "required": false,
+        "checked": false
+      },
+      {
+        "tag": "input",
+        "name": "services",
+        "type": "checkbox",
+        "value": "Compliance program",
+        "label": "Programme de conformité",
+        "required": false,
+        "checked": false
+      },
+      {
+        "tag": "input",
+        "name": "name",
+        "type": "text",
+        "placeholder": "Nom complet",
+        "label": "Nom",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "email",
+        "type": "email",
+        "placeholder": "nom@entreprise.ca",
+        "label": "Courriel professionnel",
+        "required": true
+      },
+      {
+        "tag": "textarea",
+        "name": "notes",
+        "rows": "3",
+        "placeholder": "Fenêtres d'accès, fin du contrat actuel, particularités des salles de bains.",
+        "label": "Notes (facultatif)",
+        "required": false
+      }
+    ]
+  },
+  {
+    "url": "https://tampons.ca/get-a-quote",
+    "form": "full-quote",
+    "lang": "en",
+    "original_client_chunk": "/_next/static/chunks/61d4b70b2520f0ba.js",
+    "noValidate": false,
+    "submit_label": "Send request →",
+    "controls": [
+      {
+        "tag": "select",
+        "name": "facilityType",
+        "label": "Facility type",
+        "required": true,
+        "choices": [
+          {
+            "label": "Office building",
+            "value": "Office building"
+          },
+          {
+            "label": "School / school board",
+            "value": "School / school board"
+          },
+          {
+            "label": "University or college",
+            "value": "University or college"
+          },
+          {
+            "label": "Gym or fitness centre",
+            "value": "Gym or fitness centre"
+          },
+          {
+            "label": "Healthcare facility",
+            "value": "Healthcare facility"
+          },
+          {
+            "label": "Hotel or venue",
+            "value": "Hotel or venue"
+          },
+          {
+            "label": "Multi-tenant property",
+            "value": "Multi-tenant property"
+          },
+          {
+            "label": "Government / institutional",
+            "value": "Government / institutional"
+          }
+        ],
+        "default": "Office building"
+      },
+      {
+        "tag": "input",
+        "name": "washrooms",
+        "type": "number",
+        "min": "1",
+        "placeholder": "e.g. 24",
+        "label": "Washrooms",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "sites",
+        "type": "number",
+        "min": "1",
+        "placeholder": "e.g. 3",
+        "label": "Sites",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "cityProvince",
+        "type": "text",
+        "placeholder": "Toronto, ON",
+        "label": "City & province",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "services",
+        "type": "checkbox",
+        "value": "Sanitary disposal",
+        "label": "Sanitary disposal",
+        "required": false,
+        "checked": true
+      },
+      {
+        "tag": "input",
+        "name": "services",
+        "type": "checkbox",
+        "value": "Dispensers",
+        "label": "Dispensers",
+        "required": false,
+        "checked": false
+      },
+      {
+        "tag": "input",
+        "name": "services",
+        "type": "checkbox",
+        "value": "Bulk supply",
+        "label": "Bulk supply",
+        "required": false,
+        "checked": false
+      },
+      {
+        "tag": "input",
+        "name": "services",
+        "type": "checkbox",
+        "value": "Restocking",
+        "label": "Restocking",
+        "required": false,
+        "checked": false
+      },
+      {
+        "tag": "input",
+        "name": "services",
+        "type": "checkbox",
+        "value": "Compliance program",
+        "label": "Compliance program",
+        "required": false,
+        "checked": false
+      },
+      {
+        "tag": "input",
+        "name": "name",
+        "type": "text",
+        "placeholder": "Full name",
+        "label": "Name",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "name": "email",
+        "type": "email",
+        "placeholder": "name@company.ca",
+        "label": "Work email",
+        "required": true
+      },
+      {
+        "tag": "textarea",
+        "name": "notes",
+        "rows": "3",
+        "placeholder": "Access windows, existing supplier contract end date, anything unusual about the washrooms.",
+        "label": "Notes (optional)",
+        "required": false
+      }
+    ]
+  }
+]

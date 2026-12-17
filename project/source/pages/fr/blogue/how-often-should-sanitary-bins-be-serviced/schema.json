@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "À quelle fréquence vider les contenants hygiéniques ?",
+    "description": "La plupart des installations adoptent un cycle de 2 à 4 semaines. Voici comment le trafic, le nombre de salles de bains et la saison influencent ce chiffre.",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-08-02",
+    "inLanguage": "fr-CA",
+    "articleSection": "Élimination hygiénique",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/how-often-should-sanitary-bins-be-serviced"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "À quelle fréquence vider les contenants hygiéniques ?",
+        "item": "https://tampons.ca/fr/blogue/how-often-should-sanitary-bins-be-serviced"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Que se passe-t-il si un contenant déborde entre les visites ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Signalez-le et nous ajoutons une visite sans frais, puis nous resserrons le cycle."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le cycle peut-il changer selon la saison ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui : les horaires saisonniers sont standards pour les campus et le commerce de détail."
+        }
+      }
+    ]
+  }
+]

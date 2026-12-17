@@ -1,0 +1,54 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Service d'élimination hygiénique"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Que se passe-t-il si un contenant déborde entre deux visites ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Prévenez le bureau de service et une visite hors calendrier est dépêchée, sur une tournée urbaine dense, généralement en un ou deux jours ouvrables, puisque votre immeuble se trouve déjà entre d'autres arrêts. Tout aussi important : un remplissage précoce consigné signale automatiquement cette salle pour une révision de cadence. Un remplissage précoce est un événement ; deux, c'est un schéma, et le calendrier se resserre d'un cran avant le troisième. Cette boucle de rétroaction est la vraie réponse aux débordements : la visite d'urgence règle la journée, l'ajustement de cadence règle le trimestre, et les deux figurent au registre pour la prochaine révision."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il un contenant dans chaque cabine ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, et la raison mérite d'être précise. Un contenant partagé hors des cabines force à transporter les rebuts à travers la salle, ce que la plupart des gens ne feront simplement pas : la toilette est plus proche, et la plomberie paie. La couverture par cabine répartit aussi le volume : chaque unité se remplit deux à trois fois moins vite, ce qui allonge le cycle et coûte généralement moins par mois que des contenants moins nombreux vidés plus souvent. Et sous le mandat fédéral, un contenant couvert dans chaque cabine est l'exigence, pas une bonne pratique, y compris dans les salles accessibles et individuelles."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Peut-on garder nos contenants actuels ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Habituellement, oui. Si vos unités existantes sont en état, couvertes, intactes, compatibles avec les doublures standard : nous les intégrons à la tournée et les entretenons sur le même calendrier consigné que notre propre matériel. Quand une unité échoue sur le plan de l'hygiène (couvercle brisé, corps fissuré, format que notre procédé de désinfection ne traite pas), nous la signalons lors de la visite avec une recommandation de remplacement par unité et un prix, et la décision vous revient. Les flottes mixtes portent un petit coût opérationnel, plus de formats de doublures sur le camion, mais rien ne l'impose au premier jour."
+        }
+      }
+    ]
+  }
+]

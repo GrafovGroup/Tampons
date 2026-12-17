@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Switching feminine hygiene suppliers: a checklist",
+    "description": "Contract end dates, equipment ownership, and the handover questions that prevent gaps.",
+    "datePublished": "2025-12-05",
+    "dateModified": "2025-12-05",
+    "inLanguage": "en-CA",
+    "articleSection": "Procurement",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/switching-feminine-hygiene-suppliers-a-checklist"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Switching feminine hygiene suppliers: a checklist",
+        "item": "https://tampons.ca/blog/switching-feminine-hygiene-suppliers-a-checklist"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much notice do disposal contracts usually require?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Commonly 30 to 90 days before the renewal date, and the contract auto-renews if the window passes. Diarise the window the day you sign anything. If you are already inside auto-renewal, ask the incoming supplier, absorbing a short overlap is a normal onboarding concession."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens to the old supplier's bins?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Supplier-owned units are collected on exit. Which is why removal must be scheduled after the new installation. Anything your organisation bought outright stays; the inventory you photographed before giving notice is what settles any dispute about which is which."
+        }
+      }
+    ]
+  }
+]

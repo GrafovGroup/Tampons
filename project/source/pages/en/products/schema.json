@@ -1,0 +1,78 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 5,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Dispenser units",
+        "url": "https://tampons.ca/products/dispenser-units"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Disposal bins",
+        "url": "https://tampons.ca/products/disposal-bins"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Bulk tampons",
+        "url": "https://tampons.ca/products/tampons"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Pads & liners",
+        "url": "https://tampons.ca/products/pads-liners"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Organic cotton products",
+        "url": "https://tampons.ca/products/organic-cotton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Equipment"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you sell equipment without a service contract?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — dispensers and bins are available as supply-and-install without ongoing service. Most facilities add scheduled service within the first year because self-managed restocking is where programs typically break down, but nothing requires it. The hardware is the same either way."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which product should a first-time buyer start with?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Start from the compliance floor: covered disposal bins in every stall, then a twin-column dispenser per washroom. Bin sizing follows traffic — slimline for standard office stalls, higher capacity for gyms and schools. The quote form sizes both from your washroom count."
+        }
+      }
+    ]
+  }
+]

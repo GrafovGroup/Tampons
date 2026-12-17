@@ -1,0 +1,794 @@
+{
+ "url": "https://tampons.ca/fr/lois-equite-menstruelle/british-columbia",
+ "view": "desktop",
+ "browser": "159.0.8154.107",
+ "at": "2026-12-17T16:33:25+00:00",
+ "responseSha256": "01f8f45576ed66e47c67e9dbcd41de2f3e981916bf5c5302511847c2322f25b4",
+ "lang": "fr-CA",
+ "title": "Produits menstruels — Colombie-Britannique | Tampons.ca",
+ "document": [
+  1440,
+  3642
+ ],
+ "samples": {
+  "header": {
+   "box": [
+    0,
+    0,
+    1440,
+    73
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(55, 73, 77)",
+   "background": "rgba(202, 202, 197, 0.8)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "fixed",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  ".header-row": {
+   "box": [
+    0,
+    2,
+    1440,
+    70
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(55, 73, 77)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "14px 40px",
+   "margin": "0px",
+   "gap": "43.2px",
+   "display": "flex",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  ".desktop-nav": {
+   "box": [
+    583.17,
+    22,
+    555.7,
+    30
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "14.5px",
+   "weight": "500",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(55, 73, 77)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px 0px 0px 358.094px",
+   "gap": "23.04px",
+   "display": "flex",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  ".nav-burger": {
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(55, 73, 77)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "12px",
+   "margin": "0px 0px 0px auto",
+   "gap": "5px",
+   "display": "none",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "header .pill-cta": {
+   "box": [
+    1276.28,
+    16,
+    123.72,
+    42
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "14.5px",
+   "weight": "600",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(7, 23, 27)",
+   "background": "rgb(232, 100, 90)",
+   "padding": "12px 22px",
+   "margin": "0px",
+   "gap": "10px",
+   "display": "flex",
+   "position": "static",
+   "radius": "999px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main": {
+   "box": [
+    0,
+    0,
+    1440,
+    2659.69
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "70px 0px 0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main section": {
+   "box": [
+    0,
+    70,
+    1440,
+    587.67
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgb(244, 241, 234)",
+   "padding": "86.4px 40px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "h1": {
+   "box": [
+    180,
+    214.58,
+    1080,
+    178.53
+   ],
+   "font": "Archivo, \"Archivo Fallback\", sans-serif",
+   "size": "57.6px",
+   "weight": "700",
+   "line": "57.6px",
+   "spacing": "-2.016px",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "h2": {
+   "box": [
+    223,
+    728.67,
+    994,
+    35
+   ],
+   "font": "Archivo, \"Archivo Fallback\", sans-serif",
+   "size": "31.68px",
+   "weight": "700",
+   "line": "normal",
+   "spacing": "-0.9504px",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "14px 0px 12px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main p": {
+   "box": [
+    180,
+    419.11,
+    809.84,
+    91.17
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "19px",
+   "weight": "400",
+   "line": "30.4px",
+   "spacing": "normal",
+   "color": "rgb(78, 99, 103)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "26px 0px 0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "809.856px"
+  },
+  "main .pill-cta": {
+   "box": [
+    223,
+    1780.59,
+    267.28,
+    51
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "15px",
+   "weight": "600",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(7, 23, 27)",
+   "background": "rgb(232, 100, 90)",
+   "padding": "16px 28px",
+   "margin": "30px 0px 0px",
+   "gap": "10px",
+   "display": "inline-flex",
+   "position": "static",
+   "radius": "999px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main .kicker-sm": {
+   "box": [
+    223,
+    700.67,
+    994,
+    14
+   ],
+   "font": "\"JetBrains Mono\", \"JetBrains Mono Fallback\", monospace",
+   "size": "11px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "1.76px",
+   "color": "rgb(44, 110, 127)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main .f-display": {
+   "box": [
+    180,
+    214.58,
+    1080,
+    178.53
+   ],
+   "font": "Archivo, \"Archivo Fallback\", sans-serif",
+   "size": "57.6px",
+   "weight": "700",
+   "line": "57.6px",
+   "spacing": "-2.016px",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main ul": {
+   "box": [
+    180,
+    2313.72,
+    1080,
+    90.39
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "15.5px",
+   "weight": "400",
+   "line": "24.8px",
+   "spacing": "normal",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px 0px 0px 20px",
+   "margin": "0px",
+   "gap": "8px",
+   "display": "grid",
+   "position": "static",
+   "radius": "0px",
+   "columns": "1060px",
+   "maxWidth": "none"
+  },
+  "main a": {
+   "box": [
+    180,
+    156.39,
+    34.05,
+    15
+   ],
+   "font": "\"JetBrains Mono\", \"JetBrains Mono Fallback\", monospace",
+   "size": "11.5px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "1.61px",
+   "color": "rgb(123, 140, 143)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "footer": {
+   "box": [
+    0,
+    3206.84,
+    1440,
+    434.98
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgb(7, 23, 27)",
+   "padding": "86.4px 40px 34px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  }
+ },
+ "sections": [
+  [
+   "Produits menstruels — Colombie-Britannique :\nles règles de la province pionnière",
+   [
+    0,
+    70,
+    1440,
+    587.67
+   ],
+   "rgb(244, 241, 234)"
+  ],
+  [
+   "Lieux de travail sous réglementation fédérale",
+   [
+    0,
+    657.67,
+    1440,
+    2002.02
+   ],
+   "rgb(244, 241, 234)"
+  ]
+ ],
+ "links": [
+  "#main",
+  "/fr",
+  "/fr/services",
+  "/fr/services/sanitary-disposal-service",
+  "/fr/services/feminine-hygiene-dispensers",
+  "/fr/services/bulk-feminine-hygiene-supply",
+  "/fr/services/washroom-restocking",
+  "/fr/produits",
+  "/fr/produits/dispenser-units",
+  "/fr/produits/disposal-bins",
+  "/fr/produits/tampons",
+  "/fr/industries",
+  "/fr/industries/offices",
+  "/fr/industries/schools",
+  "/fr/industries/healthcare",
+  "/fr/industries/property-management",
+  "/fr/zones-desservies",
+  "/fr/zones-desservies/toronto",
+  "/fr/zones-desservies/ottawa",
+  "/fr/zones-desservies/vancouver",
+  "/fr/lois-equite-menstruelle",
+  "/fr/lois-equite-menstruelle/ontario",
+  "/fr/lois-equite-menstruelle/quebec",
+  "/fr/lois-equite-menstruelle/british-columbia",
+  "/fr/guides",
+  "/fr/guides/sanitary-waste-disposal-guide",
+  "/fr/guides/how-sanitary-disposal-service-works",
+  "/fr/guides/choosing-feminine-hygiene-dispensers",
+  "/fr/blogue",
+  "/fr/comment-ca-fonctionne",
+  "/menstrual-equity-laws/british-columbia",
+  "/fr/demander-une-soumission",
+  "https://laws-lois.justice.gc.ca/fra/lois/L-2/",
+  "https://laws-lois.justice.gc.ca/fra/reglements/DORS-86-304/index.html",
+  "https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-04-general-conditions",
+  "/fr/lois-equite-menstruelle/alberta",
+  "/fr/lois-equite-menstruelle/manitoba",
+  "/fr/services/workplace-menstrual-program",
+  "/fr/zones-desservies/montreal",
+  "/fr/notre-approvisionnement",
+  "/fr/a-propos",
+  "/fr/faq",
+  "/fr/contact",
+  "/fr/confidentialite",
+  "/fr/conditions"
+ ],
+ "controls": [],
+ "fonts": [
+  [
+   "Archivo",
+   "700",
+   "normal"
+  ],
+  [
+   "Instrument Sans",
+   "400",
+   "normal"
+  ],
+  [
+   "Instrument Sans",
+   "500",
+   "normal"
+  ],
+  [
+   "Instrument Sans",
+   "600",
+   "normal"
+  ],
+  [
+   "Instrument Sans Fallback",
+   "normal",
+   "normal"
+  ],
+  [
+   "JetBrains Mono",
+   "400",
+   "normal"
+  ]
+ ],
+ "currentImages": [],
+ "reveal": [
+  8,
+  8
+ ],
+ "breakpoints": [
+  "(prefers-reduced-motion: reduce)",
+  "(pointer: coarse)",
+  "(max-width: 560px)",
+  "(max-width: 899px)",
+  "(width <= 899px)",
+  "(width <= 480px)",
+  "(width <= 360px)"
+ ],
+ "unrevealed": [],
+ "file": "pages/desktop/fr__lois-equite-menstruelle__british-columbia.png",
+ "screenshotSha256": "cf83cc64b9303b91906699b7422aff91d33b1c3f759cf4c781d6ff3af868c773",
+ "renderedSha256": "ec5de027ec6655bf06a9441228986f5a50853720faa6d0e6e4ebc5e5be7b28d6",
+ "requests": [
+  [
+   "asset",
+   "GET",
+   "font",
+   "https://tampons.ca/_next/static/media/051742360c26797e-s.p.102b7f24.woff2"
+  ],
+  [
+   "asset",
+   "GET",
+   "font",
+   "https://tampons.ca/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2"
+  ],
+  [
+   "asset",
+   "GET",
+   "font",
+   "https://tampons.ca/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2"
+  ],
+  [
+   "asset",
+   "GET",
+   "other",
+   "https://tampons.ca/icon.svg"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/10cbf02e6fc36465.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/82abf2d65f5428ae.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/87a97232998abe09.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/d2be314c3ece3fbe.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/e1644530c211a6bf.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/ec3b04cbd9be148b.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/f2f58a7e93290fbb.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/ff1a16fafef87110.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/turbopack-208d4836137e791f.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "stylesheet",
+   "https://tampons.ca/_next/static/chunks/49dc78357289ed7b.css"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/blogue"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/comment-ca-fonctionne"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/demander-une-soumission"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/guides"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/guides/choosing-feminine-hygiene-dispensers"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/guides/how-sanitary-disposal-service-works"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/guides/sanitary-waste-disposal-guide"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/industries"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/industries/healthcare"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/industries/offices"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/industries/property-management"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/industries/schools"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/lois-equite-menstruelle"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/lois-equite-menstruelle/british-columbia"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/lois-equite-menstruelle/ontario"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/lois-equite-menstruelle/quebec"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/produits"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/produits/dispenser-units"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/produits/disposal-bins"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/produits/tampons"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/services"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/services/bulk-feminine-hygiene-supply"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/services/feminine-hygiene-dispensers"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/services/sanitary-disposal-service"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/services/washroom-restocking"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/zones-desservies"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/zones-desservies/ottawa"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/zones-desservies/toronto"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/zones-desservies/vancouver"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/menstrual-equity-laws/british-columbia"
+  ],
+  [
+   "block",
+   "GET",
+   "script",
+   "https://app.wtf.ca/hm.js?p=tampons"
+  ],
+  [
+   "block",
+   "GET",
+   "script",
+   "https://uhnwi.ai/xp.js"
+  ],
+  [
+   "document",
+   "GET",
+   "document",
+   "https://tampons.ca/fr/lois-equite-menstruelle/british-columbia"
+  ]
+ ],
+ "errors": []
+}

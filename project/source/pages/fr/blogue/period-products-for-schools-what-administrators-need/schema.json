@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Produits menstruels à l'école : l'essentiel pour les administrations",
+    "description": "Gérer un programme scolaire provincial dans des dizaines d'établissements sans que cela devienne un second emploi.",
+    "datePublished": "2026-03-27",
+    "dateModified": "2026-03-27",
+    "inLanguage": "fr-CA",
+    "articleSection": "Écoles",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Produits menstruels à l'école : l'essentiel pour les administrations",
+        "item": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quelles provinces exigent la fourniture scolaire ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "L'Ontario fournit les conseils scolaires par entente provinciale ; la Colombie-Britannique l'exige depuis 2019 ; plusieurs autres provinces financent des projets pilotes. Les détails évoluent vite, vérifiez la directive de votre conseil, mais la direction est uniforme : vers la fourniture."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment gérer les préoccupations de vandalisme ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Choisissez le matériel en conséquence : corps métallique, distribution unitaire, pièces mobiles minimales, fixations inviolables. Les conseils rapportent que le vandalisme se concentre dans les premières semaines puis chute. Le délai de réparation compte plus que la prévention : une unité brisée laissée brisée enseigne que le programme n'est pas réel."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 21,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "How often should sanitary bins be serviced?",
+        "url": "https://tampons.ca/blog/how-often-should-sanitary-bins-be-serviced"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "The 2023 workplace mandate, explained",
+        "url": "https://tampons.ca/blog/workplace-menstrual-product-mandate-canada-2024"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Free-vend vs. coin dispensers",
+        "url": "https://tampons.ca/blog/free-vend-vs-coin-dispensers"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Cost of sanitary disposal service in Canada",
+        "url": "https://tampons.ca/blog/cost-of-sanitary-disposal-service-canada"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Restocking schedules that prevent run-outs",
+        "url": "https://tampons.ca/blog/restocking-schedules-that-prevent-run-outs"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Sanitary bin sizes and placement guide",
+        "url": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Sanitary waste disposal regulations in Canada",
+        "url": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Menstrual equity in the workplace: a business case",
+        "url": "https://tampons.ca/blog/menstrual-equity-in-the-workplace"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "How to set up a workplace period product program",
+        "url": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "Period products for schools: what administrators need",
+        "url": "https://tampons.ca/blog/period-products-for-schools-what-administrators-need"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "Feminine hygiene for gyms & fitness centres",
+        "url": "https://tampons.ca/blog/feminine-hygiene-for-gyms-and-fitness-centres"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "Healthcare facility washroom hygiene standards",
+        "url": "https://tampons.ca/blog/healthcare-facility-washroom-hygiene-standards"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "Sustainable period product options for businesses",
+        "url": "https://tampons.ca/blog/sustainable-period-product-options-for-businesses"
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "name": "A property manager's guide to multi-tenant washroom supply",
+        "url": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "name": "How sanitary disposal protects your plumbing",
+        "url": "https://tampons.ca/blog/how-sanitary-disposal-protects-your-plumbing"
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "name": "What goes in a workplace feminine hygiene kit?",
+        "url": "https://tampons.ca/blog/what-goes-in-a-workplace-feminine-hygiene-kit"
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "name": "Switching feminine hygiene suppliers: a checklist",
+        "url": "https://tampons.ca/blog/switching-feminine-hygiene-suppliers-a-checklist"
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "name": "Reducing washroom hygiene costs without cutting service",
+        "url": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "name": "Organic cotton vs conventional: what to stock",
+        "url": "https://tampons.ca/blog/organic-cotton-vs-conventional-tampons-for-facilities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "name": "Washroom audits: what inspectors actually look for",
+        "url": "https://tampons.ca/blog/washroom-audits-what-inspectors-look-for"
+      },
+      {
+        "@type": "ListItem",
+        "position": 21,
+        "name": "Multi-site washroom programs: the case for one contract",
+        "url": "https://tampons.ca/blog/multi-site-washroom-programs-one-contract"
+      }
+    ]
+  }
+]

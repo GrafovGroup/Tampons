@@ -1,0 +1,135 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 21,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "À quelle fréquence vider les contenants hygiéniques ?",
+        "url": "https://tampons.ca/fr/blogue/how-often-should-sanitary-bins-be-serviced"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Le mandat de 2023, expliqué",
+        "url": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Distributrices gratuites ou payantes",
+        "url": "https://tampons.ca/fr/blogue/free-vend-vs-coin-dispensers"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Coût du service au Canada",
+        "url": "https://tampons.ca/fr/blogue/cost-of-sanitary-disposal-service-canada"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Horaires qui évitent les ruptures",
+        "url": "https://tampons.ca/fr/blogue/restocking-schedules-that-prevent-run-outs"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Tailles et emplacement des contenants",
+        "url": "https://tampons.ca/fr/blogue/sanitary-bin-sizes-and-placement-guide"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Réglementation de l'élimination des déchets sanitaires",
+        "url": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "L'équité menstruelle au travail : analyse d'affaires",
+        "url": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "Mettre en place un programme de produits menstruels",
+        "url": "https://tampons.ca/fr/blogue/how-to-set-up-a-workplace-period-product-program"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "Produits menstruels à l'école : l'essentiel pour les administrations",
+        "url": "https://tampons.ca/fr/blogue/period-products-for-schools-what-administrators-need"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "Hygiène féminine pour gyms et centres sportifs",
+        "url": "https://tampons.ca/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "Normes d'hygiène des salles de bains en santé",
+        "url": "https://tampons.ca/fr/blogue/healthcare-facility-washroom-hygiene-standards"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "Options durables pour les entreprises",
+        "url": "https://tampons.ca/fr/blogue/sustainable-period-product-options-for-businesses"
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "name": "Guide du gestionnaire pour l'approvisionnement multilocataire",
+        "url": "https://tampons.ca/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply"
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "name": "Comment l'élimination hygiénique protège votre plomberie",
+        "url": "https://tampons.ca/fr/blogue/how-sanitary-disposal-protects-your-plumbing"
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "name": "Que contient une trousse d'hygiène féminine ?",
+        "url": "https://tampons.ca/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit"
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "name": "Changer de fournisseur : la liste de vérification",
+        "url": "https://tampons.ca/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist"
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "name": "Réduire les coûts sans couper le service",
+        "url": "https://tampons.ca/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service"
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "name": "Coton biologique ou conventionnel : quoi stocker",
+        "url": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "name": "Audits de salles de bains : ce que les inspecteurs vérifient",
+        "url": "https://tampons.ca/fr/blogue/washroom-audits-what-inspectors-look-for"
+      },
+      {
+        "@type": "ListItem",
+        "position": 21,
+        "name": "Programmes multisites : le cas du contrat unique",
+        "url": "https://tampons.ca/fr/blogue/multi-site-washroom-programs-one-contract"
+      }
+    ]
+  }
+]

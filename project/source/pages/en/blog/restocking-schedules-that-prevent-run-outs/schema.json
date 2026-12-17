@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Restocking schedules that prevent run-outs",
+    "description": "A simple model for matching restock frequency to washroom traffic.",
+    "datePublished": "2026-06-06",
+    "dateModified": "2026-06-06",
+    "inLanguage": "en-CA",
+    "articleSection": "Restocking",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/restocking-schedules-that-prevent-run-outs"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Restocking schedules that prevent run-outs",
+        "item": "https://tampons.ca/blog/restocking-schedules-that-prevent-run-outs"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How fast can a run-out be fixed between scheduled visits?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On a dense urban route, an off-schedule top-up typically lands within one or two business days. The site is already between forty other stops. The better answer is prevention: a logged run-out automatically tightens that washroom's cadence one step, so the same gap does not open twice."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do we need sensors to track dispenser levels?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Logged fill levels at each scheduled visit produce a reliable per-washroom pattern within four visits. Sensors add cost and a maintenance surface; a disciplined service log gets the same schedule quality for a building of almost any size."
+        }
+      }
+    ]
+  }
+]

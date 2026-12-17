@@ -1,0 +1,39 @@
+/* All deliberate layout repairs. Use --as-captured at build time to omit
+   these rules and reproduce the upstream clipping and sticky overlaps. */
+.site-header { --constrain-menu: 1 }
+
+/* Preserve desktop navigation and text sizes in the gap between the
+   mobile switch and a comfortable desktop fit. */
+@media (min-width:900px) and (max-width:1000px) {
+  .header-row { gap:14px!important; padding-inline:16px!important }
+  .desktop-nav { gap:10px!important }
+  .header-cta { padding-inline:16px!important }
+  .header-lang a { padding-inline:9px!important }
+}
+
+/* Guide and industry heads use 18ch and 20ch columns, measured in body
+   type. Keep the same column widths and line breaks. Clip the vertical
+   reveal only. Two French product headings also need up to one grid
+   gutter for the final word in three-column layouts. */
+:is([style="max-width:18ch"], [style="max-width:20ch"]) > h1 .mask-line,
+html:lang(fr) [style*="minmax(300px,1fr)"] > h1:has(+ p + p) .mask-line {
+  overflow:visible;
+  clip-path:inset(0 -65vw 0 0);
+}
+
+/* The source sticky block would cover the other column after wrapping. */
+@media (max-width:675px) {
+  [data-scrub=true] > div > div:first-child,
+  [style="position:sticky;top:110px"] { position:static!important }
+}
+@media (max-width:585px) {
+  main aside[style*="position:sticky"] { position:static!important }
+}
+
+/* Accommodate 320px phones with 16px gutters. */
+@media (max-width:351px) {
+  main [style*="minmax(320px,1fr)"],
+  main [style*="minmax(300px,1fr)"] { grid-template-columns:minmax(0,1fr)!important }
+  main h1,
+  main [style*="grid-template-columns:1fr 1fr;gap:10px"] { overflow-wrap:anywhere }
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Réglementation de l'élimination des déchets sanitaires",
+    "description": "Quelles règles régissent réellement les déchets sanitaires, et ce qu'un inspecteur vérifie.",
+    "datePublished": "2026-05-08",
+    "dateModified": "2026-05-08",
+    "inLanguage": "fr-CA",
+    "articleSection": "Conformité",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Réglementation de l'élimination des déchets sanitaires",
+        "item": "https://tampons.ca/fr/blogue/sanitary-waste-disposal-regulations-canada"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Les rebuts hygiéniques sont-ils biomédicaux ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Aux volumes ordinaires de salle de bains, non : ils sont traités comme déchets solides non dangereux dans les municipalités canadiennes. Les milieux de santé avec flux cliniques relèvent d'un régime distinct. Ce qui compte pour les régulateurs : le confinement et l'entretien : des unités couvertes qui ne débordent pas, sur calendrier documenté."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels dossiers devrions-nous pouvoir produire ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quatre choses : quelles cabines ont des contenants, le calendrier par salle de bains, les registres datés avec niveaux, et la déclaration de traitement en aval du fournisseur. Un contrat professionnel génère les quatre automatiquement ; les arrangements informels, aucun."
+        }
+      }
+    ]
+  }
+]

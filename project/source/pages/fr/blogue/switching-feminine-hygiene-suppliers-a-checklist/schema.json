@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Changer de fournisseur : la liste de vérification",
+    "description": "Fins de contrat, propriété de l'équipement et les questions de transition qui évitent les interruptions.",
+    "datePublished": "2025-12-05",
+    "dateModified": "2025-12-05",
+    "inLanguage": "fr-CA",
+    "articleSection": "Approvisionnement",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Changer de fournisseur : la liste de vérification",
+        "item": "https://tampons.ca/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quel préavis les contrats d'élimination exigent-ils ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Généralement 30 à 90 jours avant le renouvellement, avec renouvellement automatique si la fenêtre passe. Notez la fenêtre le jour de la signature. Si vous êtes déjà en renouvellement, demandez au nouveau fournisseur, absorber un court chevauchement est une concession d'intégration normale."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qu'advient-il des contenants de l'ancien fournisseur ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les unités du fournisseur sont récupérées à la sortie, d'où l'importance de programmer le retrait après la nouvelle installation. Ce que votre organisation a acheté reste ; l'inventaire photographié avant le préavis tranche tout différend."
+        }
+      }
+    ]
+  }
+]

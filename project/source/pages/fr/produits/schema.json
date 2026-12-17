@@ -1,0 +1,78 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 5,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Unités de distribution",
+        "url": "https://tampons.ca/fr/produits/dispenser-units"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contenants d'élimination",
+        "url": "https://tampons.ca/fr/produits/disposal-bins"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Tampons en vrac",
+        "url": "https://tampons.ca/fr/produits/tampons"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Serviettes et protège-dessous",
+        "url": "https://tampons.ca/fr/produits/pads-liners"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Produits en coton biologique",
+        "url": "https://tampons.ca/fr/produits/organic-cotton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Équipement"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Vendez-vous l'équipement sans contrat de service ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — distributrices et contenants sont offerts en fourniture et installation sans service continu. La plupart des installations ajoutent le service planifié dans la première année, parce que la recharge autogérée est le point de rupture typique des programmes, mais rien ne l'exige."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Par quoi commencer pour un premier achat ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Partez du plancher de conformité : des contenants couverts dans chaque cabine, puis une distributrice à deux colonnes par salle de bains. Le format des contenants suit le trafic — mince pour les cabines de bureau, plus grande capacité pour gyms et écoles. Le formulaire de soumission dimensionne les deux."
+        }
+      }
+    ]
+  }
+]

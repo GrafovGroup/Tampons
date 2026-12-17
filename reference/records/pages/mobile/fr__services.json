@@ -1,0 +1,617 @@
+{
+ "url": "https://tampons.ca/fr/services",
+ "view": "mobile",
+ "browser": "159.0.8154.107",
+ "at": "2026-12-17T16:32:48+00:00",
+ "responseSha256": "45c9730fa845c4a55adebe5bd2b2fb732776961207b46020668b6d10dac94839",
+ "lang": "fr-CA",
+ "title": "Services | Tampons.ca",
+ "document": [
+  390,
+  4897
+ ],
+ "samples": {
+  "header": {
+   "box": [
+    0,
+    0,
+    390,
+    75
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(7, 23, 27, 0.72)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "fixed",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  ".header-row": {
+   "box": [
+    0,
+    2,
+    390,
+    72
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "14px 16px",
+   "margin": "0px",
+   "gap": "16px",
+   "display": "flex",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  ".desktop-nav": {
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "14.5px",
+   "weight": "500",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px 0px 0px auto",
+   "gap": "10px",
+   "display": "none",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  ".nav-burger": {
+   "box": [
+    212.53,
+    16,
+    46,
+    44
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "12px",
+   "margin": "0px 0px 0px 49.7812px",
+   "gap": "5px",
+   "display": "flex",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "header .pill-cta": {
+   "box": [
+    274.53,
+    16,
+    99.47,
+    44
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "13px",
+   "weight": "600",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(7, 23, 27)",
+   "background": "rgb(232, 100, 90)",
+   "padding": "10px 14px",
+   "margin": "0px",
+   "gap": "10px",
+   "display": "flex",
+   "position": "static",
+   "radius": "999px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main": {
+   "box": [
+    0,
+    0,
+    390,
+    2927
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "78px 0px 0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main section": {
+   "box": [
+    0,
+    78,
+    390,
+    903.78
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgb(7, 23, 27)",
+   "padding": "52px 16px 40px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "h1": {
+   "box": [
+    16,
+    169,
+    358,
+    71.38
+   ],
+   "font": "Archivo, \"Archivo Fallback\", sans-serif",
+   "size": "34px",
+   "weight": "700",
+   "line": "34px",
+   "spacing": "-1.19px",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "h2": {
+   "box": [
+    16,
+    401.94,
+    358,
+    21
+   ],
+   "font": "\"JetBrains Mono\", \"JetBrains Mono Fallback\", monospace",
+   "size": "16px",
+   "weight": "700",
+   "line": "normal",
+   "spacing": "2.56px",
+   "color": "rgb(88, 168, 184)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "30px 0px 0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "h3": {
+   "box": [
+    41,
+    2316.56,
+    308,
+    40
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16.5px",
+   "weight": "700",
+   "line": "normal",
+   "spacing": "-0.165px",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main p": {
+   "box": [
+    16,
+    266.38,
+    358,
+    105.56
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "26.4px",
+   "spacing": "normal",
+   "color": "rgb(147, 174, 178)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "26px 0px 0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "618.048px"
+  },
+  "main .f-display": {
+   "box": [
+    16,
+    169,
+    358,
+    71.38
+   ],
+   "font": "Archivo, \"Archivo Fallback\", sans-serif",
+   "size": "34px",
+   "weight": "700",
+   "line": "34px",
+   "spacing": "-1.19px",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main a": {
+   "box": [
+    16,
+    130,
+    34.05,
+    15
+   ],
+   "font": "\"JetBrains Mono\", \"JetBrains Mono Fallback\", monospace",
+   "size": "11.5px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "1.61px",
+   "color": "rgb(110, 136, 140)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "[data-tile]": {
+   "box": [
+    16,
+    1037.78,
+    358,
+    220
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgb(7, 23, 27)",
+   "padding": "24px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "flex",
+   "position": "relative",
+   "radius": "16px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "footer": {
+   "box": [
+    0,
+    3359.83,
+    390,
+    1537.56
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgb(7, 23, 27)",
+   "padding": "48px 16px 34px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  }
+ },
+ "sections": [
+  [
+   "Cinq services.\nUn seul fournisseur.",
+   [
+    0,
+    78,
+    390,
+    903.78
+   ],
+   "rgb(7, 23, 27)"
+  ],
+  [
+   "",
+   [
+    0,
+    981.78,
+    390,
+    1271.78
+   ],
+   "rgb(12, 34, 41)"
+  ],
+  [
+   "Questions fréquentes",
+   [
+    0,
+    2253.56,
+    390,
+    673.44
+   ],
+   "rgb(7, 23, 27)"
+  ]
+ ],
+ "links": [
+  "#main",
+  "/fr",
+  "/fr/services",
+  "/fr/services/sanitary-disposal-service",
+  "/fr/services/feminine-hygiene-dispensers",
+  "/fr/services/bulk-feminine-hygiene-supply",
+  "/fr/services/washroom-restocking",
+  "/fr/produits",
+  "/fr/produits/dispenser-units",
+  "/fr/produits/disposal-bins",
+  "/fr/produits/tampons",
+  "/fr/industries",
+  "/fr/industries/offices",
+  "/fr/industries/schools",
+  "/fr/industries/healthcare",
+  "/fr/industries/property-management",
+  "/fr/zones-desservies",
+  "/fr/zones-desservies/toronto",
+  "/fr/zones-desservies/ottawa",
+  "/fr/zones-desservies/vancouver",
+  "/fr/lois-equite-menstruelle",
+  "/fr/lois-equite-menstruelle/ontario",
+  "/fr/lois-equite-menstruelle/quebec",
+  "/fr/lois-equite-menstruelle/british-columbia",
+  "/fr/guides",
+  "/fr/guides/sanitary-waste-disposal-guide",
+  "/fr/guides/how-sanitary-disposal-service-works",
+  "/fr/guides/choosing-feminine-hygiene-dispensers",
+  "/fr/blogue",
+  "/fr/comment-ca-fonctionne",
+  "/services",
+  "/fr/demander-une-soumission",
+  "/fr/services/workplace-menstrual-program",
+  "/fr/zones-desservies/montreal",
+  "/fr/notre-approvisionnement",
+  "/fr/a-propos",
+  "/fr/faq",
+  "/fr/contact",
+  "/fr/confidentialite",
+  "/fr/conditions"
+ ],
+ "controls": [],
+ "fonts": [
+  [
+   "Archivo",
+   "600",
+   "normal"
+  ],
+  [
+   "Archivo",
+   "700",
+   "normal"
+  ],
+  [
+   "Instrument Sans",
+   "400",
+   "normal"
+  ],
+  [
+   "Instrument Sans",
+   "500",
+   "normal"
+  ],
+  [
+   "Instrument Sans",
+   "600",
+   "normal"
+  ],
+  [
+   "Instrument Sans Fallback",
+   "normal",
+   "normal"
+  ],
+  [
+   "JetBrains Mono",
+   "400",
+   "normal"
+  ],
+  [
+   "JetBrains Mono",
+   "500",
+   "normal"
+  ]
+ ],
+ "currentImages": [],
+ "reveal": [
+  10,
+  10
+ ],
+ "breakpoints": [
+  "(prefers-reduced-motion: reduce)",
+  "(pointer: coarse)",
+  "(max-width: 560px)",
+  "(max-width: 899px)",
+  "(width <= 899px)",
+  "(width <= 480px)",
+  "(width <= 360px)"
+ ],
+ "unrevealed": [],
+ "file": "pages/mobile/fr__services.png",
+ "screenshotSha256": "75b773134fa26ba8b957106f503b61932847bc799062709338ce2d6725549ba4",
+ "requests": [
+  [
+   "asset",
+   "GET",
+   "font",
+   "https://tampons.ca/_next/static/media/051742360c26797e-s.p.102b7f24.woff2"
+  ],
+  [
+   "asset",
+   "GET",
+   "font",
+   "https://tampons.ca/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2"
+  ],
+  [
+   "asset",
+   "GET",
+   "font",
+   "https://tampons.ca/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2"
+  ],
+  [
+   "asset",
+   "GET",
+   "other",
+   "https://tampons.ca/icon.svg"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/10cbf02e6fc36465.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/82abf2d65f5428ae.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/87a97232998abe09.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/d2be314c3ece3fbe.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/e1644530c211a6bf.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/ec3b04cbd9be148b.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/f2f58a7e93290fbb.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/ff1a16fafef87110.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/turbopack-208d4836137e791f.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "stylesheet",
+   "https://tampons.ca/_next/static/chunks/49dc78357289ed7b.css"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/demander-une-soumission"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr/services/sanitary-disposal-service"
+  ],
+  [
+   "block",
+   "GET",
+   "script",
+   "https://app.wtf.ca/hm.js?p=tampons"
+  ],
+  [
+   "block",
+   "GET",
+   "script",
+   "https://uhnwi.ai/xp.js"
+  ],
+  [
+   "document",
+   "GET",
+   "document",
+   "https://tampons.ca/fr/services"
+  ]
+ ],
+ "errors": []
+}

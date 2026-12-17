@@ -1,0 +1,54 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Réapprovisionnement des salles de bains"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qu'est-ce qui est réapprovisionné exactement ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ce que vos salles consomment, selon une liste fixée ensemble au départ : tampons et serviettes pour les distributrices (conventionnel, biologique ou les deux), doublures pour les contenants, et en option les consommables adjacents, savon, papier, désodorisation : si vous voulez un seul fournisseur pour la pièce. Chaque visite consigne ce qui est entré, par salle, et la consommation devient une donnée : quels emplacements brûlent le stock, lesquels bougent à peine, où resserrer ou relâcher. La liste est une annexe d'horaire, pas une clause, ajouter un produit ou une salle est un courriel."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le réapprovisionnement fonctionne-t-il sans contrat d'élimination ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui : le réapprovisionnement fonctionne seul partout où l'élimination est déjà couverte ou gérée par vos soins. L'économie favorise simplement la combinaison : une visite de recharge seule porte les frais de tournée complets, tandis qu'une visite combinée les partage, si bien que le prix recharge-seule se rapproche du prix tout-inclus plus que les acheteurs ne s'y attendent. Opérationnellement, les services interagissent : le technicien qui remplit une distributrice regarde le contenant de toute façon. Nous coterons la recharge seule sans pression ; les chiffres plaident d'eux-mêmes au renouvellement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "En combien de temps corrigez-vous une rupture ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sur une tournée urbaine dense, un appoint hors calendrier arrive généralement en un ou deux jours ouvrables : votre site se trouve déjà entre d'autres arrêts, la visite marginale est un détour, pas une expédition. Signalez-le au bureau de service (ou directement au technicien ; les comptes ont le contact de tournée) et la visite est consignée comme toute autre. La mécanique la plus importante est préventive : chaque rupture resserre automatiquement la cadence de cette salle d'un cran, et la règle du remplissage complet avec marge du tiers fait qu'une semaine de pointe ne devrait jamais vider une distributrice."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "How often should sanitary bins be serviced?",
+    "description": "Most facilities land on a 2–4 week cycle. Here is how traffic, washroom count and season move that number.",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-08-02",
+    "inLanguage": "en-CA",
+    "articleSection": "Sanitary disposal",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/how-often-should-sanitary-bins-be-serviced"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How often should sanitary bins be serviced?",
+        "item": "https://tampons.ca/blog/how-often-should-sanitary-bins-be-serviced"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What if a bin overflows between visits?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Report it and we add an unscheduled visit at no charge, then tighten your cycle so it doesn't recur."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can the cycle change with the season?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, seasonal schedules are standard for campuses and retail; we set the calendar with you once."
+        }
+      }
+    ]
+  }
+]

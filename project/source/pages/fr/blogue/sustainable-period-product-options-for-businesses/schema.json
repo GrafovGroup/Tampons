@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Options durables pour les entreprises",
+    "description": "Coton biologique, emballage, et ce que les rapports de durabilité attendent réellement de vos salles de bains.",
+    "datePublished": "2026-02-13",
+    "dateModified": "2026-02-13",
+    "inLanguage": "fr-CA",
+    "articleSection": "Approvisionnement",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/sustainable-period-product-options-for-businesses"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Options durables pour les entreprises",
+        "item": "https://tampons.ca/fr/blogue/sustainable-period-product-options-for-businesses"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "La prime du biologique vaut-elle la peine pour un grand programme ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Faites le calcul absolu : une prime de 30 % sur 2 $ par employé par année fait 60 cents. Si des engagements de durabilité existent dans l'organisation, peu de revendications coûtent moins par unité de visibilité. Pilotez deux immeubles, confirmez dans les données, puis décidez."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Peut-on soutenir les employées qui utilisent des produits réutilisables ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, par la salle de bains elle-même : eau chaude fiable et savon, intimité des cabines, et élimination pour les emballages. Aucun inventaire requis, c'est une norme de conception et d'entretien, et cela signale un programme qui a pensé à tout le monde."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+[data-loader] { display:none!important }
+[data-reveal] { opacity:1!important; transform:none!important }
+[data-acc-a] { height:auto!important; opacity:1!important; visibility:visible!important }
+form button[type=submit] { display:none!important }
+form::after { content:"Offline copy. Delivery disabled." }
+:lang(fr) form::after { content:"Copie hors ligne. Envoi désactivé." }

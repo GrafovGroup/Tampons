@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Sanitary waste disposal regulations in Canada",
+    "description": "Which rules actually govern sanitary waste. And what an inspector looks for.",
+    "datePublished": "2026-05-08",
+    "dateModified": "2026-05-08",
+    "inLanguage": "en-CA",
+    "articleSection": "Compliance",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sanitary waste disposal regulations in Canada",
+        "item": "https://tampons.ca/blog/sanitary-waste-disposal-regulations-canada"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is sanitary waste classified as biohazardous?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In ordinary washroom volumes, no. It is handled as non-hazardous solid waste across Canadian municipalities. Healthcare settings with clinical waste streams are a separate regime. What regulators care about in washrooms is containment and serviceability: covered units that do not overflow, on a documented schedule."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What records should we be able to produce?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Four things: which stalls have receptacles, the service schedule per washroom, dated visit records with fill levels, and your provider's downstream handling statement. A professional service contract generates all four automatically; informal arrangements generate none of them."
+        }
+      }
+    ]
+  }
+]

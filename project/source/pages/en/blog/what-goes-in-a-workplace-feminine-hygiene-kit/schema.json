@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "What goes in a workplace feminine hygiene kit?",
+    "description": "The vanity-basket standard: contents, restocking, and where kits beat dispensers.",
+    "datePublished": "2025-12-19",
+    "dateModified": "2025-12-19",
+    "inLanguage": "en-CA",
+    "articleSection": "Supply",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/what-goes-in-a-workplace-feminine-hygiene-kit"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "What goes in a workplace feminine hygiene kit?",
+        "item": "https://tampons.ca/blog/what-goes-in-a-workplace-feminine-hygiene-kit"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Basket or dispenser, how do we choose?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "By traffic. A washroom serving under roughly twenty people runs fine on a refreshed basket. Past that, open baskets empty unpredictably and the empty state does real damage. A managed single-vend dispenser holds more, meters usage, and stays credible between visits."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do tampons really expire?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, typically around five years from manufacture. Humid washroom storage shortens that. A refresh rotation on the service schedule keeps stock inside its life; a set-and-forget kit from three office managers ago does not."
+        }
+      }
+    ]
+  }
+]

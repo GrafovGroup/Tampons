@@ -1,0 +1,55 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Zones desservies",
+        "item": "https://tampons.ca/fr/service-areas"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Edmonton"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Desservez-vous tout le secteur de Edmonton ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nos journées de tournée couvrent le centre de Edmonton et les zones d'emploi environnantes, et la plupart des adresses se trouvent entre des arrêts existants plutôt qu'au bout d'un trajet dédié — c'est ce qui garde le tarif compétitif. Les sites en périphérie sont desservis sur la même tournée quand ils s'inscrivent dans la journée; sinon nous passons à un approvisionnement planifié coordonné avec votre transport, pour que le réapprovisionnement arrive à une date prévisible plutôt qu'au passage d'un camion. Un portefeuille réparti sur plusieurs villes reste sur un seul contrat, avec des registres par site et une facture consolidée."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "À quelle fréquence les contenants sont-ils vidés à Edmonton ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La plupart des salles de bains fonctionnent sur un cycle de 2 à 4 semaines. Nous fixons la fréquence par salle de bains, pas par immeuble : une tour à fort achalandage peut passer à 2 semaines pendant qu'un étage plus calme du même portefeuille tient 8 ou 13 semaines. Les deux premiers mois servent de période de mesure — chaque visite consigne le niveau de remplissage, et le calendrier s'ajuste ensuite sur ces données réelles plutôt que sur une estimation de départ. Un remplissage précoce consigné signale automatiquement la salle pour révision, si bien qu'un cycle se resserre avant un deuxième débordement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quelles règles s'appliquent aux employeurs de AB ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Deux régimes coexistent. Les employeurs sous réglementation fédérale — banques, télécoms, transport interprovincial, sociétés d'État — doivent depuis décembre 2023 fournir des produits menstruels gratuits dans chaque cabinet de toilette, avec un contenant couvert dans chaque cabine. Les autres relèvent des règles de AB. Notre page de conformité provinciale détaille les deux et cite les textes sources; en pratique, beaucoup d'employeurs provinciaux adoptent volontairement la norme fédérale, parce que la direction réglementaire est uniforme et qu'une mise à niveau sous échéance coûte plus cher qu'une adoption précoce."
+        }
+      }
+    ]
+  }
+]

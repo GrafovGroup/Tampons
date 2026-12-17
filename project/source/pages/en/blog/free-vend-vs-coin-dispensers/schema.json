@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Free-vend vs. coin dispensers",
+    "description": "Why most workplaces are converting to free-vend, and what it changes for restocking volume.",
+    "datePublished": "2026-07-04",
+    "dateModified": "2026-07-04",
+    "inLanguage": "en-CA",
+    "articleSection": "Dispensers",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/free-vend-vs-coin-dispensers"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Free-vend vs. coin dispensers",
+        "item": "https://tampons.ca/blog/free-vend-vs-coin-dispensers"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can our existing coin dispensers be converted instead of replaced?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually yes. Units from the major commercial manufacturers accept free-vend conversion kits that replace the coin mechanism while keeping the housing, lock and mounting. Older or off-brand units without an available kit get replaced with a standard twin-column unit in the same wall footprint. The changeover is typically under an hour per washroom either way."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does free-vend product get taken in bulk?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Data from converted sites says no. Usage rises for the first two to three weeks while occupants learn the supply is reliable, then settles modestly above the coin-era baseline. Single-vend mechanisms, a logged restocking schedule and a quality product keep usage self-regulating, hoarding is a response to unreliable supply, not to free supply."
+        }
+      }
+    ]
+  }
+]

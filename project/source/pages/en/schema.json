@@ -1,0 +1,63 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Tampons.ca",
+    "url": "https://tampons.ca",
+    "inLanguage": [
+      "en-CA",
+      "fr-CA"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Who is required to provide menstrual products in Canadian workplaces?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Since December 2023, federally regulated employers must provide menstrual products free of charge in every washroom, along with a covered disposal receptacle. Provincially regulated workplaces follow their own province's rules, which vary. Our compliance pages break each one down."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How often should sanitary disposal bins be serviced?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most washrooms run on a four-week cycle. High-traffic sites move to two weeks; low-occupancy sites go to eight or thirteen. We set frequency per washroom after the site walk, then adjust once real usage data comes in."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you supply dispensers, or only the products?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both. We supply and install units, or we simply keep the units already on your walls stocked. If you are converting coin units to free-vend for a compliance program, we handle the changeover as part of the rollout."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you service multiple sites under one account?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. One agreement, consolidated invoicing, and service records broken out per site, from two buildings to a national portfolio. Multi-province accounts get bilingual documentation as standard."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is a quote calculated?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On washroom count, service frequency, number of bins and dispensers, product mix and location. We quote per site and hold the rate for the term. No per-visit surprises."
+        }
+      }
+    ]
+  }
+]

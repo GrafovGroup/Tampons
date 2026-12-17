@@ -1,0 +1,54 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Feminine hygiene dispensers"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you install into tile?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, tile, drywall, concrete and masonry are all standard mounts, each with the right anchors, and tile is the most common surface we see in commercial washrooms. The installer drills through grout lines where possible, uses tile-rated bits and anchors sized to the unit's loaded weight, and seals penetrations so moisture cannot migrate behind the wall. Where drilling is not allowed at all, heritage designations, some landlord fit-out rules, glass partitions. We specify free-standing or partition-hung units instead, and note the constraint in the site file so future service visits and any relocations start from accurate information rather than rediscovery."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can our existing coin units be converted?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most commercial units from the major manufacturers accept free-vend conversion kits: the coin mechanism comes out, a free-vend mechanism goes in, and the housing, lock and wall mounting all stay. The changeover runs under an hour per unit and the washroom keeps working around it. Units too old or off-brand for a kit get replaced with a standard twin-column free-vend unit in the same wall footprint. For federally regulated employers this conversion is not optional, coin-operated dispensing does not meet the free-of-charge requirement. And we sequence conversions so every washroom in a building switches in one visit, leaving no mixed period where some floors comply and others do not."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who refills the dispensers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our route technician does, on the same logged visit that services your sanitary bins. One truck, one schedule, one record. Each visit checks both columns, refills to full, tests the vend mechanism, and logs the starting level so the schedule learns your real consumption instead of running on an estimate. If your own janitorial team prefers to handle top-ups between visits, we supply case stock on the same delivery and the technician still verifies levels and mechanism health each cycle, belt and suspenders that costs nothing extra. Either way, an empty dispenser between visits is treated as a service failure on our side, not a supply question on yours."
+        }
+      }
+    ]
+  }
+]

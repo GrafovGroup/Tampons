@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Sanitary bin sizes and placement guide",
+    "description": "Stall dimensions, capacity classes, and where bins actually fit.",
+    "datePublished": "2026-05-22",
+    "dateModified": "2026-05-22",
+    "inLanguage": "en-CA",
+    "articleSection": "Sanitary disposal",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sanitary bin sizes and placement guide",
+        "item": "https://tampons.ca/blog/sanitary-bin-sizes-and-placement-guide"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does every stall really need its own bin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A shared bin outside the stalls forces users to carry waste through the washroom, which most will not do. The plumbing takes it instead. Per-stall coverage is also what the federal mandate's covered-receptacle requirement expects, and it spreads volume so each unit fills two to three times slower."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What about accessible stalls where floor space is regulated?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use a compact wall-mounted unit at seated reach height. It preserves the transfer space beside the toilet while keeping coverage, removing the bin entirely to pass a clearance measurement creates both a hygiene gap and a compliance gap."
+        }
+      }
+    ]
+  }
+]

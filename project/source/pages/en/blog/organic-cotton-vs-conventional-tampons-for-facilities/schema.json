@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Organic cotton vs conventional: what to stock",
+    "description": "The honest differences, the cost delta, and a mixed-program template.",
+    "datePublished": "2025-11-07",
+    "dateModified": "2025-11-07",
+    "inLanguage": "en-CA",
+    "articleSection": "Supply",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/organic-cotton-vs-conventional-tampons-for-facilities"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Organic cotton vs conventional: what to stock",
+        "item": "https://tampons.ca/blog/organic-cotton-vs-conventional-tampons-for-facilities"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do organic tampons work in standard dispensers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, quality organic lines are packaged to the same dispenser formats as conventional. Vend reliability and jam rates are equivalent between quality manufacturers; the mechanism cares about wrapper geometry, not cotton certification."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should we survey staff before choosing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A mixed twin-column program answers the question better than a survey: stated preference and actual draw differ, and the restock log measures the real one silently. Run mixed columns for a quarter and let the data set the purchasing split."
+        }
+      }
+    ]
+  }
+]

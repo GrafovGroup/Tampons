@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Period products for schools: what administrators need",
+    "description": "Running a provincial school program across dozens of buildings without it becoming a second job.",
+    "datePublished": "2026-03-27",
+    "dateModified": "2026-03-27",
+    "inLanguage": "en-CA",
+    "articleSection": "Schools",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/period-products-for-schools-what-administrators-need"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Period products for schools: what administrators need",
+        "item": "https://tampons.ca/blog/period-products-for-schools-what-administrators-need"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which provinces require school provision?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ontario supplies products to school boards through a provincial agreement; British Columbia has required school provision since 2019; several other provinces fund pilots or board-level programs. The specifics move quickly, check your board's current directive. But the direction is uniform: toward provision."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do we handle vandalism concerns?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Choose hardware for it: metal-bodied, single-vend, minimal moving parts, tamper-resistant fasteners. Boards report vandalism concentrates in the first weeks and drops once units become unremarkable. Repair-or-replace turnaround matters more than prevention. A broken unit left broken teaches students the program is not real."
+        }
+      }
+    ]
+  }
+]

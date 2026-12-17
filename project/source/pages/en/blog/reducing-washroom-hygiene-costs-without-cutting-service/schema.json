@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Reducing washroom hygiene costs without cutting service",
+    "description": "Where the real savings hide: frequency tuning, route bundling, and unit sizing.",
+    "datePublished": "2025-11-21",
+    "dateModified": "2025-11-21",
+    "inLanguage": "en-CA",
+    "articleSection": "Pricing",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Reducing washroom hygiene costs without cutting service",
+        "item": "https://tampons.ca/blog/reducing-washroom-hygiene-costs-without-cutting-service"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What single change saves the most?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vendor consolidation, in most portfolios. Disposal, restocking and supply as separate contracts each carry their own route charge to the same washroom. One combined visit collapses three travel charges into one, and the consolidated invoice usually reveals overlap nobody had itemised."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do we cut costs without staff noticing a difference?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cut only in structure: visit frequency at genuinely under-used washrooms, route consolidation, case-quantity buying. Every one of those is invisible at the point of use. The changes staff notice, cheaper product, fuller bins, empty dispensers, are exactly the ones that cost more than they save."
+        }
+      }
+    ]
+  }
+]

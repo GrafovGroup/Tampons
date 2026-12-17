@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Mettre en place un programme de produits menstruels",
+    "description": "Du premier audit au service courant, en cinq étapes.",
+    "datePublished": "2026-04-10",
+    "dateModified": "2026-04-10",
+    "inLanguage": "fr-CA",
+    "articleSection": "Conformité",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/how-to-set-up-a-workplace-period-product-program"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Mettre en place un programme de produits menstruels",
+        "item": "https://tampons.ca/fr/blogue/how-to-set-up-a-workplace-period-product-program"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Combien de temps prend un déploiement complet ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour un immeuble : audit la première semaine, pose en un passage la deuxième, réapprovisionnement actif la même semaine. Le calendrier s'ajuste sur les deux premiers mois de données. Les portefeuilles multisites échelonnent par immeuble au même rythme."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien coûte l'exploitation d'un programme ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le produit revient à 1 à 3 $ par employé par année. Les distributrices sont un achat unique de quelques centaines de dollars posées. Le réapprovisionnement et l'élimination se facturent par salle par visite et suivent le nombre d'immeubles, pas l'effectif. Pour la plupart des bureaux, le programme complet coûte moins par mois que le service de café."
+        }
+      }
+    ]
+  }
+]

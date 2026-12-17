@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "The 2023 workplace mandate, explained",
+    "description": "What federally regulated employers must provide since December 2023. And what it means for your washrooms.",
+    "datePublished": "2026-07-18",
+    "dateModified": "2026-07-18",
+    "inLanguage": "en-CA",
+    "articleSection": "Compliance",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/workplace-menstrual-product-mandate-canada-2024"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "The 2023 workplace mandate, explained",
+        "item": "https://tampons.ca/blog/workplace-menstrual-product-mandate-canada-2024"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does the rule apply to tenants in a private tower?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, if the tenant is a federally regulated employer. The obligation follows the employer, not the building."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What proof should we keep?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dated service records per washroom, stock levels, receptacle service, technician sign-off. That's what an inspection asks for."
+        }
+      }
+    ]
+  }
+]

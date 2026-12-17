@@ -1,0 +1,44 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 3,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Le guide de l'élimination des déchets sanitaires",
+        "url": "https://tampons.ca/fr/guides/sanitary-waste-disposal-guide"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Le fonctionnement du service d'élimination hygiénique",
+        "url": "https://tampons.ca/fr/guides/how-sanitary-disposal-service-works"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Choisir une distributrice d'hygiène féminine",
+        "url": "https://tampons.ca/fr/guides/choosing-feminine-hygiene-dispensers"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides"
+      }
+    ]
+  }
+]

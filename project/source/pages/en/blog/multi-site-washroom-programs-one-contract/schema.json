@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Multi-site washroom programs: the case for one contract",
+    "description": "Why portfolios consolidate washroom supply. And what to demand in exchange.",
+    "datePublished": "2025-10-10",
+    "dateModified": "2025-10-10",
+    "inLanguage": "en-CA",
+    "articleSection": "Procurement",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/multi-site-washroom-programs-one-contract"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Multi-site washroom programs: the case for one contract",
+        "item": "https://tampons.ca/blog/multi-site-washroom-programs-one-contract"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does consolidation typically save?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The visible saving is route pricing, sites folded into density price better than isolated stops. The larger saving is usually administrative: one reconciliation replacing dozens of local invoices, plus the first real per-site comparability, which surfaces over-visited sites no one had itemised. Portfolios commonly find structural savings in the five-to-fifteen per cent range in the first annual review."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can one contract handle sites in Québec and the rest of Canada?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, with bilingual documentation as a standard term, service records, invoices and site communications in both languages. For portfolios with federal-jurisdiction sites the same clause covers the Labour Code's documentation expectations. Ask for it at signature; retrofitting bilingual records later is the expensive version."
+        }
+      }
+    ]
+  }
+]

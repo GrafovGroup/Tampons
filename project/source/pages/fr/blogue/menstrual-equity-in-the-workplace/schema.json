@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "L'équité menstruelle au travail : analyse d'affaires",
+    "description": "Au-delà de la conformité : ce que la gratuité coûte réellement, et ce qu'elle rapporte.",
+    "datePublished": "2026-04-24",
+    "dateModified": "2026-04-24",
+    "inLanguage": "fr-CA",
+    "articleSection": "Conformité",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "L'équité menstruelle au travail : analyse d'affaires",
+        "item": "https://tampons.ca/fr/blogue/menstrual-equity-in-the-workplace"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Comment justifier le poste budgétaire à la direction ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Présentez l'arithmétique : le produit coûte 1 à 3 $ par employé par année, sous presque tout autre avantage, tout en touchant l'expérience quotidienne de la moitié de l'effectif. Ajoutez la direction réglementaire : le fédéral l'exige déjà, les provinces suivent, et l'adoption précoce coûte moins qu'une mise à niveau sous échéance."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il des produits dans les salles de bains des hommes aussi ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La norme fédérale répond : chaque cabinet, peu importe l'indication sur la porte. Les employés trans et non binaires utilisent toutes les salles de l'immeuble, et les salles individuelles servent tout le monde. La couverture par salle, sans hypothèse sur qui y entre, est à la fois la lecture conforme et la plus simple à exploiter."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,96 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 8,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Offices",
+        "url": "https://tampons.ca/industries/offices"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Schools (K-12)",
+        "url": "https://tampons.ca/industries/schools"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Universities & Colleges",
+        "url": "https://tampons.ca/industries/universities-colleges"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Gyms & Fitness",
+        "url": "https://tampons.ca/industries/gyms-fitness"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Healthcare & Clinics",
+        "url": "https://tampons.ca/industries/healthcare"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Hotels & Hospitality",
+        "url": "https://tampons.ca/industries/hospitality"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Property Management",
+        "url": "https://tampons.ca/industries/property-management"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Government & Institutional",
+        "url": "https://tampons.ca/industries/government-institutional"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Industries"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What if our facility spans more than one type?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Common — a tower with a gym floor, a campus with clinics. The schedule is set per washroom, not per building, so each area gets the cadence its traffic needs inside one contract. The site walk maps this washroom by washroom."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do different facility types pay different rates?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Rates follow washroom count, visit frequency and route density rather than facility category. A high-traffic gym costs more than a quiet office because it needs more visits — not because of its label. The quote prices your actual washrooms."
+        }
+      }
+    ]
+  }
+]

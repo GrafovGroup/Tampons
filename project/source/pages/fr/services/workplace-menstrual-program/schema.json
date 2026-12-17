@@ -1,0 +1,54 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Programme menstruel en milieu de travail"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quels employeurs la règle fédérale vise-t-elle ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La modification au Code canadien du travail vise les employeurs sous réglementation fédérale : banques, télécommunications et radiodiffusion, compagnies aériennes et aéroports, transport interprovincial et international, transport maritime et ports, sociétés d'État fédérales et fonction publique fédérale. C'est environ six pour cent des employés canadiens mais une grande part des portefeuilles multisites : chaque succursale bancaire et chaque aérogare compte. Depuis décembre 2023, ces employeurs doivent offrir des produits menstruels gratuits dans chaque cabinet, peu importe l'indication sur la porte, plus un contenant couvert dans chaque cabine. En cas de doute, votre équipe RH ou juridique saura immédiatement de quelle juridiction vous relevez."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Nous sommes sous réglementation provinciale, est-ce pertinent ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, pour trois raisons. D'abord, plusieurs provinces ont déjà des exigences : la Colombie-Britannique et l'Ontario dans certains milieux, des règles scolaires dans plusieurs provinces, et des consultations sont ouvertes ailleurs ; la direction réglementaire va uniformément vers la fourniture, jamais dans l'autre sens. Ensuite, la norme fédérale sert de référence de fait : quand votre province bougera, ce sera presque certainement sur ce modèle, et bâtir maintenant convertit une future échéance en programme déjà en place. Enfin, l'argumentaire tient sans mandat : un à trois dollars par employé par année pour supprimer une friction quotidienne de la moitié de l'effectif."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "S'agit-il d'un avis juridique ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non. Nos pages de conformité et cette FAQ résument des exigences réglementaires publiques pour aider les équipes d'installations à s'orienter, quelles juridictions exigent quoi, depuis quand, et la forme opérationnelle de la conformité. Elles sont soigneusement documentées et mises à jour, mais les règlements ont des exceptions, des périodes transitoires et des bulletins d'interprétation que seuls le texte source et un conseiller qualifié peuvent trancher pour votre situation. Utilisez nos résumés pour cadrer le programme ; utilisez le règlement lui-même, ou un avocat, pour toute décision aux conséquences juridiques. Quand nous citons une règle, nous lions la source."
+        }
+      }
+    ]
+  }
+]

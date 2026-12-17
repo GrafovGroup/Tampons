@@ -1,0 +1,44 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 3,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "The sanitary waste disposal guide",
+        "url": "https://tampons.ca/guides/sanitary-waste-disposal-guide"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "How sanitary disposal service works",
+        "url": "https://tampons.ca/guides/how-sanitary-disposal-service-works"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Choosing feminine hygiene dispensers",
+        "url": "https://tampons.ca/guides/choosing-feminine-hygiene-dispensers"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides"
+      }
+    ]
+  }
+]

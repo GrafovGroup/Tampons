@@ -1,0 +1,104 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 13,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Ontario",
+        "url": "https://tampons.ca/menstrual-equity-laws/ontario"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Quebec",
+        "url": "https://tampons.ca/menstrual-equity-laws/quebec"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "British Columbia",
+        "url": "https://tampons.ca/menstrual-equity-laws/british-columbia"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Alberta",
+        "url": "https://tampons.ca/menstrual-equity-laws/alberta"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Manitoba",
+        "url": "https://tampons.ca/menstrual-equity-laws/manitoba"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Saskatchewan",
+        "url": "https://tampons.ca/menstrual-equity-laws/saskatchewan"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Nova Scotia",
+        "url": "https://tampons.ca/menstrual-equity-laws/nova-scotia"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "New Brunswick",
+        "url": "https://tampons.ca/menstrual-equity-laws/new-brunswick"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "Newfoundland and Labrador",
+        "url": "https://tampons.ca/menstrual-equity-laws/newfoundland-labrador"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "Prince Edward Island",
+        "url": "https://tampons.ca/menstrual-equity-laws/prince-edward-island"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "Northwest Territories",
+        "url": "https://tampons.ca/menstrual-equity-laws/northwest-territories"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "Yukon",
+        "url": "https://tampons.ca/menstrual-equity-laws/yukon"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "Nunavut",
+        "url": "https://tampons.ca/menstrual-equity-laws/nunavut"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Compliance"
+      }
+    ]
+  }
+]

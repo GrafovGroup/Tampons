@@ -1,0 +1,54 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Workplace menstrual program"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which employers does the federal rule cover?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Canada Labour Code amendment covers federally regulated employers: banks, telecommunications and broadcasting, airlines and airports, interprovincial and international transportation, marine shipping and ports, federal Crown corporations, and the federal public service. That is roughly six per cent of Canadian employees but a large share of multi-site washroom portfolios. Every bank branch and every terminal counts. Since December 2023 these employers must provide menstrual products free of charge in every toilet room regardless of its gender marking, plus a covered disposal container in each stall. If you are unsure whether your organisation qualifies, the test is which jurisdiction's labour law governs your employment relationships. Your HR or legal team will know immediately."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "We're provincially regulated, is this still relevant?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, on three grounds. First, several provinces already have requirements — British Columbia and Ontario in specific settings, school-provision rules in multiple provinces. And consultations are open elsewhere; the regulatory direction is uniformly toward provision, never away from it. Second, the federal standard functions as the de facto benchmark: when your province moves, it will almost certainly look like the federal rule, so building to it now converts a future deadline project into a program you already run. Third, the business case stands without any mandate. One to three dollars per employee per year to remove a daily friction for half your workforce prices below almost any other benefit on your books."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this legal advice?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Our compliance pages and this FAQ summarise public regulatory requirements to help facilities teams orient. Which jurisdictions require what, since when, and what the operational shape of compliance looks like. They are researched carefully and updated as rules change, but regulations have exceptions, transition periods and interpretive bulletins that only the source text and qualified counsel can settle for your specific situation. Use our summaries to scope the program and brief your stakeholders; use the regulation itself, or a lawyer, for any decision where being wrong has legal consequences. When our pages cite a rule, we link the source so your counsel can start from the same text."
+        }
+      }
+    ]
+  }
+]

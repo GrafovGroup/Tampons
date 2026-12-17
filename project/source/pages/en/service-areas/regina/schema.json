@@ -1,0 +1,55 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Service areas",
+        "item": "https://tampons.ca/service-areas"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Regina"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you service all of Regina?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Our route days cover central Regina and the surrounding employment areas, and most addresses sit between existing stops rather than at the end of a dedicated trip, which is what keeps the rate competitive. Outlying sites ride the same route when they fit the day; where they do not, we switch to scheduled supply coordinated with your existing freight so restocking still lands on a predictable date rather than whenever a truck happens to be nearby. A portfolio spread across several cities stays on one contract with per-site service logs and a single consolidated invoice."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How often are bins serviced in Regina?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most washrooms run on a 2 to 4 week cycle. We set frequency per washroom rather than per building, so a high-traffic tower can move to 2 weeks while a quieter floor in the same portfolio holds at 8 or 13. The first two months are a measurement window: every visit logs the fill level, and the schedule is then trued against that real data instead of the estimate we started from. A logged early fill automatically flags that washroom for review, so a cycle tightens before a second overflow rather than after a complaint."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which rules apply to employers in SK?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Two regimes overlap. Federally regulated employers — banks, telecom, interprovincial transport, federal Crown corporations — have been required since December 2023 to provide menstrual products free of charge in every toilet room, with a covered receptacle in each stall. Everyone else follows SK rules. Our provincial compliance page breaks both down and links the source regulations; in practice many provincially regulated employers adopt the federal standard voluntarily, because the direction of travel is uniform and retrofitting under a deadline costs more than adopting early."
+        }
+      }
+    ]
+  }
+]

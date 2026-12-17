@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Menstrual equity in the workplace: a business case",
+    "description": "Beyond compliance. What free provision actually costs, and what it returns.",
+    "datePublished": "2026-04-24",
+    "dateModified": "2026-04-24",
+    "inLanguage": "en-CA",
+    "articleSection": "Compliance",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/menstrual-equity-in-the-workplace"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Menstrual equity in the workplace: a business case",
+        "item": "https://tampons.ca/blog/menstrual-equity-in-the-workplace"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do we justify the budget line to leadership?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Present the arithmetic: product costs $1–3 per employee per year, below almost any other benefit line. While touching daily experience for half the workforce. Add the compliance direction: federal workplaces are already required to provide products, and provincial regimes are moving the same way, so early adoption is cheaper than a deadline retrofit."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should products go in men's washrooms too?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The federal standard answers this: every toilet room, regardless of the marking on the door. Trans and non-binary employees use every washroom in the building, and single-occupancy rooms serve everyone. Coverage by room, not by assumption about who enters it, is both the compliant reading and the simpler one to operate."
+        }
+      }
+    ]
+  }
+]

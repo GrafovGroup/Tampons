@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Healthcare facility washroom hygiene standards",
+    "description": "What clinical environments require that other facilities don't.",
+    "datePublished": "2026-02-27",
+    "dateModified": "2026-02-27",
+    "inLanguage": "en-CA",
+    "articleSection": "Healthcare",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/healthcare-facility-washroom-hygiene-standards"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Healthcare facility washroom hygiene standards",
+        "item": "https://tampons.ca/blog/healthcare-facility-washroom-hygiene-standards"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does full-unit exchange matter so much in healthcare?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Because emptying a unit in place opens waste inside a patient-area washroom. An infection-prevention exposure, not a cleaning shortcut. Exchange means the sealed unit leaves, a sanitised one arrives, and the sanitising happens at a depot with proper equipment. The washroom never hosts open sanitary waste."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What documentation do accreditation surveyors expect?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A defined service interval per washroom, dated records of each exchange, and the provider's handling process. Surveys sample: they pick washrooms and ask for the trail. The contract service log answers in one document what an informal routine cannot answer at all."
+        }
+      }
+    ]
+  }
+]

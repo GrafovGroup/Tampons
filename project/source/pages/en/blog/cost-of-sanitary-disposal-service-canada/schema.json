@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Cost of sanitary disposal service in Canada",
+    "description": "The variables behind a quote: bins, frequency, sites, and access, with realistic ranges.",
+    "datePublished": "2026-06-20",
+    "dateModified": "2026-06-20",
+    "inLanguage": "en-CA",
+    "articleSection": "Pricing",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/cost-of-sanitary-disposal-service-canada"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Cost of sanitary disposal service in Canada",
+        "item": "https://tampons.ca/blog/cost-of-sanitary-disposal-service-canada"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why do quotes for the same building differ so much?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Because they quote different coverage. The most common gap: one supplier prices a bin in every stall while the other assumes one bin per washroom; the second quote is cheaper and produces overflow. Frequency assumptions and whether consumables are included explain most of the rest. Align the coverage assumptions and the prices converge."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is a longer contract term worth the discount?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Only after the service is proven. A locked rate over a longer term is a genuine hedge against increases, but signing one with an unproven supplier locks in their problems too. Run a short first term with a frequency-adjustment clause, then extend once two months of service logs show the cycle fits."
+        }
+      }
+    ]
+  }
+]

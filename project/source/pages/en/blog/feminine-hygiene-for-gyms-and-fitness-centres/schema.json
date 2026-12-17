@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Feminine hygiene for gyms & fitness centres",
+    "description": "Change-room traffic, January surges, and why placement beats unit count.",
+    "datePublished": "2026-03-13",
+    "dateModified": "2026-03-13",
+    "inLanguage": "en-CA",
+    "articleSection": "Gyms",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/feminine-hygiene-for-gyms-and-fitness-centres"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Feminine hygiene for gyms & fitness centres",
+        "item": "https://tampons.ca/blog/feminine-hygiene-for-gyms-and-fitness-centres"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How should service frequency change through the year?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Plan January through March at roughly double the baseline cadence, taper through spring, and hold a summer baseline. The right contract builds this into the schedule rather than treating each January as a surprise. And fill-level logs from last year are the best predictor of this year's curve."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do saunas and pools need different hardware?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Wet areas need moisture-rated units, stainless or treated finishes, sealed hinges. Standard powder-coated units corrode visibly within a year beside showers and pools, and a rusting bin reads as neglect no matter how good the service schedule is."
+        }
+      }
+    ]
+  }
+]

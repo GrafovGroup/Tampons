@@ -1,0 +1,1318 @@
+{
+ "url": "https://tampons.ca/",
+ "view": "mobile",
+ "browser": "159.0.8154.107",
+ "at": "2026-12-17T16:34:35+00:00",
+ "responseSha256": "dbb476cf7dc3c9119fa3192398b7a65b28e7149450c3e22398043569ad99f256",
+ "lang": "en-CA",
+ "title": "Tampons.ca — B2B feminine-care supply, Canada-wide",
+ "document": [
+  390,
+  11630
+ ],
+ "samples": {
+  "header": {
+   "box": [
+    0,
+    0,
+    390,
+    75
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(72, 89, 92)",
+   "background": "rgba(185, 187, 183, 0.792)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "fixed",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  ".header-row": {
+   "box": [
+    0,
+    2,
+    390,
+    72
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(72, 89, 92)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "14px 16px",
+   "margin": "0px",
+   "gap": "16px",
+   "display": "flex",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  ".desktop-nav": {
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "14.5px",
+   "weight": "500",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(72, 89, 92)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px 0px 0px auto",
+   "gap": "10px",
+   "display": "none",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  ".nav-burger": {
+   "box": [
+    213.2,
+    16,
+    46,
+    44
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(72, 89, 92)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "12px",
+   "margin": "0px 0px 0px 50.4531px",
+   "gap": "5px",
+   "display": "flex",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "header .pill-cta": {
+   "box": [
+    275.2,
+    16,
+    98.8,
+    44
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "13px",
+   "weight": "600",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(7, 23, 27)",
+   "background": "rgb(232, 100, 90)",
+   "padding": "10px 14px",
+   "margin": "0px",
+   "gap": "10px",
+   "display": "flex",
+   "position": "static",
+   "radius": "999px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main": {
+   "box": [
+    0,
+    0,
+    390,
+    9697.55
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "78px 0px 0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main section": {
+   "box": [
+    0,
+    78,
+    390,
+    1045.92
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgb(244, 241, 234)",
+   "padding": "40px 16px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "flex",
+   "position": "relative",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "h1": {
+   "box": [
+    16,
+    154,
+    358,
+    156.78
+   ],
+   "font": "Archivo, \"Archivo Fallback\", sans-serif",
+   "size": "40px",
+   "weight": "700",
+   "line": "38px",
+   "spacing": "-1.6px",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "h2": {
+   "box": [
+    16,
+    1288.92,
+    194.53,
+    67.19
+   ],
+   "font": "Archivo, \"Archivo Fallback\", sans-serif",
+   "size": "32px",
+   "weight": "700",
+   "line": "32px",
+   "spacing": "-1.12px",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main p": {
+   "box": [
+    16,
+    339.34,
+    358,
+    81.56
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "17px",
+   "weight": "400",
+   "line": "27.2px",
+   "spacing": "normal",
+   "color": "rgb(74, 97, 103)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "22px 0px 0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "520.812px"
+  },
+  "main .pill-cta": {
+   "box": [
+    43,
+    949.63,
+    304,
+    54
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "600",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(7, 23, 27)",
+   "background": "rgb(232, 100, 90)",
+   "padding": "17px 28px",
+   "margin": "2px 0px 0px",
+   "gap": "10px",
+   "display": "flex",
+   "position": "static",
+   "radius": "999px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main .kicker-sm": {
+   "box": [
+    43,
+    3788.43,
+    304,
+    14
+   ],
+   "font": "\"JetBrains Mono\", \"JetBrains Mono Fallback\", monospace",
+   "size": "11px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "1.54px",
+   "color": "rgb(44, 110, 127)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main .label-mono": {
+   "box": [
+    43,
+    656.63,
+    304,
+    16
+   ],
+   "font": "\"JetBrains Mono\", \"JetBrains Mono Fallback\", monospace",
+   "size": "12px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "1.68px",
+   "color": "rgb(44, 110, 127)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px 0px 9px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main .f-display": {
+   "box": [
+    16,
+    154,
+    358,
+    156.78
+   ],
+   "font": "Archivo, \"Archivo Fallback\", sans-serif",
+   "size": "40px",
+   "weight": "700",
+   "line": "38px",
+   "spacing": "-1.6px",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main a": {
+   "box": [
+    43,
+    1024.63,
+    279.75,
+    33.75
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "12.5px",
+   "weight": "400",
+   "line": "18.75px",
+   "spacing": "normal",
+   "color": "rgb(44, 110, 127)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "inline",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main form": {
+   "box": [
+    16,
+    532.55,
+    358,
+    555.58
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgb(255, 255, 255)",
+   "padding": "26px",
+   "margin": "0px",
+   "gap": "20px",
+   "display": "grid",
+   "position": "static",
+   "radius": "22px",
+   "columns": "304px",
+   "maxWidth": "none"
+  },
+  "main input": {
+   "box": [
+    43,
+    778.63,
+    144,
+    52
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgb(248, 247, 243)",
+   "padding": "15px 16px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "inline-block",
+   "position": "static",
+   "radius": "12px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "main select": {
+   "box": [
+    43,
+    681.63,
+    304,
+    52
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(11, 31, 36)",
+   "background": "rgb(248, 247, 243)",
+   "padding": "15px 44px 15px 16px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "inline-block",
+   "position": "static",
+   "radius": "12px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "[data-tile]": {
+   "box": [
+    16,
+    1471.32,
+    358,
+    300
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgb(12, 34, 41)",
+   "padding": "24px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "flex",
+   "position": "relative",
+   "radius": "16px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "[data-acc-group]": {
+   "box": [
+    16,
+    8989.55,
+    358,
+    644
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgba(0, 0, 0, 0)",
+   "padding": "0px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "[data-step]": {
+   "box": [
+    16,
+    4890.41,
+    358,
+    187.78
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgb(14, 43, 52)",
+   "padding": "24px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "16px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "[data-scrub]": {
+   "box": [
+    0,
+    4205.36,
+    390,
+    1538.17
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgb(7, 23, 27)",
+   "padding": "60px 16px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "relative",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  },
+  "footer": {
+   "box": [
+    0,
+    10130.38,
+    390,
+    1499.38
+   ],
+   "font": "\"Instrument Sans\", \"Instrument Sans Fallback\", system-ui, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "line": "normal",
+   "spacing": "normal",
+   "color": "rgb(234, 242, 241)",
+   "background": "rgb(7, 23, 27)",
+   "padding": "48px 16px 34px",
+   "margin": "0px",
+   "gap": "normal",
+   "display": "block",
+   "position": "static",
+   "radius": "0px",
+   "columns": "none",
+   "maxWidth": "none"
+  }
+ },
+ "sections": [
+  [
+   "Washrooms that\nnever run out.\nBins always emptied.",
+   [
+    0,
+    78,
+    390,
+    1045.92
+   ],
+   "rgb(244, 241, 234)"
+  ],
+  [
+   "",
+   [
+    0,
+    1123.92,
+    390,
+    59
+   ],
+   "rgb(12, 34, 41)"
+  ],
+  [
+   "Five services.\nOne supplier.",
+   [
+    0,
+    1182.92,
+    390,
+    1900.19
+   ],
+   "rgb(7, 23, 27)"
+  ],
+  [
+   "Since December 2023, federally\nregulated employers must provide\nmenstrual products, free of charge.",
+   [
+    0,
+    3083.11,
+    390,
+    1122.25
+   ],
+   "rgb(244, 241, 234)"
+  ],
+  [
+   "From first call\nto a standing route.",
+   [
+    0,
+    4205.36,
+    390,
+    1538.17
+   ],
+   "rgb(7, 23, 27)"
+  ],
+  [
+   "Facilities we serve",
+   [
+    0,
+    5743.53,
+    390,
+    1869.66
+   ],
+   "rgb(7, 23, 27)"
+  ],
+  [
+   "Serviced in 25 metros,\nshipped everywhere else.",
+   [
+    0,
+    7613.19,
+    390,
+    1186.36
+   ],
+   "rgb(12, 34, 41)"
+  ],
+  [
+   "What facility managers ask first",
+   [
+    0,
+    8799.55,
+    390,
+    898
+   ],
+   "rgb(7, 23, 27)"
+  ]
+ ],
+ "links": [
+  "#main",
+  "/",
+  "/services",
+  "/services/sanitary-disposal-service",
+  "/services/feminine-hygiene-dispensers",
+  "/services/bulk-feminine-hygiene-supply",
+  "/services/washroom-restocking",
+  "/products",
+  "/products/dispenser-units",
+  "/products/disposal-bins",
+  "/products/tampons",
+  "/industries",
+  "/industries/offices",
+  "/industries/schools",
+  "/industries/healthcare",
+  "/industries/property-management",
+  "/service-areas",
+  "/service-areas/toronto",
+  "/service-areas/ottawa",
+  "/service-areas/vancouver",
+  "/menstrual-equity-laws",
+  "/menstrual-equity-laws/ontario",
+  "/menstrual-equity-laws/quebec",
+  "/menstrual-equity-laws/british-columbia",
+  "/guides",
+  "/guides/sanitary-waste-disposal-guide",
+  "/guides/how-sanitary-disposal-service-works",
+  "/guides/choosing-feminine-hygiene-dispensers",
+  "/blog",
+  "/how-it-works",
+  "/fr",
+  "/get-a-quote",
+  "/services/workplace-menstrual-program",
+  "/industries/universities-colleges",
+  "/industries/gyms-fitness",
+  "/industries/hospitality",
+  "/industries/government-institutional",
+  "/service-areas/montreal",
+  "/service-areas/calgary",
+  "/service-areas/edmonton",
+  "/service-areas/winnipeg",
+  "/service-areas/quebec-city",
+  "/service-areas/hamilton",
+  "/service-areas/halifax",
+  "/service-areas/kitchener-waterloo",
+  "/service-areas/london",
+  "/service-areas/st-catharines-niagara",
+  "/service-areas/victoria",
+  "/how-we-supply",
+  "/about",
+  "/faq",
+  "/contact",
+  "/privacy",
+  "/terms"
+ ],
+ "controls": [
+  "Get my price",
+  "Who is required to provide menstrual products in Canadian workplaces?−",
+  "How often should sanitary disposal bins be serviced?+",
+  "Do you supply dispensers, or only the products?+",
+  "Can you service multiple sites under one account?+",
+  "How is a quote calculated?+"
+ ],
+ "fonts": [
+  [
+   "Archivo",
+   "600",
+   "normal"
+  ],
+  [
+   "Archivo",
+   "700",
+   "normal"
+  ],
+  [
+   "Instrument Sans",
+   "400",
+   "normal"
+  ],
+  [
+   "Instrument Sans",
+   "500",
+   "normal"
+  ],
+  [
+   "Instrument Sans",
+   "600",
+   "normal"
+  ],
+  [
+   "Instrument Sans Fallback",
+   "normal",
+   "normal"
+  ],
+  [
+   "JetBrains Mono",
+   "400",
+   "normal"
+  ]
+ ],
+ "currentImages": [],
+ "reveal": [
+  53,
+  39
+ ],
+ "breakpoints": [
+  "(prefers-reduced-motion: reduce)",
+  "(pointer: coarse)",
+  "(max-width: 560px)",
+  "(max-width: 899px)",
+  "(width <= 899px)",
+  "(width <= 480px)",
+  "(width <= 360px)"
+ ],
+ "unrevealed": [
+  "<div data-reveal=\"true\" data-delay=\"520\" style=\"display:flex;flex-wrap",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<a data-tile=\"true\" data-reveal=\"true\" data-delay=\"350\" style=\"positio",
+  "<span style=\"position: absolute; width: 340px; height: 340px; border-r",
+  "<a data-reveal=\"true\" data-delay=\"330\" class=\"chip\" href=\"/service-are",
+  "<a data-reveal=\"true\" data-delay=\"360\" class=\"chip\" href=\"/service-are",
+  "<a data-reveal=\"true\" data-delay=\"390\" class=\"chip\" href=\"/service-are",
+  "<a data-reveal=\"true\" data-delay=\"420\" class=\"chip\" style=\"border:1px "
+ ],
+ "states": [
+  {
+   "key": "intro-1",
+   "title": "First visit · Supplied.",
+   "file": "states/mobile/home--intro-1.png",
+   "screenshotSha256": "4a501677173c7c4a855bec7eb5f65705b669fddb5ef88fbc5945e3d1772903b1",
+   "scrollY": 0
+  },
+  {
+   "key": "intro-2",
+   "title": "First visit · Serviced.",
+   "file": "states/mobile/home--intro-2.png",
+   "screenshotSha256": "a96e7f16a21617c393e7427af2883a8f44327ba256a2d48d663df6d4af797d14",
+   "scrollY": 0
+  },
+  {
+   "key": "intro-3",
+   "title": "First visit · Stocked.",
+   "file": "states/mobile/home--intro-3.png",
+   "screenshotSha256": "27b5eef2607df1f080a0b003a82e797f728ec3dd04ebd4e7af46bb1b14c3ac06",
+   "scrollY": 0
+  },
+  {
+   "key": "header",
+   "title": "Header and opening view",
+   "file": "states/mobile/home--header.png",
+   "screenshotSha256": "ceab4ffb78cffcbfa6a39e126c7a4175e2847afa86ec0c73812abdeba2660fa7",
+   "scrollY": 0
+  },
+  {
+   "key": "menu-open",
+   "title": "Mobile menu · top",
+   "file": "states/mobile/home--menu-open.png",
+   "screenshotSha256": "dd995551bccfdbe530e1e55de1881296752d1c4d0fc05e5933e7e9d5405c773b",
+   "scrollY": 0,
+   "panel": "<div id=\"mobile-nav\" class=\"jsx-6cead1e051d19d7d\" style=\"position: fixed; inset: 0px; z-index: 900; background: rgb(7, 23, 27); color: rgb(234, 242, 241); overflow-y: auto; padding: 90px clamp(20px, 6vw, 40px) 60px;\"><button type=\"button\" aria-label=\"Close\" class=\"jsx-6cead1e051d19d7d\" style=\"position: fixed; top: 18px; right: 18px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(234, 242, 241, 0.25); background: none; color: rgb(234, 242, 241); font-size: 20px; cursor: pointer;\">×</button><nav class=\"jsx-6cead1e051d19d7d\" style=\"display: grid; gap: 28px; max-width: 520px; margin: 0px auto;\"><div class=\"jsx-6cead1e051d19d7d\" style=\"display: grid; gap: 6px;\"><span class=\"jsx-6cead1e051d19d7d kicker-sm\" style=\"font-size: 11px; letter-spacing: 0.16em; color: rgb(88, 168, 184);\">Services</span><a href=\"/services\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">All services</a><a href=\"/services/sanitary-disposal-service\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">Sanitary disposal service</a><a href=\"/services/feminine-hygiene-dispensers\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">Dispensers &amp; installation</a><a href=\"/services/bulk-feminine-hygiene-supply\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">Bulk supply</a></div><div class=\"jsx-6cead1e051d19d7d\" style=\"display: grid; gap: 6px;\"><span class=\"jsx-6cead1e051d19d7d kicker-sm\" style=\"font-size: 11px; letter-spacing: 0.16em; color: rgb(88, 168, 184);\">Equipment &amp; industries</span><a href=\"/products\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">All equipment</a><a href=\"/industries\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">All industries</a><a href=\"/service-areas\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">All service areas</a></div><div class=\"jsx-6cead1e051d19d7d\" style=\"display: grid; gap: 6px;\"><span class=\"jsx-6cead1e051d19d7d kicker-sm\" style=\"font-size: 11px; letter-spacing: 0.16em; color: rgb(88, 168, 184);\">Resources</span><a href=\"/menstrual-equity-laws\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">All provinces &amp; territories</a><a href=\"/guides\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">All guides</a><a href=\"/guides/choosing-feminine-hygiene-dispensers\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">Choosing dispensers</a><a href=\"/blog\" style=\"padding: 12px 0px; font-size: 19px; font-weight: 600; border-bottom: 1px solid rgba(234, 242, 241, 0.1);\">Blog</a></div><div class=\"jsx-6cead1e051d19d7d\" style=\"display: flex; gap: 10px; justify-content: center;\"><a href=\"/\" style=\"padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(234, 242, 241, 0.25); background: rgb(234, 242, 241); color: rgb(7, 23, 27); font-family: var(--font-jetbrains), monospace; font-size: 12px; letter-spacing: 0.1em;\">EN</a><a href=\"/fr\" style=\"padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(234, 242, 241, 0.25); background: none; color: rgb(234, 242, 241); font-family: var(--font-jetbrains), monospace; font-size: 12px; letter-spacing: 0.1em;\">FR</a></div><a class=\"pill-cta\" href=\"/get-a-quote\" style=\"justify-content: center; padding: 17px 30px; font-size: 17px;\">Get a quote</a></nav></div>",
+   "links": [
+    "/services",
+    "/services/sanitary-disposal-service",
+    "/services/feminine-hygiene-dispensers",
+    "/services/bulk-feminine-hygiene-supply",
+    "/products",
+    "/industries",
+    "/service-areas",
+    "/menstrual-equity-laws",
+    "/guides",
+    "/guides/choosing-feminine-hygiene-dispensers",
+    "/blog",
+    "/",
+    "/fr",
+    "/get-a-quote"
+   ]
+  },
+  {
+   "key": "menu-bottom",
+   "title": "Mobile menu · bottom",
+   "file": "states/mobile/home--menu-bottom.png",
+   "screenshotSha256": "60fd2942f9d89c7db544a729cfc4ff0d93336e0833dcf07c8c43ad51600cf37d",
+   "scrollY": 0,
+   "menuScroll": 146
+  },
+  {
+   "key": "form-filled",
+   "title": "Form · sample input",
+   "file": "states/mobile/home--form-filled.png",
+   "screenshotSha256": "0bb4802c3e1c4b8c39adddc2885b40b2289dffb28ac9655b295fce3f1486a40a",
+   "scrollY": 384
+  },
+  {
+   "key": "invalid-email",
+   "title": "Form · invalid email focused",
+   "file": "states/mobile/home--invalid-email.png",
+   "screenshotSha256": "09e25089e0bea21d2b6305679f349dc56555bab8ec72ae1bff14d80f0ceb5333",
+   "scrollY": 475,
+   "validity": "typeMismatch"
+  },
+  {
+   "key": "process-1",
+   "title": "Scroll · 01 — Site walk",
+   "file": "states/mobile/home--process-1.png",
+   "screenshotSha256": "2759df4d2add561f37caf18f2bed6790c83b12aef1792039efe9a9e41b1306a3",
+   "scrollY": 4081,
+   "step": 1
+  },
+  {
+   "key": "process-2",
+   "title": "Scroll · 02 — Placement plan",
+   "file": "states/mobile/home--process-2.png",
+   "screenshotSha256": "421d1cec7015593b5b4bd149d9baf480380e286ee5f79bb638df0ed622fc92a5",
+   "scrollY": 4339,
+   "step": 2
+  },
+  {
+   "key": "process-3",
+   "title": "Scroll · 03 — Install & first fill",
+   "file": "states/mobile/home--process-3.png",
+   "screenshotSha256": "c6d80cc0e1ed836884878f98eb668c5f61ac8c6dcafc997f85b50f03787373e5",
+   "scrollY": 4597,
+   "step": 3
+  },
+  {
+   "key": "process-4",
+   "title": "Scroll · 04 — Scheduled service",
+   "file": "states/mobile/home--process-4.png",
+   "screenshotSha256": "18c135c8f107108f06f73d1656628c14c0e48b3682fd1f67afb0d57e2a881292",
+   "scrollY": 4855,
+   "step": 4
+  },
+  {
+   "key": "answer-1",
+   "title": "FAQ · answer 1",
+   "file": "states/mobile/home--answer-1.png",
+   "screenshotSha256": "2675805cfa9338415dba26faa8df57dfd6656f80ef4ee6d917349fcdbbfe8df8",
+   "scrollY": 8612,
+   "question": "Who is required to provide menstrual products in Canadian workplaces?"
+  },
+  {
+   "key": "answer-2",
+   "title": "FAQ · answer 2",
+   "file": "states/mobile/home--answer-2.png",
+   "screenshotSha256": "3f280cf42464fae6a5d965bd71da8b9b26307bad358608093a70150d50af263a",
+   "scrollY": 8919,
+   "question": "How often should sanitary disposal bins be serviced?"
+  },
+  {
+   "key": "answer-3",
+   "title": "FAQ · answer 3",
+   "file": "states/mobile/home--answer-3.png",
+   "screenshotSha256": "e1b5d689ee71336588d5e63be8c23758d069241a9b32bf53b1891e9a75afde24",
+   "scrollY": 9170,
+   "question": "Do you supply dispensers, or only the products?"
+  },
+  {
+   "key": "answer-4",
+   "title": "FAQ · answer 4",
+   "file": "states/mobile/home--answer-4.png",
+   "screenshotSha256": "8b708ba06323b49dfa728196ff1cc9d713a6862050354ea3d072219c127b1c5c",
+   "scrollY": 9421,
+   "question": "Can you service multiple sites under one account?"
+  },
+  {
+   "key": "answer-5",
+   "title": "FAQ · answer 5",
+   "file": "states/mobile/home--answer-5.png",
+   "screenshotSha256": "66c62128fc6f1ff6cbdb01360f855f43fbbb8b60be8e5358fc9ec5f02e19241b",
+   "scrollY": 9666,
+   "question": "How is a quote calculated?"
+  },
+  {
+   "key": "answers-closed",
+   "title": "FAQ · collapsed",
+   "file": "states/mobile/home--answers-closed.png",
+   "screenshotSha256": "2c9d176f89a2a05d34f6a7dcd31d20878884680740dad791b1c3c2136604af17",
+   "scrollY": 9666
+  },
+  {
+   "key": "footer",
+   "title": "Footer and final call to action",
+   "file": "states/mobile/home--footer.png",
+   "screenshotSha256": "ec1be93d772f05ffbc62d4ab37a05815fb55763151e7791367099e8aecc645b1",
+   "scrollY": 11278
+  }
+ ],
+ "requests": [
+  [
+   "asset",
+   "GET",
+   "font",
+   "https://tampons.ca/_next/static/media/051742360c26797e-s.p.102b7f24.woff2"
+  ],
+  [
+   "asset",
+   "GET",
+   "font",
+   "https://tampons.ca/_next/static/media/75affa71d1e2f6a7-s.p.51cde8ff.woff2"
+  ],
+  [
+   "asset",
+   "GET",
+   "font",
+   "https://tampons.ca/_next/static/media/f06bf9da926bae75-s.p.c68a79fb.woff2"
+  ],
+  [
+   "asset",
+   "GET",
+   "other",
+   "https://tampons.ca/icon.svg"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/10cbf02e6fc36465.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/82abf2d65f5428ae.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/87a97232998abe09.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/d2be314c3ece3fbe.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/dd0002ad3a0d61ad.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/e1644530c211a6bf.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/f2f58a7e93290fbb.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/ff1a16fafef87110.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "script",
+   "https://tampons.ca/_next/static/chunks/turbopack-208d4836137e791f.js"
+  ],
+  [
+   "asset",
+   "GET",
+   "stylesheet",
+   "https://tampons.ca/_next/static/chunks/49dc78357289ed7b.css"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/about"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/blog"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/contact"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/faq"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/fr"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/get-a-quote"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/guides"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/guides/choosing-feminine-hygiene-dispensers"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/guides/sanitary-waste-disposal-guide"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/how-it-works"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/how-we-supply"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/industries"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/industries/government-institutional"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/industries/gyms-fitness"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/industries/healthcare"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/industries/hospitality"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/industries/offices"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/industries/property-management"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/industries/schools"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/industries/universities-colleges"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/menstrual-equity-laws"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/menstrual-equity-laws/ontario"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/privacy"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/products"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/products/dispenser-units"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/calgary"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/edmonton"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/halifax"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/hamilton"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/kitchener-waterloo"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/london"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/montreal"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/ottawa"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/quebec-city"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/st-catharines-niagara"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/toronto"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/vancouver"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/victoria"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/service-areas/winnipeg"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/services"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/services/bulk-feminine-hygiene-supply"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/services/feminine-hygiene-dispensers"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/services/sanitary-disposal-service"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/services/washroom-restocking"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/services/workplace-menstrual-program"
+  ],
+  [
+   "block",
+   "GET",
+   "fetch",
+   "https://tampons.ca/terms"
+  ],
+  [
+   "block",
+   "GET",
+   "script",
+   "https://app.wtf.ca/hm.js?p=tampons"
+  ],
+  [
+   "block",
+   "GET",
+   "script",
+   "https://uhnwi.ai/xp.js"
+  ],
+  [
+   "document",
+   "GET",
+   "document",
+   "https://tampons.ca/"
+  ]
+ ],
+ "errors": []
+}

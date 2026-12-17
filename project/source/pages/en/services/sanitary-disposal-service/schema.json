@@ -1,0 +1,54 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sanitary disposal service"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What if a bin fills before the next scheduled visit?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tell the service desk and an off-schedule visit is dispatched : on a dense urban route that typically lands within one or two business days, because your building already sits between other stops. Just as important: a logged early-fill automatically flags that washroom for a cadence review. One early fill is an event; two is a pattern, and the schedule tightens one step before the third can happen. That feedback loop is the real answer to overflow. The emergency visit fixes the day, the cadence adjustment fixes the quarter, and both show up in your service log so the next facilities review sees exactly what happened and how it was resolved."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does every stall need a bin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, and it is worth being precise about why. A shared bin outside the stalls forces users to carry waste across the washroom, which most people simply will not do. The toilet is closer, and the plumbing pays for it. Per-stall coverage also spreads volume: each unit fills two to three times slower, which stretches the service cycle and usually costs less per month than fewer, faster-filling bins serviced more often. And under the federal mandate, a covered receptacle in every toilet stall is the requirement, not a best practice. An inspector who finds a bare stall has found a compliance gap, including in accessible and single-occupancy rooms."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can we keep the bins we already own?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually, yes. If your existing units are serviceable, covered, intact, compatible with standard liners. We fold them into the route and service them on the same logged schedule as our own hardware. Where a unit fails on hygiene grounds (broken lids, cracked bodies, formats our sanitising process cannot handle) we flag it during the site walk with a per-unit replacement recommendation and a price, and the decision stays yours. Mixed fleets do carry a small operational cost, more liner formats on the truck. Which is why many accounts converge on a standard format at contract renewal, but nothing forces that on day one. The site walk settles it unit by unit."
+        }
+      }
+    ]
+  }
+]

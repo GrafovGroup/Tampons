@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Le mandat de 2023, expliqué",
+    "description": "Ce que les employeurs sous réglementation fédérale doivent fournir depuis décembre 2023, et ce que cela signifie pour vos salles de bains.",
+    "datePublished": "2026-07-18",
+    "dateModified": "2026-07-18",
+    "inLanguage": "fr-CA",
+    "articleSection": "Conformité",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Le mandat de 2023, expliqué",
+        "item": "https://tampons.ca/fr/blogue/workplace-menstrual-product-mandate-canada-2024"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "La règle vise-t-elle les locataires d'une tour privée ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, si le locataire est un employeur sous réglementation fédérale, l'obligation suit l'employeur, pas l'immeuble."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quelles preuves conserver ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Des registres datés par salle de bain, niveaux de stock, service des contenants, signature du technicien."
+        }
+      }
+    ]
+  }
+]

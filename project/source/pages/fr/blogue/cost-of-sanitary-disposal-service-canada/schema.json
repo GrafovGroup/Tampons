@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Coût du service au Canada",
+    "description": "Les variables derrière une soumission : contenants, fréquence, sites et accès, avec des fourchettes réalistes.",
+    "datePublished": "2026-06-20",
+    "dateModified": "2026-06-20",
+    "inLanguage": "fr-CA",
+    "articleSection": "Prix",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/cost-of-sanitary-disposal-service-canada"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Coût du service au Canada",
+        "item": "https://tampons.ca/fr/blogue/cost-of-sanitary-disposal-service-canada"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Pourquoi les soumissions pour le même immeuble diffèrent-elles autant ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Parce qu'elles chiffrent des couvertures différentes. L'écart le plus courant : un fournisseur prévoit un contenant par cabine, l'autre un par salle de bains ; la deuxième soumission est moins chère et produit des débordements. Les hypothèses de fréquence et l'inclusion des consommables expliquent l'essentiel du reste."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Un terme plus long vaut-il le rabais ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Seulement une fois le service éprouvé. Un tarif verrouillé sur un terme plus long protège réellement contre les hausses, mais le signer avec un fournisseur non éprouvé verrouille aussi ses problèmes. Faites un premier terme court avec clause d'ajustement, puis prolongez quand deux mois de registres confirment le cycle."
+        }
+      }
+    ]
+  }
+]

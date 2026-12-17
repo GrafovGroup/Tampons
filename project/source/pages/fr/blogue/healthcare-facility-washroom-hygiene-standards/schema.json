@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Normes d'hygiène des salles de bains en santé",
+    "description": "Ce que les environnements cliniques exigent que les autres installations n'exigent pas.",
+    "datePublished": "2026-02-27",
+    "dateModified": "2026-02-27",
+    "inLanguage": "fr-CA",
+    "articleSection": "Santé",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/healthcare-facility-washroom-hygiene-standards"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Normes d'hygiène des salles de bains en santé",
+        "item": "https://tampons.ca/fr/blogue/healthcare-facility-washroom-hygiene-standards"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Pourquoi l'échange complet compte-t-il autant en santé ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Parce que vider sur place ouvre des déchets dans une salle de zone patient : une exposition de prévention des infections. L'échange : l'unité scellée part, une unité désinfectée arrive, et la désinfection se fait en dépôt équipé. La salle n'accueille jamais de déchets ouverts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quelle documentation les visiteurs d'agrément attendent-ils ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un intervalle défini par salle, des registres datés de chaque échange, et le processus de traitement du fournisseur. Les visites échantillonnent : elles choisissent des salles et demandent la piste. Le registre du contrat répond en un document à ce que l'informel ne peut pas répondre du tout."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "How to set up a workplace period product program",
+    "description": "From first audit to steady-state service, in five steps.",
+    "datePublished": "2026-04-10",
+    "dateModified": "2026-04-10",
+    "inLanguage": "en-CA",
+    "articleSection": "Compliance",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to set up a workplace period product program",
+        "item": "https://tampons.ca/blog/how-to-set-up-a-workplace-period-product-program"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How long does a full program rollout take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For a single building: audit in week one, install in one pass during week two, restocking live the same week. The schedule right-sizes itself over the first two months of logged data. Multi-site portfolios stagger by building but follow the same per-site rhythm."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does a program cost to run?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Product runs $1–3 per employee per year. Dispensers are one-time hardware in the low hundreds per unit installed. Scheduled restocking and disposal service price per washroom per visit and scale with building count, not headcount. For most offices the entire program costs less monthly than the coffee service."
+        }
+      }
+    ]
+  }
+]

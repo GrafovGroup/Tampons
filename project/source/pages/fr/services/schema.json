@@ -1,0 +1,78 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 5,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Service d'élimination hygiénique",
+        "url": "https://tampons.ca/fr/services/sanitary-disposal-service"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Distributrices d'hygiène féminine",
+        "url": "https://tampons.ca/fr/services/feminine-hygiene-dispensers"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Approvisionnement en vrac",
+        "url": "https://tampons.ca/fr/services/bulk-feminine-hygiene-supply"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Réapprovisionnement des salles de bains",
+        "url": "https://tampons.ca/fr/services/washroom-restocking"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Programme menstruel en milieu de travail",
+        "url": "https://tampons.ca/fr/services/workplace-menstrual-program"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Peut-on combiner les services sous un seul contrat ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui — c'est la forme normale. Élimination, entretien des distributrices et recharge partagent une visite, une facture et un registre, ce qui coûte moins que la somme de fournisseurs séparés parce que le déplacement est partagé. Les services s'ajoutent ou se retirent par modification d'annexe au tarif en vigueur."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien de temps entre la soumission et le début du service ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour les sites sur une tournée existante : installation et premier service généralement en deux semaines après la signature. La visite des lieux vient d'abord, le plan de placement suit en quelques jours, et le calendrier démarre la semaine de l'installation."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,247 @@
+{
+  "chrome": "159.0.8154.107",
+  "errors": [],
+  "outbound_or_writes": [],
+  "checks": [
+    {
+      "lang": "en",
+      "view": "desktop",
+      "check": "FAQ toggles",
+      "count": 5
+    },
+    {
+      "lang": "en",
+      "view": "desktop",
+      "check": "WebGL scroll stages",
+      "count": 4
+    },
+    {
+      "lang": "en",
+      "view": "desktop",
+      "check": "dropdown hover and Escape",
+      "count": 6
+    },
+    {
+      "lang": "en",
+      "view": "desktop",
+      "check": "empty, invalid email, simulated success, failure text and retry on contact",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "desktop",
+      "check": "empty, invalid email, simulated success, failure text and retry on full-quote",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "desktop",
+      "check": "empty, invalid email, simulated success, failure text and retry on hero-quick-quote",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "desktop",
+      "check": "first visit intro",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "desktop",
+      "check": "language switch on a detail route",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "desktop",
+      "check": "menu navigation",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "desktop",
+      "check": "process steps",
+      "count": 4
+    },
+    {
+      "lang": "en",
+      "view": "mobile",
+      "check": "FAQ toggles",
+      "count": 5
+    },
+    {
+      "lang": "en",
+      "view": "mobile",
+      "check": "WebGL scroll stages",
+      "count": 4
+    },
+    {
+      "lang": "en",
+      "view": "mobile",
+      "check": "empty, invalid email, simulated success, failure text and retry on contact",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "mobile",
+      "check": "empty, invalid email, simulated success, failure text and retry on full-quote",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "mobile",
+      "check": "empty, invalid email, simulated success, failure text and retry on hero-quick-quote",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "mobile",
+      "check": "first visit intro",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "mobile",
+      "check": "language switch on a detail route",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "mobile",
+      "check": "menu navigation",
+      "count": 1
+    },
+    {
+      "lang": "en",
+      "view": "mobile",
+      "check": "mobile menu targets",
+      "count": 14
+    },
+    {
+      "lang": "en",
+      "view": "mobile",
+      "check": "process steps",
+      "count": 4
+    },
+    {
+      "lang": "fr",
+      "view": "desktop",
+      "check": "FAQ toggles",
+      "count": 5
+    },
+    {
+      "lang": "fr",
+      "view": "desktop",
+      "check": "WebGL scroll stages",
+      "count": 4
+    },
+    {
+      "lang": "fr",
+      "view": "desktop",
+      "check": "dropdown hover and Escape",
+      "count": 6
+    },
+    {
+      "lang": "fr",
+      "view": "desktop",
+      "check": "empty, invalid email, simulated success, failure text and retry on contact",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "desktop",
+      "check": "empty, invalid email, simulated success, failure text and retry on full-quote",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "desktop",
+      "check": "empty, invalid email, simulated success, failure text and retry on hero-quick-quote",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "desktop",
+      "check": "first visit intro",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "desktop",
+      "check": "language switch on a detail route",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "desktop",
+      "check": "menu navigation",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "desktop",
+      "check": "process steps",
+      "count": 4
+    },
+    {
+      "lang": "fr",
+      "view": "mobile",
+      "check": "FAQ toggles",
+      "count": 5
+    },
+    {
+      "lang": "fr",
+      "view": "mobile",
+      "check": "WebGL scroll stages",
+      "count": 4
+    },
+    {
+      "lang": "fr",
+      "view": "mobile",
+      "check": "empty, invalid email, simulated success, failure text and retry on contact",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "mobile",
+      "check": "empty, invalid email, simulated success, failure text and retry on full-quote",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "mobile",
+      "check": "empty, invalid email, simulated success, failure text and retry on hero-quick-quote",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "mobile",
+      "check": "first visit intro",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "mobile",
+      "check": "language switch on a detail route",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "mobile",
+      "check": "menu navigation",
+      "count": 1
+    },
+    {
+      "lang": "fr",
+      "view": "mobile",
+      "check": "mobile menu targets",
+      "count": 14
+    },
+    {
+      "lang": "fr",
+      "view": "mobile",
+      "check": "process steps",
+      "count": 4
+    }
+  ]
+}

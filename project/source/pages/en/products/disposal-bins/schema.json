@@ -1,0 +1,46 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Equipment"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Disposal bins"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which sanitary bin fits a small or single stall?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For a standard stall, a slimline 12–15 litre unit is the usual fit. In an accessible stall, a compact wall-mount keeps the transfer space clear. Every unit is covered, lined and hands-free, and every stall gets its own. A shared bin outside the stalls pushes waste into the plumbing instead."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How often is a small sanitary bin serviced?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Your small bins are serviced on the same documented cycle as the rest of the washroom, during the regular route visit. At each visit the sealed unit leaves and a sanitised one takes its place, so your washroom never hosts open waste. The fill level is recorded every time, and those readings tune the cycle to how your washroom is actually used."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Sustainable period product options for businesses",
+    "description": "Organic cotton, packaging, and what sustainability reporting actually needs from your washrooms.",
+    "datePublished": "2026-02-13",
+    "dateModified": "2026-02-13",
+    "inLanguage": "en-CA",
+    "articleSection": "Supply",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/sustainable-period-product-options-for-businesses"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sustainable period product options for businesses",
+        "item": "https://tampons.ca/blog/sustainable-period-product-options-for-businesses"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is the organic premium worth it for a large program?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Run the absolute numbers: a 30% premium on a $2-per-employee-year spend is 60 cents per employee per year. If sustainability commitments exist anywhere in the organisation, few claims cost less per visibility unit. Pilot two buildings, confirm preference in the restock data, then decide portfolio-wide."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can we support employees who use reusable products?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, through the washroom itself: reliable warm water and soap at sinks, privacy in stalls, and disposal that handles wrappers and occasional discards. No inventory required. It is a design and cleaning standard, and it signals the program thought about everyone."
+        }
+      }
+    ]
+  }
+]

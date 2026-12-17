@@ -1,0 +1,1346 @@
+{
+  "/": {
+    "lang": "en",
+    "folder": "en",
+    "EN": "/",
+    "FR": "/fr",
+    "banner": true
+  },
+  "/about": {
+    "lang": "en",
+    "folder": "en/about",
+    "EN": "/about",
+    "FR": "/fr/a-propos",
+    "banner": true
+  },
+  "/blog": {
+    "lang": "en",
+    "folder": "en/blog",
+    "EN": "/blog",
+    "FR": "/fr/blogue",
+    "banner": true
+  },
+  "/blog/cost-of-sanitary-disposal-service-canada": {
+    "lang": "en",
+    "folder": "en/blog/cost-of-sanitary-disposal-service-canada",
+    "EN": "/blog/cost-of-sanitary-disposal-service-canada",
+    "FR": "/fr/blogue/cost-of-sanitary-disposal-service-canada",
+    "banner": true
+  },
+  "/blog/feminine-hygiene-for-gyms-and-fitness-centres": {
+    "lang": "en",
+    "folder": "en/blog/feminine-hygiene-for-gyms-and-fitness-centres",
+    "EN": "/blog/feminine-hygiene-for-gyms-and-fitness-centres",
+    "FR": "/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres",
+    "banner": true
+  },
+  "/blog/free-vend-vs-coin-dispensers": {
+    "lang": "en",
+    "folder": "en/blog/free-vend-vs-coin-dispensers",
+    "EN": "/blog/free-vend-vs-coin-dispensers",
+    "FR": "/fr/blogue/free-vend-vs-coin-dispensers",
+    "banner": true
+  },
+  "/blog/healthcare-facility-washroom-hygiene-standards": {
+    "lang": "en",
+    "folder": "en/blog/healthcare-facility-washroom-hygiene-standards",
+    "EN": "/blog/healthcare-facility-washroom-hygiene-standards",
+    "FR": "/fr/blogue/healthcare-facility-washroom-hygiene-standards",
+    "banner": true
+  },
+  "/blog/how-often-should-sanitary-bins-be-serviced": {
+    "lang": "en",
+    "folder": "en/blog/how-often-should-sanitary-bins-be-serviced",
+    "EN": "/blog/how-often-should-sanitary-bins-be-serviced",
+    "FR": "/fr/blogue/how-often-should-sanitary-bins-be-serviced",
+    "banner": true
+  },
+  "/blog/how-sanitary-disposal-protects-your-plumbing": {
+    "lang": "en",
+    "folder": "en/blog/how-sanitary-disposal-protects-your-plumbing",
+    "EN": "/blog/how-sanitary-disposal-protects-your-plumbing",
+    "FR": "/fr/blogue/how-sanitary-disposal-protects-your-plumbing",
+    "banner": true
+  },
+  "/blog/how-to-set-up-a-workplace-period-product-program": {
+    "lang": "en",
+    "folder": "en/blog/how-to-set-up-a-workplace-period-product-program",
+    "EN": "/blog/how-to-set-up-a-workplace-period-product-program",
+    "FR": "/fr/blogue/how-to-set-up-a-workplace-period-product-program",
+    "banner": true
+  },
+  "/blog/menstrual-equity-in-the-workplace": {
+    "lang": "en",
+    "folder": "en/blog/menstrual-equity-in-the-workplace",
+    "EN": "/blog/menstrual-equity-in-the-workplace",
+    "FR": "/fr/blogue/menstrual-equity-in-the-workplace",
+    "banner": true
+  },
+  "/blog/multi-site-washroom-programs-one-contract": {
+    "lang": "en",
+    "folder": "en/blog/multi-site-washroom-programs-one-contract",
+    "EN": "/blog/multi-site-washroom-programs-one-contract",
+    "FR": "/fr/blogue/multi-site-washroom-programs-one-contract",
+    "banner": true
+  },
+  "/blog/organic-cotton-vs-conventional-tampons-for-facilities": {
+    "lang": "en",
+    "folder": "en/blog/organic-cotton-vs-conventional-tampons-for-facilities",
+    "EN": "/blog/organic-cotton-vs-conventional-tampons-for-facilities",
+    "FR": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+    "banner": true
+  },
+  "/blog/period-products-for-schools-what-administrators-need": {
+    "lang": "en",
+    "folder": "en/blog/period-products-for-schools-what-administrators-need",
+    "EN": "/blog/period-products-for-schools-what-administrators-need",
+    "FR": "/fr/blogue/period-products-for-schools-what-administrators-need",
+    "banner": true
+  },
+  "/blog/property-managers-guide-to-multi-tenant-washroom-supply": {
+    "lang": "en",
+    "folder": "en/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+    "EN": "/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+    "FR": "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply",
+    "banner": true
+  },
+  "/blog/reducing-washroom-hygiene-costs-without-cutting-service": {
+    "lang": "en",
+    "folder": "en/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+    "EN": "/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+    "FR": "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service",
+    "banner": true
+  },
+  "/blog/restocking-schedules-that-prevent-run-outs": {
+    "lang": "en",
+    "folder": "en/blog/restocking-schedules-that-prevent-run-outs",
+    "EN": "/blog/restocking-schedules-that-prevent-run-outs",
+    "FR": "/fr/blogue/restocking-schedules-that-prevent-run-outs",
+    "banner": true
+  },
+  "/blog/sanitary-bin-sizes-and-placement-guide": {
+    "lang": "en",
+    "folder": "en/blog/sanitary-bin-sizes-and-placement-guide",
+    "EN": "/blog/sanitary-bin-sizes-and-placement-guide",
+    "FR": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+    "banner": true
+  },
+  "/blog/sanitary-waste-disposal-regulations-canada": {
+    "lang": "en",
+    "folder": "en/blog/sanitary-waste-disposal-regulations-canada",
+    "EN": "/blog/sanitary-waste-disposal-regulations-canada",
+    "FR": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+    "banner": true
+  },
+  "/blog/sustainable-period-product-options-for-businesses": {
+    "lang": "en",
+    "folder": "en/blog/sustainable-period-product-options-for-businesses",
+    "EN": "/blog/sustainable-period-product-options-for-businesses",
+    "FR": "/fr/blogue/sustainable-period-product-options-for-businesses",
+    "banner": true
+  },
+  "/blog/switching-feminine-hygiene-suppliers-a-checklist": {
+    "lang": "en",
+    "folder": "en/blog/switching-feminine-hygiene-suppliers-a-checklist",
+    "EN": "/blog/switching-feminine-hygiene-suppliers-a-checklist",
+    "FR": "/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist",
+    "banner": true
+  },
+  "/blog/washroom-audits-what-inspectors-look-for": {
+    "lang": "en",
+    "folder": "en/blog/washroom-audits-what-inspectors-look-for",
+    "EN": "/blog/washroom-audits-what-inspectors-look-for",
+    "FR": "/fr/blogue/washroom-audits-what-inspectors-look-for",
+    "banner": true
+  },
+  "/blog/what-goes-in-a-workplace-feminine-hygiene-kit": {
+    "lang": "en",
+    "folder": "en/blog/what-goes-in-a-workplace-feminine-hygiene-kit",
+    "EN": "/blog/what-goes-in-a-workplace-feminine-hygiene-kit",
+    "FR": "/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit",
+    "banner": true
+  },
+  "/blog/workplace-menstrual-product-mandate-canada-2024": {
+    "lang": "en",
+    "folder": "en/blog/workplace-menstrual-product-mandate-canada-2024",
+    "EN": "/blog/workplace-menstrual-product-mandate-canada-2024",
+    "FR": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+    "banner": true
+  },
+  "/contact": {
+    "lang": "en",
+    "folder": "en/contact",
+    "EN": "/contact",
+    "FR": "/fr/contact",
+    "banner": true
+  },
+  "/faq": {
+    "lang": "en",
+    "folder": "en/faq",
+    "EN": "/faq",
+    "FR": "/fr/faq",
+    "banner": true
+  },
+  "/fr": {
+    "lang": "fr",
+    "folder": "fr",
+    "EN": "/",
+    "FR": "/fr",
+    "banner": true
+  },
+  "/fr/a-propos": {
+    "lang": "fr",
+    "folder": "fr/a-propos",
+    "EN": "/about",
+    "FR": "/fr/a-propos",
+    "banner": true
+  },
+  "/fr/blogue": {
+    "lang": "fr",
+    "folder": "fr/blogue",
+    "EN": "/blog",
+    "FR": "/fr/blogue",
+    "banner": true
+  },
+  "/fr/blogue/cost-of-sanitary-disposal-service-canada": {
+    "lang": "fr",
+    "folder": "fr/blogue/cost-of-sanitary-disposal-service-canada",
+    "EN": "/blog/cost-of-sanitary-disposal-service-canada",
+    "FR": "/fr/blogue/cost-of-sanitary-disposal-service-canada",
+    "banner": true
+  },
+  "/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres": {
+    "lang": "fr",
+    "folder": "fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres",
+    "EN": "/blog/feminine-hygiene-for-gyms-and-fitness-centres",
+    "FR": "/fr/blogue/feminine-hygiene-for-gyms-and-fitness-centres",
+    "banner": true
+  },
+  "/fr/blogue/free-vend-vs-coin-dispensers": {
+    "lang": "fr",
+    "folder": "fr/blogue/free-vend-vs-coin-dispensers",
+    "EN": "/blog/free-vend-vs-coin-dispensers",
+    "FR": "/fr/blogue/free-vend-vs-coin-dispensers",
+    "banner": true
+  },
+  "/fr/blogue/healthcare-facility-washroom-hygiene-standards": {
+    "lang": "fr",
+    "folder": "fr/blogue/healthcare-facility-washroom-hygiene-standards",
+    "EN": "/blog/healthcare-facility-washroom-hygiene-standards",
+    "FR": "/fr/blogue/healthcare-facility-washroom-hygiene-standards",
+    "banner": true
+  },
+  "/fr/blogue/how-often-should-sanitary-bins-be-serviced": {
+    "lang": "fr",
+    "folder": "fr/blogue/how-often-should-sanitary-bins-be-serviced",
+    "EN": "/blog/how-often-should-sanitary-bins-be-serviced",
+    "FR": "/fr/blogue/how-often-should-sanitary-bins-be-serviced",
+    "banner": true
+  },
+  "/fr/blogue/how-sanitary-disposal-protects-your-plumbing": {
+    "lang": "fr",
+    "folder": "fr/blogue/how-sanitary-disposal-protects-your-plumbing",
+    "EN": "/blog/how-sanitary-disposal-protects-your-plumbing",
+    "FR": "/fr/blogue/how-sanitary-disposal-protects-your-plumbing",
+    "banner": true
+  },
+  "/fr/blogue/how-to-set-up-a-workplace-period-product-program": {
+    "lang": "fr",
+    "folder": "fr/blogue/how-to-set-up-a-workplace-period-product-program",
+    "EN": "/blog/how-to-set-up-a-workplace-period-product-program",
+    "FR": "/fr/blogue/how-to-set-up-a-workplace-period-product-program",
+    "banner": true
+  },
+  "/fr/blogue/menstrual-equity-in-the-workplace": {
+    "lang": "fr",
+    "folder": "fr/blogue/menstrual-equity-in-the-workplace",
+    "EN": "/blog/menstrual-equity-in-the-workplace",
+    "FR": "/fr/blogue/menstrual-equity-in-the-workplace",
+    "banner": true
+  },
+  "/fr/blogue/multi-site-washroom-programs-one-contract": {
+    "lang": "fr",
+    "folder": "fr/blogue/multi-site-washroom-programs-one-contract",
+    "EN": "/blog/multi-site-washroom-programs-one-contract",
+    "FR": "/fr/blogue/multi-site-washroom-programs-one-contract",
+    "banner": true
+  },
+  "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities": {
+    "lang": "fr",
+    "folder": "fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+    "EN": "/blog/organic-cotton-vs-conventional-tampons-for-facilities",
+    "FR": "/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities",
+    "banner": true
+  },
+  "/fr/blogue/period-products-for-schools-what-administrators-need": {
+    "lang": "fr",
+    "folder": "fr/blogue/period-products-for-schools-what-administrators-need",
+    "EN": "/blog/period-products-for-schools-what-administrators-need",
+    "FR": "/fr/blogue/period-products-for-schools-what-administrators-need",
+    "banner": true
+  },
+  "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply": {
+    "lang": "fr",
+    "folder": "fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply",
+    "EN": "/blog/property-managers-guide-to-multi-tenant-washroom-supply",
+    "FR": "/fr/blogue/property-managers-guide-to-multi-tenant-washroom-supply",
+    "banner": true
+  },
+  "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service": {
+    "lang": "fr",
+    "folder": "fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service",
+    "EN": "/blog/reducing-washroom-hygiene-costs-without-cutting-service",
+    "FR": "/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service",
+    "banner": true
+  },
+  "/fr/blogue/restocking-schedules-that-prevent-run-outs": {
+    "lang": "fr",
+    "folder": "fr/blogue/restocking-schedules-that-prevent-run-outs",
+    "EN": "/blog/restocking-schedules-that-prevent-run-outs",
+    "FR": "/fr/blogue/restocking-schedules-that-prevent-run-outs",
+    "banner": true
+  },
+  "/fr/blogue/sanitary-bin-sizes-and-placement-guide": {
+    "lang": "fr",
+    "folder": "fr/blogue/sanitary-bin-sizes-and-placement-guide",
+    "EN": "/blog/sanitary-bin-sizes-and-placement-guide",
+    "FR": "/fr/blogue/sanitary-bin-sizes-and-placement-guide",
+    "banner": true
+  },
+  "/fr/blogue/sanitary-waste-disposal-regulations-canada": {
+    "lang": "fr",
+    "folder": "fr/blogue/sanitary-waste-disposal-regulations-canada",
+    "EN": "/blog/sanitary-waste-disposal-regulations-canada",
+    "FR": "/fr/blogue/sanitary-waste-disposal-regulations-canada",
+    "banner": true
+  },
+  "/fr/blogue/sustainable-period-product-options-for-businesses": {
+    "lang": "fr",
+    "folder": "fr/blogue/sustainable-period-product-options-for-businesses",
+    "EN": "/blog/sustainable-period-product-options-for-businesses",
+    "FR": "/fr/blogue/sustainable-period-product-options-for-businesses",
+    "banner": true
+  },
+  "/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist": {
+    "lang": "fr",
+    "folder": "fr/blogue/switching-feminine-hygiene-suppliers-a-checklist",
+    "EN": "/blog/switching-feminine-hygiene-suppliers-a-checklist",
+    "FR": "/fr/blogue/switching-feminine-hygiene-suppliers-a-checklist",
+    "banner": true
+  },
+  "/fr/blogue/washroom-audits-what-inspectors-look-for": {
+    "lang": "fr",
+    "folder": "fr/blogue/washroom-audits-what-inspectors-look-for",
+    "EN": "/blog/washroom-audits-what-inspectors-look-for",
+    "FR": "/fr/blogue/washroom-audits-what-inspectors-look-for",
+    "banner": true
+  },
+  "/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit": {
+    "lang": "fr",
+    "folder": "fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit",
+    "EN": "/blog/what-goes-in-a-workplace-feminine-hygiene-kit",
+    "FR": "/fr/blogue/what-goes-in-a-workplace-feminine-hygiene-kit",
+    "banner": true
+  },
+  "/fr/blogue/workplace-menstrual-product-mandate-canada-2024": {
+    "lang": "fr",
+    "folder": "fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+    "EN": "/blog/workplace-menstrual-product-mandate-canada-2024",
+    "FR": "/fr/blogue/workplace-menstrual-product-mandate-canada-2024",
+    "banner": true
+  },
+  "/fr/comment-ca-fonctionne": {
+    "lang": "fr",
+    "folder": "fr/comment-ca-fonctionne",
+    "EN": "/how-it-works",
+    "FR": "/fr/comment-ca-fonctionne",
+    "banner": true
+  },
+  "/fr/conditions": {
+    "lang": "fr",
+    "folder": "fr/conditions",
+    "EN": "/terms",
+    "FR": "/fr/conditions",
+    "banner": true
+  },
+  "/fr/confidentialite": {
+    "lang": "fr",
+    "folder": "fr/confidentialite",
+    "EN": "/privacy",
+    "FR": "/fr/confidentialite",
+    "banner": true
+  },
+  "/fr/contact": {
+    "lang": "fr",
+    "folder": "fr/contact",
+    "EN": "/contact",
+    "FR": "/fr/contact",
+    "banner": true
+  },
+  "/fr/demander-une-soumission": {
+    "lang": "fr",
+    "folder": "fr/demander-une-soumission",
+    "EN": "/get-a-quote",
+    "FR": "/fr/demander-une-soumission",
+    "banner": false
+  },
+  "/fr/faq": {
+    "lang": "fr",
+    "folder": "fr/faq",
+    "EN": "/faq",
+    "FR": "/fr/faq",
+    "banner": true
+  },
+  "/fr/guides": {
+    "lang": "fr",
+    "folder": "fr/guides",
+    "EN": "/guides",
+    "FR": "/fr/guides",
+    "banner": true
+  },
+  "/fr/guides/choosing-feminine-hygiene-dispensers": {
+    "lang": "fr",
+    "folder": "fr/guides/choosing-feminine-hygiene-dispensers",
+    "EN": "/guides/choosing-feminine-hygiene-dispensers",
+    "FR": "/fr/guides/choosing-feminine-hygiene-dispensers",
+    "banner": true
+  },
+  "/fr/guides/how-sanitary-disposal-service-works": {
+    "lang": "fr",
+    "folder": "fr/guides/how-sanitary-disposal-service-works",
+    "EN": "/guides/how-sanitary-disposal-service-works",
+    "FR": "/fr/guides/how-sanitary-disposal-service-works",
+    "banner": true
+  },
+  "/fr/guides/sanitary-waste-disposal-guide": {
+    "lang": "fr",
+    "folder": "fr/guides/sanitary-waste-disposal-guide",
+    "EN": "/guides/sanitary-waste-disposal-guide",
+    "FR": "/fr/guides/sanitary-waste-disposal-guide",
+    "banner": true
+  },
+  "/fr/industries": {
+    "lang": "fr",
+    "folder": "fr/industries",
+    "EN": "/industries",
+    "FR": "/fr/industries",
+    "banner": true
+  },
+  "/fr/industries/government-institutional": {
+    "lang": "fr",
+    "folder": "fr/industries/government-institutional",
+    "EN": "/industries/government-institutional",
+    "FR": "/fr/industries/government-institutional",
+    "banner": true
+  },
+  "/fr/industries/gyms-fitness": {
+    "lang": "fr",
+    "folder": "fr/industries/gyms-fitness",
+    "EN": "/industries/gyms-fitness",
+    "FR": "/fr/industries/gyms-fitness",
+    "banner": true
+  },
+  "/fr/industries/healthcare": {
+    "lang": "fr",
+    "folder": "fr/industries/healthcare",
+    "EN": "/industries/healthcare",
+    "FR": "/fr/industries/healthcare",
+    "banner": true
+  },
+  "/fr/industries/hospitality": {
+    "lang": "fr",
+    "folder": "fr/industries/hospitality",
+    "EN": "/industries/hospitality",
+    "FR": "/fr/industries/hospitality",
+    "banner": true
+  },
+  "/fr/industries/offices": {
+    "lang": "fr",
+    "folder": "fr/industries/offices",
+    "EN": "/industries/offices",
+    "FR": "/fr/industries/offices",
+    "banner": true
+  },
+  "/fr/industries/property-management": {
+    "lang": "fr",
+    "folder": "fr/industries/property-management",
+    "EN": "/industries/property-management",
+    "FR": "/fr/industries/property-management",
+    "banner": true
+  },
+  "/fr/industries/schools": {
+    "lang": "fr",
+    "folder": "fr/industries/schools",
+    "EN": "/industries/schools",
+    "FR": "/fr/industries/schools",
+    "banner": true
+  },
+  "/fr/industries/universities-colleges": {
+    "lang": "fr",
+    "folder": "fr/industries/universities-colleges",
+    "EN": "/industries/universities-colleges",
+    "FR": "/fr/industries/universities-colleges",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle",
+    "EN": "/menstrual-equity-laws",
+    "FR": "/fr/lois-equite-menstruelle",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/alberta": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/alberta",
+    "EN": "/menstrual-equity-laws/alberta",
+    "FR": "/fr/lois-equite-menstruelle/alberta",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/british-columbia": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/british-columbia",
+    "EN": "/menstrual-equity-laws/british-columbia",
+    "FR": "/fr/lois-equite-menstruelle/british-columbia",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/manitoba": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/manitoba",
+    "EN": "/menstrual-equity-laws/manitoba",
+    "FR": "/fr/lois-equite-menstruelle/manitoba",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/new-brunswick": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/new-brunswick",
+    "EN": "/menstrual-equity-laws/new-brunswick",
+    "FR": "/fr/lois-equite-menstruelle/new-brunswick",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/newfoundland-labrador": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/newfoundland-labrador",
+    "EN": "/menstrual-equity-laws/newfoundland-labrador",
+    "FR": "/fr/lois-equite-menstruelle/newfoundland-labrador",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/northwest-territories": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/northwest-territories",
+    "EN": "/menstrual-equity-laws/northwest-territories",
+    "FR": "/fr/lois-equite-menstruelle/northwest-territories",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/nova-scotia": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/nova-scotia",
+    "EN": "/menstrual-equity-laws/nova-scotia",
+    "FR": "/fr/lois-equite-menstruelle/nova-scotia",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/nunavut": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/nunavut",
+    "EN": "/menstrual-equity-laws/nunavut",
+    "FR": "/fr/lois-equite-menstruelle/nunavut",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/ontario": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/ontario",
+    "EN": "/menstrual-equity-laws/ontario",
+    "FR": "/fr/lois-equite-menstruelle/ontario",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/prince-edward-island": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/prince-edward-island",
+    "EN": "/menstrual-equity-laws/prince-edward-island",
+    "FR": "/fr/lois-equite-menstruelle/prince-edward-island",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/quebec": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/quebec",
+    "EN": "/menstrual-equity-laws/quebec",
+    "FR": "/fr/lois-equite-menstruelle/quebec",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/saskatchewan": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/saskatchewan",
+    "EN": "/menstrual-equity-laws/saskatchewan",
+    "FR": "/fr/lois-equite-menstruelle/saskatchewan",
+    "banner": true
+  },
+  "/fr/lois-equite-menstruelle/yukon": {
+    "lang": "fr",
+    "folder": "fr/lois-equite-menstruelle/yukon",
+    "EN": "/menstrual-equity-laws/yukon",
+    "FR": "/fr/lois-equite-menstruelle/yukon",
+    "banner": true
+  },
+  "/fr/notre-approvisionnement": {
+    "lang": "fr",
+    "folder": "fr/notre-approvisionnement",
+    "EN": "/how-we-supply",
+    "FR": "/fr/notre-approvisionnement",
+    "banner": true
+  },
+  "/fr/produits": {
+    "lang": "fr",
+    "folder": "fr/produits",
+    "EN": "/products",
+    "FR": "/fr/produits",
+    "banner": true
+  },
+  "/fr/produits/dispenser-units": {
+    "lang": "fr",
+    "folder": "fr/produits/dispenser-units",
+    "EN": "/products/dispenser-units",
+    "FR": "/fr/produits/dispenser-units",
+    "banner": true
+  },
+  "/fr/produits/disposal-bins": {
+    "lang": "fr",
+    "folder": "fr/produits/disposal-bins",
+    "EN": "/products/disposal-bins",
+    "FR": "/fr/produits/disposal-bins",
+    "banner": true
+  },
+  "/fr/produits/organic-cotton": {
+    "lang": "fr",
+    "folder": "fr/produits/organic-cotton",
+    "EN": "/products/organic-cotton",
+    "FR": "/fr/produits/organic-cotton",
+    "banner": true
+  },
+  "/fr/produits/pads-liners": {
+    "lang": "fr",
+    "folder": "fr/produits/pads-liners",
+    "EN": "/products/pads-liners",
+    "FR": "/fr/produits/pads-liners",
+    "banner": true
+  },
+  "/fr/produits/tampons": {
+    "lang": "fr",
+    "folder": "fr/produits/tampons",
+    "EN": "/products/tampons",
+    "FR": "/fr/produits/tampons",
+    "banner": true
+  },
+  "/fr/services": {
+    "lang": "fr",
+    "folder": "fr/services",
+    "EN": "/services",
+    "FR": "/fr/services",
+    "banner": true
+  },
+  "/fr/services/bulk-feminine-hygiene-supply": {
+    "lang": "fr",
+    "folder": "fr/services/bulk-feminine-hygiene-supply",
+    "EN": "/services/bulk-feminine-hygiene-supply",
+    "FR": "/fr/services/bulk-feminine-hygiene-supply",
+    "banner": true
+  },
+  "/fr/services/feminine-hygiene-dispensers": {
+    "lang": "fr",
+    "folder": "fr/services/feminine-hygiene-dispensers",
+    "EN": "/services/feminine-hygiene-dispensers",
+    "FR": "/fr/services/feminine-hygiene-dispensers",
+    "banner": true
+  },
+  "/fr/services/sanitary-disposal-service": {
+    "lang": "fr",
+    "folder": "fr/services/sanitary-disposal-service",
+    "EN": "/services/sanitary-disposal-service",
+    "FR": "/fr/services/sanitary-disposal-service",
+    "banner": true
+  },
+  "/fr/services/washroom-restocking": {
+    "lang": "fr",
+    "folder": "fr/services/washroom-restocking",
+    "EN": "/services/washroom-restocking",
+    "FR": "/fr/services/washroom-restocking",
+    "banner": true
+  },
+  "/fr/services/workplace-menstrual-program": {
+    "lang": "fr",
+    "folder": "fr/services/workplace-menstrual-program",
+    "EN": "/services/workplace-menstrual-program",
+    "FR": "/fr/services/workplace-menstrual-program",
+    "banner": true
+  },
+  "/fr/zones-desservies": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies",
+    "EN": "/service-areas",
+    "FR": "/fr/zones-desservies",
+    "banner": true
+  },
+  "/fr/zones-desservies/barrie": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/barrie",
+    "EN": "/service-areas/barrie",
+    "FR": "/fr/zones-desservies/barrie",
+    "banner": true
+  },
+  "/fr/zones-desservies/calgary": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/calgary",
+    "EN": "/service-areas/calgary",
+    "FR": "/fr/zones-desservies/calgary",
+    "banner": true
+  },
+  "/fr/zones-desservies/edmonton": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/edmonton",
+    "EN": "/service-areas/edmonton",
+    "FR": "/fr/zones-desservies/edmonton",
+    "banner": true
+  },
+  "/fr/zones-desservies/guelph": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/guelph",
+    "EN": "/service-areas/guelph",
+    "FR": "/fr/zones-desservies/guelph",
+    "banner": true
+  },
+  "/fr/zones-desservies/halifax": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/halifax",
+    "EN": "/service-areas/halifax",
+    "FR": "/fr/zones-desservies/halifax",
+    "banner": true
+  },
+  "/fr/zones-desservies/hamilton": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/hamilton",
+    "EN": "/service-areas/hamilton",
+    "FR": "/fr/zones-desservies/hamilton",
+    "banner": true
+  },
+  "/fr/zones-desservies/kelowna": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/kelowna",
+    "EN": "/service-areas/kelowna",
+    "FR": "/fr/zones-desservies/kelowna",
+    "banner": true
+  },
+  "/fr/zones-desservies/kingston": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/kingston",
+    "EN": "/service-areas/kingston",
+    "FR": "/fr/zones-desservies/kingston",
+    "banner": true
+  },
+  "/fr/zones-desservies/kitchener-waterloo": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/kitchener-waterloo",
+    "EN": "/service-areas/kitchener-waterloo",
+    "FR": "/fr/zones-desservies/kitchener-waterloo",
+    "banner": true
+  },
+  "/fr/zones-desservies/london": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/london",
+    "EN": "/service-areas/london",
+    "FR": "/fr/zones-desservies/london",
+    "banner": true
+  },
+  "/fr/zones-desservies/montreal": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/montreal",
+    "EN": "/service-areas/montreal",
+    "FR": "/fr/zones-desservies/montreal",
+    "banner": true
+  },
+  "/fr/zones-desservies/oshawa": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/oshawa",
+    "EN": "/service-areas/oshawa",
+    "FR": "/fr/zones-desservies/oshawa",
+    "banner": true
+  },
+  "/fr/zones-desservies/ottawa": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/ottawa",
+    "EN": "/service-areas/ottawa",
+    "FR": "/fr/zones-desservies/ottawa",
+    "banner": true
+  },
+  "/fr/zones-desservies/quebec-city": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/quebec-city",
+    "EN": "/service-areas/quebec-city",
+    "FR": "/fr/zones-desservies/quebec-city",
+    "banner": true
+  },
+  "/fr/zones-desservies/regina": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/regina",
+    "EN": "/service-areas/regina",
+    "FR": "/fr/zones-desservies/regina",
+    "banner": true
+  },
+  "/fr/zones-desservies/saskatoon": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/saskatoon",
+    "EN": "/service-areas/saskatoon",
+    "FR": "/fr/zones-desservies/saskatoon",
+    "banner": true
+  },
+  "/fr/zones-desservies/sherbrooke": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/sherbrooke",
+    "EN": "/service-areas/sherbrooke",
+    "FR": "/fr/zones-desservies/sherbrooke",
+    "banner": true
+  },
+  "/fr/zones-desservies/st-catharines-niagara": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/st-catharines-niagara",
+    "EN": "/service-areas/st-catharines-niagara",
+    "FR": "/fr/zones-desservies/st-catharines-niagara",
+    "banner": true
+  },
+  "/fr/zones-desservies/st-johns": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/st-johns",
+    "EN": "/service-areas/st-johns",
+    "FR": "/fr/zones-desservies/st-johns",
+    "banner": true
+  },
+  "/fr/zones-desservies/toronto": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/toronto",
+    "EN": "/service-areas/toronto",
+    "FR": "/fr/zones-desservies/toronto",
+    "banner": true
+  },
+  "/fr/zones-desservies/trois-rivieres": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/trois-rivieres",
+    "EN": "/service-areas/trois-rivieres",
+    "FR": "/fr/zones-desservies/trois-rivieres",
+    "banner": true
+  },
+  "/fr/zones-desservies/vancouver": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/vancouver",
+    "EN": "/service-areas/vancouver",
+    "FR": "/fr/zones-desservies/vancouver",
+    "banner": true
+  },
+  "/fr/zones-desservies/victoria": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/victoria",
+    "EN": "/service-areas/victoria",
+    "FR": "/fr/zones-desservies/victoria",
+    "banner": true
+  },
+  "/fr/zones-desservies/windsor": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/windsor",
+    "EN": "/service-areas/windsor",
+    "FR": "/fr/zones-desservies/windsor",
+    "banner": true
+  },
+  "/fr/zones-desservies/winnipeg": {
+    "lang": "fr",
+    "folder": "fr/zones-desservies/winnipeg",
+    "EN": "/service-areas/winnipeg",
+    "FR": "/fr/zones-desservies/winnipeg",
+    "banner": true
+  },
+  "/get-a-quote": {
+    "lang": "en",
+    "folder": "en/get-a-quote",
+    "EN": "/get-a-quote",
+    "FR": "/fr/demander-une-soumission",
+    "banner": false
+  },
+  "/guides": {
+    "lang": "en",
+    "folder": "en/guides",
+    "EN": "/guides",
+    "FR": "/fr/guides",
+    "banner": true
+  },
+  "/guides/choosing-feminine-hygiene-dispensers": {
+    "lang": "en",
+    "folder": "en/guides/choosing-feminine-hygiene-dispensers",
+    "EN": "/guides/choosing-feminine-hygiene-dispensers",
+    "FR": "/fr/guides/choosing-feminine-hygiene-dispensers",
+    "banner": true
+  },
+  "/guides/how-sanitary-disposal-service-works": {
+    "lang": "en",
+    "folder": "en/guides/how-sanitary-disposal-service-works",
+    "EN": "/guides/how-sanitary-disposal-service-works",
+    "FR": "/fr/guides/how-sanitary-disposal-service-works",
+    "banner": true
+  },
+  "/guides/sanitary-waste-disposal-guide": {
+    "lang": "en",
+    "folder": "en/guides/sanitary-waste-disposal-guide",
+    "EN": "/guides/sanitary-waste-disposal-guide",
+    "FR": "/fr/guides/sanitary-waste-disposal-guide",
+    "banner": true
+  },
+  "/how-it-works": {
+    "lang": "en",
+    "folder": "en/how-it-works",
+    "EN": "/how-it-works",
+    "FR": "/fr/comment-ca-fonctionne",
+    "banner": true
+  },
+  "/how-we-supply": {
+    "lang": "en",
+    "folder": "en/how-we-supply",
+    "EN": "/how-we-supply",
+    "FR": "/fr/notre-approvisionnement",
+    "banner": true
+  },
+  "/industries": {
+    "lang": "en",
+    "folder": "en/industries",
+    "EN": "/industries",
+    "FR": "/fr/industries",
+    "banner": true
+  },
+  "/industries/government-institutional": {
+    "lang": "en",
+    "folder": "en/industries/government-institutional",
+    "EN": "/industries/government-institutional",
+    "FR": "/fr/industries/government-institutional",
+    "banner": true
+  },
+  "/industries/gyms-fitness": {
+    "lang": "en",
+    "folder": "en/industries/gyms-fitness",
+    "EN": "/industries/gyms-fitness",
+    "FR": "/fr/industries/gyms-fitness",
+    "banner": true
+  },
+  "/industries/healthcare": {
+    "lang": "en",
+    "folder": "en/industries/healthcare",
+    "EN": "/industries/healthcare",
+    "FR": "/fr/industries/healthcare",
+    "banner": true
+  },
+  "/industries/hospitality": {
+    "lang": "en",
+    "folder": "en/industries/hospitality",
+    "EN": "/industries/hospitality",
+    "FR": "/fr/industries/hospitality",
+    "banner": true
+  },
+  "/industries/offices": {
+    "lang": "en",
+    "folder": "en/industries/offices",
+    "EN": "/industries/offices",
+    "FR": "/fr/industries/offices",
+    "banner": true
+  },
+  "/industries/property-management": {
+    "lang": "en",
+    "folder": "en/industries/property-management",
+    "EN": "/industries/property-management",
+    "FR": "/fr/industries/property-management",
+    "banner": true
+  },
+  "/industries/schools": {
+    "lang": "en",
+    "folder": "en/industries/schools",
+    "EN": "/industries/schools",
+    "FR": "/fr/industries/schools",
+    "banner": true
+  },
+  "/industries/universities-colleges": {
+    "lang": "en",
+    "folder": "en/industries/universities-colleges",
+    "EN": "/industries/universities-colleges",
+    "FR": "/fr/industries/universities-colleges",
+    "banner": true
+  },
+  "/menstrual-equity-laws": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws",
+    "EN": "/menstrual-equity-laws",
+    "FR": "/fr/lois-equite-menstruelle",
+    "banner": true
+  },
+  "/menstrual-equity-laws/alberta": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/alberta",
+    "EN": "/menstrual-equity-laws/alberta",
+    "FR": "/fr/lois-equite-menstruelle/alberta",
+    "banner": true
+  },
+  "/menstrual-equity-laws/british-columbia": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/british-columbia",
+    "EN": "/menstrual-equity-laws/british-columbia",
+    "FR": "/fr/lois-equite-menstruelle/british-columbia",
+    "banner": true
+  },
+  "/menstrual-equity-laws/manitoba": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/manitoba",
+    "EN": "/menstrual-equity-laws/manitoba",
+    "FR": "/fr/lois-equite-menstruelle/manitoba",
+    "banner": true
+  },
+  "/menstrual-equity-laws/new-brunswick": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/new-brunswick",
+    "EN": "/menstrual-equity-laws/new-brunswick",
+    "FR": "/fr/lois-equite-menstruelle/new-brunswick",
+    "banner": true
+  },
+  "/menstrual-equity-laws/newfoundland-labrador": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/newfoundland-labrador",
+    "EN": "/menstrual-equity-laws/newfoundland-labrador",
+    "FR": "/fr/lois-equite-menstruelle/newfoundland-labrador",
+    "banner": true
+  },
+  "/menstrual-equity-laws/northwest-territories": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/northwest-territories",
+    "EN": "/menstrual-equity-laws/northwest-territories",
+    "FR": "/fr/lois-equite-menstruelle/northwest-territories",
+    "banner": true
+  },
+  "/menstrual-equity-laws/nova-scotia": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/nova-scotia",
+    "EN": "/menstrual-equity-laws/nova-scotia",
+    "FR": "/fr/lois-equite-menstruelle/nova-scotia",
+    "banner": true
+  },
+  "/menstrual-equity-laws/nunavut": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/nunavut",
+    "EN": "/menstrual-equity-laws/nunavut",
+    "FR": "/fr/lois-equite-menstruelle/nunavut",
+    "banner": true
+  },
+  "/menstrual-equity-laws/ontario": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/ontario",
+    "EN": "/menstrual-equity-laws/ontario",
+    "FR": "/fr/lois-equite-menstruelle/ontario",
+    "banner": true
+  },
+  "/menstrual-equity-laws/prince-edward-island": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/prince-edward-island",
+    "EN": "/menstrual-equity-laws/prince-edward-island",
+    "FR": "/fr/lois-equite-menstruelle/prince-edward-island",
+    "banner": true
+  },
+  "/menstrual-equity-laws/quebec": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/quebec",
+    "EN": "/menstrual-equity-laws/quebec",
+    "FR": "/fr/lois-equite-menstruelle/quebec",
+    "banner": true
+  },
+  "/menstrual-equity-laws/saskatchewan": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/saskatchewan",
+    "EN": "/menstrual-equity-laws/saskatchewan",
+    "FR": "/fr/lois-equite-menstruelle/saskatchewan",
+    "banner": true
+  },
+  "/menstrual-equity-laws/yukon": {
+    "lang": "en",
+    "folder": "en/menstrual-equity-laws/yukon",
+    "EN": "/menstrual-equity-laws/yukon",
+    "FR": "/fr/lois-equite-menstruelle/yukon",
+    "banner": true
+  },
+  "/privacy": {
+    "lang": "en",
+    "folder": "en/privacy",
+    "EN": "/privacy",
+    "FR": "/fr/confidentialite",
+    "banner": true
+  },
+  "/products": {
+    "lang": "en",
+    "folder": "en/products",
+    "EN": "/products",
+    "FR": "/fr/produits",
+    "banner": true
+  },
+  "/products/dispenser-units": {
+    "lang": "en",
+    "folder": "en/products/dispenser-units",
+    "EN": "/products/dispenser-units",
+    "FR": "/fr/produits/dispenser-units",
+    "banner": true
+  },
+  "/products/disposal-bins": {
+    "lang": "en",
+    "folder": "en/products/disposal-bins",
+    "EN": "/products/disposal-bins",
+    "FR": "/fr/produits/disposal-bins",
+    "banner": true
+  },
+  "/products/organic-cotton": {
+    "lang": "en",
+    "folder": "en/products/organic-cotton",
+    "EN": "/products/organic-cotton",
+    "FR": "/fr/produits/organic-cotton",
+    "banner": true
+  },
+  "/products/pads-liners": {
+    "lang": "en",
+    "folder": "en/products/pads-liners",
+    "EN": "/products/pads-liners",
+    "FR": "/fr/produits/pads-liners",
+    "banner": true
+  },
+  "/products/tampons": {
+    "lang": "en",
+    "folder": "en/products/tampons",
+    "EN": "/products/tampons",
+    "FR": "/fr/produits/tampons",
+    "banner": true
+  },
+  "/service-areas": {
+    "lang": "en",
+    "folder": "en/service-areas",
+    "EN": "/service-areas",
+    "FR": "/fr/zones-desservies",
+    "banner": true
+  },
+  "/service-areas/barrie": {
+    "lang": "en",
+    "folder": "en/service-areas/barrie",
+    "EN": "/service-areas/barrie",
+    "FR": "/fr/zones-desservies/barrie",
+    "banner": true
+  },
+  "/service-areas/calgary": {
+    "lang": "en",
+    "folder": "en/service-areas/calgary",
+    "EN": "/service-areas/calgary",
+    "FR": "/fr/zones-desservies/calgary",
+    "banner": true
+  },
+  "/service-areas/edmonton": {
+    "lang": "en",
+    "folder": "en/service-areas/edmonton",
+    "EN": "/service-areas/edmonton",
+    "FR": "/fr/zones-desservies/edmonton",
+    "banner": true
+  },
+  "/service-areas/guelph": {
+    "lang": "en",
+    "folder": "en/service-areas/guelph",
+    "EN": "/service-areas/guelph",
+    "FR": "/fr/zones-desservies/guelph",
+    "banner": true
+  },
+  "/service-areas/halifax": {
+    "lang": "en",
+    "folder": "en/service-areas/halifax",
+    "EN": "/service-areas/halifax",
+    "FR": "/fr/zones-desservies/halifax",
+    "banner": true
+  },
+  "/service-areas/hamilton": {
+    "lang": "en",
+    "folder": "en/service-areas/hamilton",
+    "EN": "/service-areas/hamilton",
+    "FR": "/fr/zones-desservies/hamilton",
+    "banner": true
+  },
+  "/service-areas/kelowna": {
+    "lang": "en",
+    "folder": "en/service-areas/kelowna",
+    "EN": "/service-areas/kelowna",
+    "FR": "/fr/zones-desservies/kelowna",
+    "banner": true
+  },
+  "/service-areas/kingston": {
+    "lang": "en",
+    "folder": "en/service-areas/kingston",
+    "EN": "/service-areas/kingston",
+    "FR": "/fr/zones-desservies/kingston",
+    "banner": true
+  },
+  "/service-areas/kitchener-waterloo": {
+    "lang": "en",
+    "folder": "en/service-areas/kitchener-waterloo",
+    "EN": "/service-areas/kitchener-waterloo",
+    "FR": "/fr/zones-desservies/kitchener-waterloo",
+    "banner": true
+  },
+  "/service-areas/london": {
+    "lang": "en",
+    "folder": "en/service-areas/london",
+    "EN": "/service-areas/london",
+    "FR": "/fr/zones-desservies/london",
+    "banner": true
+  },
+  "/service-areas/montreal": {
+    "lang": "en",
+    "folder": "en/service-areas/montreal",
+    "EN": "/service-areas/montreal",
+    "FR": "/fr/zones-desservies/montreal",
+    "banner": true
+  },
+  "/service-areas/oshawa": {
+    "lang": "en",
+    "folder": "en/service-areas/oshawa",
+    "EN": "/service-areas/oshawa",
+    "FR": "/fr/zones-desservies/oshawa",
+    "banner": true
+  },
+  "/service-areas/ottawa": {
+    "lang": "en",
+    "folder": "en/service-areas/ottawa",
+    "EN": "/service-areas/ottawa",
+    "FR": "/fr/zones-desservies/ottawa",
+    "banner": true
+  },
+  "/service-areas/quebec-city": {
+    "lang": "en",
+    "folder": "en/service-areas/quebec-city",
+    "EN": "/service-areas/quebec-city",
+    "FR": "/fr/zones-desservies/quebec-city",
+    "banner": true
+  },
+  "/service-areas/regina": {
+    "lang": "en",
+    "folder": "en/service-areas/regina",
+    "EN": "/service-areas/regina",
+    "FR": "/fr/zones-desservies/regina",
+    "banner": true
+  },
+  "/service-areas/saskatoon": {
+    "lang": "en",
+    "folder": "en/service-areas/saskatoon",
+    "EN": "/service-areas/saskatoon",
+    "FR": "/fr/zones-desservies/saskatoon",
+    "banner": true
+  },
+  "/service-areas/sherbrooke": {
+    "lang": "en",
+    "folder": "en/service-areas/sherbrooke",
+    "EN": "/service-areas/sherbrooke",
+    "FR": "/fr/zones-desservies/sherbrooke",
+    "banner": true
+  },
+  "/service-areas/st-catharines-niagara": {
+    "lang": "en",
+    "folder": "en/service-areas/st-catharines-niagara",
+    "EN": "/service-areas/st-catharines-niagara",
+    "FR": "/fr/zones-desservies/st-catharines-niagara",
+    "banner": true
+  },
+  "/service-areas/st-johns": {
+    "lang": "en",
+    "folder": "en/service-areas/st-johns",
+    "EN": "/service-areas/st-johns",
+    "FR": "/fr/zones-desservies/st-johns",
+    "banner": true
+  },
+  "/service-areas/toronto": {
+    "lang": "en",
+    "folder": "en/service-areas/toronto",
+    "EN": "/service-areas/toronto",
+    "FR": "/fr/zones-desservies/toronto",
+    "banner": true
+  },
+  "/service-areas/trois-rivieres": {
+    "lang": "en",
+    "folder": "en/service-areas/trois-rivieres",
+    "EN": "/service-areas/trois-rivieres",
+    "FR": "/fr/zones-desservies/trois-rivieres",
+    "banner": true
+  },
+  "/service-areas/vancouver": {
+    "lang": "en",
+    "folder": "en/service-areas/vancouver",
+    "EN": "/service-areas/vancouver",
+    "FR": "/fr/zones-desservies/vancouver",
+    "banner": true
+  },
+  "/service-areas/victoria": {
+    "lang": "en",
+    "folder": "en/service-areas/victoria",
+    "EN": "/service-areas/victoria",
+    "FR": "/fr/zones-desservies/victoria",
+    "banner": true
+  },
+  "/service-areas/windsor": {
+    "lang": "en",
+    "folder": "en/service-areas/windsor",
+    "EN": "/service-areas/windsor",
+    "FR": "/fr/zones-desservies/windsor",
+    "banner": true
+  },
+  "/service-areas/winnipeg": {
+    "lang": "en",
+    "folder": "en/service-areas/winnipeg",
+    "EN": "/service-areas/winnipeg",
+    "FR": "/fr/zones-desservies/winnipeg",
+    "banner": true
+  },
+  "/services": {
+    "lang": "en",
+    "folder": "en/services",
+    "EN": "/services",
+    "FR": "/fr/services",
+    "banner": true
+  },
+  "/services/bulk-feminine-hygiene-supply": {
+    "lang": "en",
+    "folder": "en/services/bulk-feminine-hygiene-supply",
+    "EN": "/services/bulk-feminine-hygiene-supply",
+    "FR": "/fr/services/bulk-feminine-hygiene-supply",
+    "banner": true
+  },
+  "/services/feminine-hygiene-dispensers": {
+    "lang": "en",
+    "folder": "en/services/feminine-hygiene-dispensers",
+    "EN": "/services/feminine-hygiene-dispensers",
+    "FR": "/fr/services/feminine-hygiene-dispensers",
+    "banner": true
+  },
+  "/services/sanitary-disposal-service": {
+    "lang": "en",
+    "folder": "en/services/sanitary-disposal-service",
+    "EN": "/services/sanitary-disposal-service",
+    "FR": "/fr/services/sanitary-disposal-service",
+    "banner": true
+  },
+  "/services/washroom-restocking": {
+    "lang": "en",
+    "folder": "en/services/washroom-restocking",
+    "EN": "/services/washroom-restocking",
+    "FR": "/fr/services/washroom-restocking",
+    "banner": true
+  },
+  "/services/workplace-menstrual-program": {
+    "lang": "en",
+    "folder": "en/services/workplace-menstrual-program",
+    "EN": "/services/workplace-menstrual-program",
+    "FR": "/fr/services/workplace-menstrual-program",
+    "banner": true
+  },
+  "/terms": {
+    "lang": "en",
+    "folder": "en/terms",
+    "EN": "/terms",
+    "FR": "/fr/conditions",
+    "banner": true
+  }
+}

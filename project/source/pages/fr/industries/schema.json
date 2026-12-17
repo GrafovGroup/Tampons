@@ -1,0 +1,96 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "numberOfItems": 8,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Bureaux",
+        "url": "https://tampons.ca/fr/industries/offices"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Écoles (primaire-secondaire)",
+        "url": "https://tampons.ca/fr/industries/schools"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Universités et collèges",
+        "url": "https://tampons.ca/fr/industries/universities-colleges"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Gyms et centres de conditionnement",
+        "url": "https://tampons.ca/fr/industries/gyms-fitness"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Santé et cliniques",
+        "url": "https://tampons.ca/fr/industries/healthcare"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Hôtels et hôtellerie",
+        "url": "https://tampons.ca/fr/industries/hospitality"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Gestion immobilière",
+        "url": "https://tampons.ca/fr/industries/property-management"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Secteur public et institutionnel",
+        "url": "https://tampons.ca/fr/industries/government-institutional"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Secteurs"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Et si notre installation combine plusieurs types ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "C'est courant — une tour avec un étage gym, un campus avec des cliniques. Le calendrier se règle par salle de bains, pas par immeuble : chaque zone reçoit la cadence que son trafic exige, dans un seul contrat. La visite des lieux cartographie salle par salle."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Les types d'installations paient-ils des tarifs différents ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les tarifs suivent le nombre de salles, la fréquence et la densité de tournée, pas la catégorie. Un gym achalandé coûte plus qu'un bureau calme parce qu'il exige plus de visites — pas à cause de son étiquette. La soumission chiffre vos salles réelles."
+        }
+      }
+    ]
+  }
+]

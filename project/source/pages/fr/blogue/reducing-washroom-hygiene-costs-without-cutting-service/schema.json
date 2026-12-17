@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Réduire les coûts sans couper le service",
+    "description": "Où se cachent les vraies économies : ajustement des fréquences, regroupement des tournées et dimensionnement des unités.",
+    "datePublished": "2025-11-21",
+    "dateModified": "2025-11-21",
+    "inLanguage": "fr-CA",
+    "articleSection": "Prix",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Réduire les coûts sans couper le service",
+        "item": "https://tampons.ca/fr/blogue/reducing-washroom-hygiene-costs-without-cutting-service"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quel changement unique économise le plus ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La consolidation des fournisseurs, dans la plupart des portefeuilles. Élimination, recharge et approvisionnement séparés portent chacun leurs frais de tournée vers la même salle. Une visite combinée réduit trois frais de déplacement à un, et la facture consolidée révèle des chevauchements que personne n'avait détaillés."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment réduire sans que le personnel remarque ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Coupez seulement dans la structure : fréquence aux salles réellement sous-utilisées, consolidation, achats en caisses. Tout cela est invisible au point d'usage. Ce que le personnel remarque, produit moins bon, contenants plus pleins, distributrices vides, est exactement ce qui coûte plus que ça n'économise."
+        }
+      }
+    ]
+  }
+]

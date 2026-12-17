@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Coton biologique ou conventionnel : quoi stocker",
+    "description": "Les différences honnêtes, l'écart de coût et un modèle de programme mixte.",
+    "datePublished": "2025-11-07",
+    "dateModified": "2025-11-07",
+    "inLanguage": "fr-CA",
+    "articleSection": "Approvisionnement",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blogue",
+        "item": "https://tampons.ca/fr/blogue"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Coton biologique ou conventionnel : quoi stocker",
+        "item": "https://tampons.ca/fr/blogue/organic-cotton-vs-conventional-tampons-for-facilities"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Les tampons biologiques fonctionnent-ils dans les distributrices standard ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui : les gammes biologiques de qualité sont emballées aux mêmes formats. La fiabilité et les taux de blocage sont équivalents entre bons fabricants ; le mécanisme se soucie de la géométrie de l'emballage, pas de la certification du coton."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il sonder le personnel avant de choisir ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un programme mixte répond mieux qu'un sondage : la préférence déclarée et le tirage réel diffèrent, et le registre mesure le vrai silencieusement. Faites un trimestre de colonnes mixtes et laissez les données fixer le partage d'achat."
+        }
+      }
+    ]
+  }
+]

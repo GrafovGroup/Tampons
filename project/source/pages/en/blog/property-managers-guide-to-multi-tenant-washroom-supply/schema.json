@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "A property manager's guide to multi-tenant washroom supply",
+    "description": "Common areas, tenant suites, chargebacks. Who pays for what, and how to structure it.",
+    "datePublished": "2026-01-30",
+    "dateModified": "2026-01-30",
+    "inLanguage": "en-CA",
+    "articleSection": "Property management",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "A property manager's guide to multi-tenant washroom supply",
+        "item": "https://tampons.ca/blog/property-managers-guide-to-multi-tenant-washroom-supply"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does washroom supply flow through CAM charges?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "As a documented operating cost: the service contract invoice maps to a per-building schedule and log, which is what reconciliation reviewers and auditing tenants ask for. The line survives scrutiny because every dollar traces to a dated visit at a named washroom."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What belongs in the landlord's scope vs the tenant's?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Common-area and shared-floor washrooms belong to base building. They serve every tenant and no single one. Washrooms inside a large single-tenant demise can go either way; most landlords offer the base-building service as an opt-in extension so the whole tower runs one standard."
+        }
+      }
+    ]
+  }
+]

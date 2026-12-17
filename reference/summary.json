@@ -1,0 +1,65 @@
+{
+  "blockedPerNavigationTargets": {
+    "errors / fetch / tampons.ca": 12,
+    "errors / script / app.wtf.ca": 2,
+    "pages / fetch / tampons.ca": 9321,
+    "pages / script / app.wtf.ca": 384,
+    "pages / script / uhnwi.ai": 384,
+    "states / fetch / tampons.ca": 716,
+    "states / script / app.wtf.ca": 20,
+    "states / script / uhnwi.ai": 20
+  },
+  "byDisplayedLanguage": {
+    "en": 264,
+    "fr": 258
+  },
+  "byGroup": {
+    "errors": 6,
+    "pages": 384,
+    "states": 132
+  },
+  "byGroupAndView": {
+    "errors / desktop": 3,
+    "errors / mobile": 3,
+    "pages / desktop": 192,
+    "pages / mobile": 192,
+    "states / desktop": 70,
+    "states / mobile": 62
+  },
+  "byView": {
+    "desktop": 265,
+    "mobile": 257
+  },
+  "chrome": [
+    "159.0.8154.107"
+  ],
+  "computedStyleSamples": 5874,
+  "distinctHrefValues": 215,
+  "horizontalOverflowAtCapturedWidths": 0,
+  "matchesToArchive": {
+    "errorsDOMs": 3,
+    "errorsResponses": 6,
+    "loadedImgElements": 260,
+    "pagesDOMs": 192,
+    "pagesResponses": 384,
+    "statesResponses": 20
+  },
+  "missingImages": 0,
+  "runtimeAssets": 39,
+  "runtimeAssetsWithinSitemap": 38,
+  "screenBytes": 272365811,
+  "screenshots": 522,
+  "uncaughtPageErrors": 0,
+  "unmatchedResponseBodies": 0,
+  "unmatchedRuntimeAssets": 0,
+  "viewport": {
+    "desktop": [
+      1440,
+      900
+    ],
+    "mobile": [
+      390,
+      844
+    ]
+  }
+}

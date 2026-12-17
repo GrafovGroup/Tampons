@@ -1,0 +1,54 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/fr"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Approvisionnement en vrac"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Vendez-vous aux particuliers ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non : nous servons les installations seulement. Les quantités en caisses, le service en tournée et la documentation par salle de bains sont un autre métier que le détail, et bien faire l'un signifie ne pas faire les deux. Ce que nous pouvons faire pour les particuliers qui arrivent ici : si vous êtes une employée dont les salles de bains manquent de produits, nos pages de conformité résument ce que les employeurs canadiens doivent fournir : le mandat fédéral et le portrait provincial. C'est souvent le chemin le plus rapide vers la vraie solution : votre équipe d'installations ignore peut-être simplement que l'exigence existe."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "La gamme biologique est-elle certifiée ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui : les gammes de coton biologique que nous stockons portent des certifications reconnues (GOTS pour le traitement biologique, OEKO-TEX pour les substances nocives, selon la gamme), et nous fournissons les certificats courants sur demande, comme partie standard de l'intégration. Ce document compte plus que l'étiquette : les certifications expirent, et ce que votre questionnaire ESG exige est un document daté, pas un logo. Nous rafraîchissons les certificats à votre dossier au fil des renouvellements. Si votre organisation évalue la durabilité des fournisseurs, dites-le au gestionnaire de compte dès le départ."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "La livraison peut-elle accompagner le service des contenants ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, et cette combinaison est notre forme de contrat la plus courante : le même technicien qui échange vos contenants livre les caisses et remplit les distributrices à la même visite. Un déplacement de camion au lieu de deux ou trois visites de fournisseurs distincts, c'est de là que vient la tarification multiservice : les frais de tournée se partagent au lieu d'être facturés par chacun. Cela consolide aussi la paperasse : un registre par salle couvrant élimination, recharge et approvisionnement, une facture par site, un seul appel pour tout ajustement. Les comptes qui arrivent avec trois fournisseurs trouvent généralement le prix combiné sous la somme."
+        }
+      }
+    ]
+  }
+]

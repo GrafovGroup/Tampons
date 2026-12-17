@@ -1,0 +1,75 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "BlogPosting",
+      "Article"
+    ],
+    "headline": "Washroom audits: what inspectors actually look for",
+    "description": "The five checks that decide a washroom audit, and the paper trail behind them.",
+    "datePublished": "2025-10-24",
+    "dateModified": "2025-10-24",
+    "inLanguage": "en-CA",
+    "articleSection": "Compliance",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tampons.ca/blog/washroom-audits-what-inspectors-look-for"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tampons.ca",
+      "url": "https://tampons.ca"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://tampons.ca/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://tampons.ca/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Washroom audits: what inspectors actually look for",
+        "item": "https://tampons.ca/blog/washroom-audits-what-inspectors-look-for"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What triggers a washroom inspection in the first place?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Three routes: scheduled OHS or public-health visits, complaint-driven visits (an employee or tenant report), and inspections bundled into broader events, accreditation, licensing, insurance surveys. Complaint-driven visits arrive with the least notice and the most focus, which is why the standing routine matters more than visit-day readiness."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do inspectors really check for menstrual products now?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In federally regulated workplaces, yes, provision is a Labour Code requirement and appears on inspection checklists. Provincial inspectors increasingly note absence even where not yet mandated, particularly in schools and public buildings, because provincial regimes are converging on the same standard."
+        }
+      }
+    ]
+  }
+]
